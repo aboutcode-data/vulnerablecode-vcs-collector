@@ -1,6 +1,22 @@
 {
   "vcs_url": "https://github.com/apache/james-project",
   "vulnerabilities": {
+    "CVE-2026-55851": {
+      "cf8dd3b3189a6526729769a7be87e02ec1a4b6e4": "[FIX] PROXY protocol: bound the bytes buffered while waiting for the header\n\nHAProxyMessageDecoder reads the PROXY v2 version byte as a signed byte:\n0xFF becomes -1, its 'need more data' value, so the decoder buffers\neverything the client sends until direct memory runs out\n(CVE-2026-55851). Any client reaching a SMTP/LMTP/POP3/IMAP/ManageSieve\nport with proxyRequired enabled could crash James before authenticating.\n\nRather than bumping Netty, wrap the decoder: once more bytes than the\nlongest legal header (16 + 65535 bytes) are buffered without a header\nbeing decoded, the connection is closed.\n\n(cherry picked from commit 0a2a3a928ef164a1aa5ecf54500080d0c2e29e01)",
+      "0a2a3a928ef164a1aa5ecf54500080d0c2e29e01": "[FIX] PROXY protocol: bound the bytes buffered while waiting for the header\n\nHAProxyMessageDecoder reads the PROXY v2 version byte as a signed byte:\n0xFF becomes -1, its 'need more data' value, so the decoder buffers\neverything the client sends until direct memory runs out\n(CVE-2026-55851). Any client reaching a SMTP/LMTP/POP3/IMAP/ManageSieve\nport with proxyRequired enabled could crash James before authenticating.\n\nRather than bumping Netty, wrap the decoder: once more bytes than the\nlongest legal header (16 + 65535 bytes) are buffered without a header\nbeing decoded, the connection is closed."
+    },
+    "CVE-2025-41249": {
+      "7b4fcb6905365c2357f595fe648b08d6becc32bc": "[BUILD] Bump spring from 6.2.8 to 6.2.19\n\nPatch-level upgrade clearing CVE-2025-41249 (annotation detection),\nCVE-2026-41848 (AntPathMatcher ReDoS) and the other advisories fixed on\nthe 6.2.x line (SpEL DoS, JMS converter deserialization, host parsing).\nNone of them is reachable from James code paths.\n\n(cherry picked from commit 4a6d03235313d267a006315847329eb811a539c1)",
+      "4a6d03235313d267a006315847329eb811a539c1": "[BUILD] Bump spring from 6.2.8 to 6.2.19\n\nPatch-level upgrade clearing CVE-2025-41249 (annotation detection),\nCVE-2026-41848 (AntPathMatcher ReDoS) and the other advisories fixed on\nthe 6.2.x line (SpEL DoS, JMS converter deserialization, host parsing).\nNone of them is reachable from James code paths."
+    },
+    "CVE-2026-41848": {
+      "7b4fcb6905365c2357f595fe648b08d6becc32bc": "[BUILD] Bump spring from 6.2.8 to 6.2.19\n\nPatch-level upgrade clearing CVE-2025-41249 (annotation detection),\nCVE-2026-41848 (AntPathMatcher ReDoS) and the other advisories fixed on\nthe 6.2.x line (SpEL DoS, JMS converter deserialization, host parsing).\nNone of them is reachable from James code paths.\n\n(cherry picked from commit 4a6d03235313d267a006315847329eb811a539c1)",
+      "4a6d03235313d267a006315847329eb811a539c1": "[BUILD] Bump spring from 6.2.8 to 6.2.19\n\nPatch-level upgrade clearing CVE-2025-41249 (annotation detection),\nCVE-2026-41848 (AntPathMatcher ReDoS) and the other advisories fixed on\nthe 6.2.x line (SpEL DoS, JMS converter deserialization, host parsing).\nNone of them is reachable from James code paths."
+    },
+    "CVE-2026-102554": {
+      "7719e324ef57e5fa087d419c8c240783856b225e": "[BUILD] Bump guava from 33.4.8-jre to 33.7.2-jre\n\nFixes CVE-2026-102554: deserializing a crafted CompactHashMap,\nCompactHashSet or MapMakerInternalMap allocates an array of an\nattacker-chosen size.\n\n(cherry picked from commit 55c8793eb7b4ac451e166a09dc701e14d6c8f98a)",
+      "55c8793eb7b4ac451e166a09dc701e14d6c8f98a": "[BUILD] Bump guava from 33.4.8-jre to 33.7.2-jre\n\nFixes CVE-2026-102554: deserializing a crafted CompactHashMap,\nCompactHashSet or MapMakerInternalMap allocates an array of an\nattacker-chosen size."
+    },
     "CVE-2024-36124": {
       "1ce8a4903ab38ad76820c1c839e1f711b823ca7a": "[BUILD] Upgrade iq80 snappy to 0.5 (CVE-2024-36124)\n\nsnappy 0.4 reads outside the bounds of its byte arrays when\nuncompressing crafted data. It reaches the build through\nmailetdocs-maven-plugin -> maven-reporting-impl -> maven-archiver ->\nplexus-archiver; it is not part of any James server distribution.\n\nManage it at 0.5, the release fixing the issue."
     },
@@ -20,20 +36,8 @@
     "CVE-2026-54291": {
       "a860a09292b12bc7d7edd12b33577132080ac81e": "[BUILD] Upgrade pgjdbc to 42.7.14 (CVE-2026-54291)\n\npgjdbc 42.7.4 to 42.7.11 can silently downgrade a channelBinding=require\nconnection from SCRAM-SHA-256-PLUS to SCRAM-SHA-256, losing the\nman-in-the-middle protection channel binding is meant to provide.\n\nThe driver is pulled at 42.7.11 by jooq-postgres-extensions. Manage it\nin the root pom, and drop the version hardcoded in scaling-pulsar-smtp\nso that every module uses the same driver."
     },
-    "CVE-2026-55851": {
-      "0a2a3a928ef164a1aa5ecf54500080d0c2e29e01": "[FIX] PROXY protocol: bound the bytes buffered while waiting for the header\n\nHAProxyMessageDecoder reads the PROXY v2 version byte as a signed byte:\n0xFF becomes -1, its 'need more data' value, so the decoder buffers\neverything the client sends until direct memory runs out\n(CVE-2026-55851). Any client reaching a SMTP/LMTP/POP3/IMAP/ManageSieve\nport with proxyRequired enabled could crash James before authenticating.\n\nRather than bumping Netty, wrap the decoder: once more bytes than the\nlongest legal header (16 + 65535 bytes) are buffered without a header\nbeing decoded, the connection is closed."
-    },
     "CVE-2026-53712": {
       "f2a32d2cfd4fe341a380e8a57f61b3f8a3876dd1": "[BUILD] Bump scram-client and scram-common from 3.2 to 3.3\n\nr2dbc-postgresql 1.1.3.RELEASE, the latest release, still pulls scram 3.2.\n\nFixes CVE-2026-53712: with a certificate whose signature algorithm has no\ntls-server-end-point hash, SCRAM-SHA-256-PLUS channel binding was\nsilently downgraded instead of failing."
-    },
-    "CVE-2025-41249": {
-      "4a6d03235313d267a006315847329eb811a539c1": "[BUILD] Bump spring from 6.2.8 to 6.2.19\n\nPatch-level upgrade clearing CVE-2025-41249 (annotation detection),\nCVE-2026-41848 (AntPathMatcher ReDoS) and the other advisories fixed on\nthe 6.2.x line (SpEL DoS, JMS converter deserialization, host parsing).\nNone of them is reachable from James code paths."
-    },
-    "CVE-2026-41848": {
-      "4a6d03235313d267a006315847329eb811a539c1": "[BUILD] Bump spring from 6.2.8 to 6.2.19\n\nPatch-level upgrade clearing CVE-2025-41249 (annotation detection),\nCVE-2026-41848 (AntPathMatcher ReDoS) and the other advisories fixed on\nthe 6.2.x line (SpEL DoS, JMS converter deserialization, host parsing).\nNone of them is reachable from James code paths."
-    },
-    "CVE-2026-102554": {
-      "55c8793eb7b4ac451e166a09dc701e14d6c8f98a": "[BUILD] Bump guava from 33.4.8-jre to 33.7.2-jre\n\nFixes CVE-2026-102554: deserializing a crafted CompactHashMap,\nCompactHashSet or MapMakerInternalMap allocates an array of an\nattacker-chosen size."
     },
     "CVE-2025-67735": {
       "1d5bc63f17d3164510692014105a1b7896d3d63f": "[UPGRADE] Upgrade Netty 4.1.126.Final \u2192 4.1.132.Final (CVE-2025-67735)",

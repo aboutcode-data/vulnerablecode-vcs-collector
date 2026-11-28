@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/vim/vim",
   "vulnerabilities": {
+    "GHSA-6MF5-6CF6-HF9C": {
+      "0602bccebe16e20e4a11edcc02078ce653f35dba": "patch 9.2.1421: [security]: MS-Windows: jobs can run from current dir\n\nProblem:  [security]: MS-Windows: job_start(), term_start() and system()\n          with a List may execute a program from the current directory,\n          since $NoDefaultCurrentDirectoryInExePath is only set when\n          going through the shell (Mark Woods)\nSolution: Also set $NoDefaultCurrentDirectoryInExePath when calling\n          CreateProcessW() directly.\n\nGithub Security Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-6mf5-6cf6-hf9c\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
+    },
     "GHSA-J6WV-2276-36JQ": {
       "8da4660cf4068e6812b4eacdf78c8b05c7774d9a": "patch 9.2.1352: [security]: 'tagsecure' can be bypassed by escapes\n\nProblem:  [security]: 'tagsecure' can be bypassed by escapes\n          (Zachariah Mithani)\nSolution: Check the expanded tag value for being a URL\n\nGithub Security Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-j6wv-2276-36jq\n\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
     },
