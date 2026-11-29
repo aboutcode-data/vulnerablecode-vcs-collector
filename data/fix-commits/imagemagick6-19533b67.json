@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/imagemagick/imagemagick6",
   "vulnerabilities": {
+    "GHSA-MF84-8W53-2F2C": {
+      "73e255a54760ffcdf5984e93801d7feba0ba7a0e": "Fixes for https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-mf84-8w53-2f2c."
+    },
     "GHSA-GR4Q-6V79-QJ3G": {
       "e830dbd2b451198aeefdbae0a5e3afbd1f12705a": "Corrected patch for: https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-gr4q-6v79-qj3g",
       "d267cf0c290e3364316dd7f5710db5449539a240": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-gr4q-6v79-qj3g"
