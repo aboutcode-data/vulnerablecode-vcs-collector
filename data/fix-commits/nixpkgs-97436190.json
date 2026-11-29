@@ -1,6 +1,28 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-132858": {
+      "8091099f1fec3e2d933425ff0ca82de07269cae7": "gdm: 51.0 -> 51.2\n\nhttps://gitlab.gnome.org/GNOME/gdm/-/compare/51.0...51.2\n\nThis fixes the following security issues:\n\nCVE-2026-132858\n\nCVE-2026-133445\nhttps://github.com/NixOS/nixpkgs/issues/594121\nhttps://gitlab.gnome.org/GNOME/gdm/-/work_items/1112\n\n(cherry picked from commit c1cea80049643ff73f74835cc02aa9175f333c45)",
+      "c1cea80049643ff73f74835cc02aa9175f333c45": "gdm: 51.0 -> 51.2\n\nhttps://gitlab.gnome.org/GNOME/gdm/-/compare/51.0...51.2\n\nThis fixes the following security issues:\n\nCVE-2026-132858\n\nCVE-2026-133445\nhttps://github.com/NixOS/nixpkgs/issues/594121\nhttps://gitlab.gnome.org/GNOME/gdm/-/work_items/1112"
+    },
+    "CVE-2026-133445": {
+      "8091099f1fec3e2d933425ff0ca82de07269cae7": "gdm: 51.0 -> 51.2\n\nhttps://gitlab.gnome.org/GNOME/gdm/-/compare/51.0...51.2\n\nThis fixes the following security issues:\n\nCVE-2026-132858\n\nCVE-2026-133445\nhttps://github.com/NixOS/nixpkgs/issues/594121\nhttps://gitlab.gnome.org/GNOME/gdm/-/work_items/1112\n\n(cherry picked from commit c1cea80049643ff73f74835cc02aa9175f333c45)",
+      "033eee13695142272a8a60336aebfb1110c17133": "[26.05] gdm: fix CVE-2026-133445 (#594398)",
+      "4e84f6325142e2a4d0eaf0d99f7cb09c35957955": "gdm: fix CVE-2026-133445\n\nThis fixes the following security issue:\n\nCVE-2026-133445\nhttps://github.com/NixOS/nixpkgs/issues/594121\nhttps://gitlab.gnome.org/GNOME/gdm/-/work_items/1112\n\nNot-cherry-picked-because: 26.11 and unstable are on GNOME 51",
+      "c1cea80049643ff73f74835cc02aa9175f333c45": "gdm: 51.0 -> 51.2\n\nhttps://gitlab.gnome.org/GNOME/gdm/-/compare/51.0...51.2\n\nThis fixes the following security issues:\n\nCVE-2026-132858\n\nCVE-2026-133445\nhttps://github.com/NixOS/nixpkgs/issues/594121\nhttps://gitlab.gnome.org/GNOME/gdm/-/work_items/1112"
+    },
+    "CVE-2025-26240": {
+      "6825ed679026cda963bc375f528115e6d2ddf234": "python3Packages.pdfkit: remove\n\npdfkit has been deprecated since 2023, it's last release\nwas in 2021, and it has known vulnerabilities.\n\nhttps://github.com/JazzCore/python-pdfkit/commit/9962afa17c958869a8d33144044703d1746cf588\n\nFixes CVE-2025-26240\n\n(cherry picked from commit 704fa45e86f89d36bc18513526ebca6e0b8f371b)",
+      "704fa45e86f89d36bc18513526ebca6e0b8f371b": "python3Packages.pdfkit: remove\n\npdfkit has been deprecated since 2023, it's last release\nwas in 2021, and it has known vulnerabilities.\n\nhttps://github.com/JazzCore/python-pdfkit/commit/9962afa17c958869a8d33144044703d1746cf588\n\nFixes CVE-2025-26240"
+    },
+    "CVE-2026-133217": {
+      "582f13dafab55bce4edb2d9b2175ada067c7f99a": "[Backport release-26.05] shapelib: fix CVE-2026-133217 (#594657)",
+      "ed7c3d3e23943449a0472d02ef2c2a1b104cafb4": "[Backport release-26.11] shapelib: fix CVE-2026-133217 (#594658)",
+      "5f933debfa65135e3dfb2f415b3299c2a73993e0": "shapelib: fix CVE-2026-133217\n\nReference #591295\n\n(cherry picked from commit ab58a88e6afd79c88cc8dd000b5e1afad7a277e1)",
+      "1185313c1e64ed002f02ae543787edf37df34869": "shapelib: fix CVE-2026-133217\n\nReference #591295\n\n(cherry picked from commit ab58a88e6afd79c88cc8dd000b5e1afad7a277e1)",
+      "353fa5fbe70ffeb85e325d69a6911738f750b088": "shapelib: fix CVE-2026-133217 (#593122)",
+      "ab58a88e6afd79c88cc8dd000b5e1afad7a277e1": "shapelib: fix CVE-2026-133217\n\nReference #591295"
+    },
     "CVE-2026-41401": {
       "692198983fe8939b3b7994d54bd267db020c2ea1": "libyang: 3.13.6 -> 6.4.13\n\nChangelog:\nhttps://github.com/CESNET/libyang/compare/v3.13.6...v6.4.13\nhttps://github.com/CESNET/libyang/releases/tag/v6.4.13\nhttps://github.com/CESNET/libyang/releases/tag/v5.8.6\nhttps://github.com/CESNET/libyang/releases/tag/v5.4.9\nhttps://github.com/CESNET/libyang/releases/tag/v4.2.2\n\nFixes CVE-2026-41401.\n\n(cherry picked from commit 71f0b838dd78e9199b0f82002cb43188ac1cf11e)",
       "56c4adbc82149784150d8ad5753e1fc7fbffc1c3": "libyang: 3.13.6 -> 6.4.13\n\nChangelog:\nhttps://github.com/CESNET/libyang/compare/v3.13.6...v6.4.13\nhttps://github.com/CESNET/libyang/releases/tag/v6.4.13\nhttps://github.com/CESNET/libyang/releases/tag/v5.8.6\nhttps://github.com/CESNET/libyang/releases/tag/v5.4.9\nhttps://github.com/CESNET/libyang/releases/tag/v4.2.2\n\nFixes CVE-2026-41401.\n\n(cherry picked from commit 71f0b838dd78e9199b0f82002cb43188ac1cf11e)",
@@ -408,10 +430,6 @@
     "GHSA-W766-5X43-WHVW": {
       "24f6b43420d97cc894c536e6ad9f3ae28176b164": "python3Packages.mcp-server-git: mark as insecure\n\nRelated security issues: CVE-2026-134465, GHSA-w766-5x43-whvw\n\nFix: https://github.com/NixOS/nixpkgs/issues/592891\n(cherry picked from commit 98197b37ca2f014ea666fc09e5dca777d28a8dff)",
       "98197b37ca2f014ea666fc09e5dca777d28a8dff": "python3Packages.mcp-server-git: mark as insecure\n\nRelated security issues: CVE-2026-134465, GHSA-w766-5x43-whvw\n\nFix: https://github.com/NixOS/nixpkgs/issues/592891"
-    },
-    "CVE-2026-133217": {
-      "353fa5fbe70ffeb85e325d69a6911738f750b088": "shapelib: fix CVE-2026-133217 (#593122)",
-      "ab58a88e6afd79c88cc8dd000b5e1afad7a277e1": "shapelib: fix CVE-2026-133217\n\nReference #591295"
     },
     "CVE-2026-49272": {
       "4f130d3abd3a54325d9f5f6e482df2b285e6d965": "python3Packages.django-oauth-toolkit: fast forward\n\nfor oauthlib 4.0.1 compat which fixes device code validation in the\ndevice token flow (CVE-2026-49272)."
