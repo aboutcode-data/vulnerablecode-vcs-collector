@@ -1,6 +1,74 @@
 {
   "vcs_url": "https://github.com/github/advisory-database",
   "vulnerabilities": {
+    "GHSA-4WP7-92PW-Q264": {
+      "76b93825ba42e3fdb05715ae5fdf04ca89f6c399": "Improve GHSA-4wp7-92pw-q264",
+      "b4dcefc8d939d62bbf64a6a2f64fbb4043dd5cc8": "Improve GHSA-4wp7-92pw-q264",
+      "8e4b9e216724eb255ff817f7661752e60f0c1e94": "Publish Advisories\n\nGHSA-4wp7-92pw-q264\nGHSA-4wp7-92pw-q264"
+    },
+    "GHSA-4W2W-H6V8-JC64": {
+      "5dd7024782bc8997e863919d9b65be5a8220028c": "Publish Advisories\n\nGHSA-4w2w-h6v8-jc64\nGHSA-6829-qfwm-9cm6\nGHSA-6fwv-gpfp-vxm8\nGHSA-gmjf-cff4-p6m7"
+    },
+    "GHSA-6829-QFWM-9CM6": {
+      "5dd7024782bc8997e863919d9b65be5a8220028c": "Publish Advisories\n\nGHSA-4w2w-h6v8-jc64\nGHSA-6829-qfwm-9cm6\nGHSA-6fwv-gpfp-vxm8\nGHSA-gmjf-cff4-p6m7"
+    },
+    "GHSA-6FWV-GPFP-VXM8": {
+      "5dd7024782bc8997e863919d9b65be5a8220028c": "Publish Advisories\n\nGHSA-4w2w-h6v8-jc64\nGHSA-6829-qfwm-9cm6\nGHSA-6fwv-gpfp-vxm8\nGHSA-gmjf-cff4-p6m7"
+    },
+    "GHSA-GMJF-CFF4-P6M7": {
+      "5dd7024782bc8997e863919d9b65be5a8220028c": "Publish Advisories\n\nGHSA-4w2w-h6v8-jc64\nGHSA-6829-qfwm-9cm6\nGHSA-6fwv-gpfp-vxm8\nGHSA-gmjf-cff4-p6m7"
+    },
+    "GHSA-25GJ-V72V-5FH2": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-29JM-V4RV-R2QF": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-29WM-JRQH-PVXR": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-6CJ4-94C8-6MFH": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-98MM-5HJ4-2JXP": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-9FHF-33G6-VMVV": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-CRPM-CWQ3-Q3Q2": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-F5MR-JJPW-VRCR": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-GF2H-4F7Q-R854": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-GR5V-VCCM-HRXM": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-H25P-9JCQ-46R7": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-QF86-WCW8-8269": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-QJJJ-R2FH-JVM3": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-VGVV-323Q-7HFQ": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-VHJ3-WP66-FQ7R": {
+      "677dfffe91147d4659fbd0501dffa62859ed7133": "Publish Advisories\n\nGHSA-25gj-v72v-5fh2\nGHSA-29jm-v4rv-r2qf\nGHSA-29wm-jrqh-pvxr\nGHSA-6cj4-94c8-6mfh\nGHSA-98mm-5hj4-2jxp\nGHSA-9fhf-33g6-vmvv\nGHSA-crpm-cwq3-q3q2\nGHSA-f5mr-jjpw-vrcr\nGHSA-gf2h-4f7q-r854\nGHSA-gr5v-vccm-hrxm\nGHSA-h25p-9jcq-46r7\nGHSA-qf86-wcw8-8269\nGHSA-qjjj-r2fh-jvm3\nGHSA-vgvv-323q-7hfq\nGHSA-vhj3-wp66-fq7r"
+    },
+    "GHSA-3V72-XRQ6-8X62": {
+      "cbd3919d69032008cf79ebe2ac12e408305c2a32": "Publish Advisories\n\nGHSA-3v72-xrq6-8x62\nGHSA-gpfx-rpc3-h6c9"
+    },
+    "GHSA-GPFX-RPC3-H6C9": {
+      "cbd3919d69032008cf79ebe2ac12e408305c2a32": "Publish Advisories\n\nGHSA-3v72-xrq6-8x62\nGHSA-gpfx-rpc3-h6c9"
+    },
     "GHSA-24MR-R2PJ-2FQ7": {
       "5559e9704553e4649657c5d5e6cef7f20ae201c8": "Publish GHSA-24mr-r2pj-2fq7"
     },
@@ -117090,9 +117158,6 @@
     },
     "GHSA-MC52-7658-V986": {
       "42dd304476ce5207141b03f16b9d56b4bbacff70": "Publish Advisories\n\nGHSA-8qp6-rm76-vj9q\nGHSA-25g8-7mhh-fm84\nGHSA-2jx2-r7f9-93pw\nGHSA-9xv5-7pc9-8rr3\nGHSA-8f6m-fvf9-6397\nGHSA-jpf5-526x-c5hw\nGHSA-3h3m-9w6m-92hw\nGHSA-55pf-868x-9jw7\nGHSA-5877-58jr-h687\nGHSA-778m-4r28-2hp8\nGHSA-7wp3-36m3-58j5\nGHSA-hh39-985p-g37g\nGHSA-j3qf-mq3f-rgcf\nGHSA-j6ph-fhmg-qfhg\nGHSA-jqw7-hgh5-2ppr\nGHSA-jv3c-qh2g-5f2r\nGHSA-jwc3-6wrj-fj5w\nGHSA-mc52-7658-v986\nGHSA-rcj3-h239-hjc8"
-    },
-    "GHSA-4WP7-92PW-Q264": {
-      "8e4b9e216724eb255ff817f7661752e60f0c1e94": "Publish Advisories\n\nGHSA-4wp7-92pw-q264\nGHSA-4wp7-92pw-q264"
     },
     "GHSA-5PMJ-5F4J-WP6G": {
       "1202cd2f762fad6fe29003a86522a4e2f7c151aa": "Publish Advisories\n\nGHSA-jpf5-526x-c5hw\nGHSA-3px7-c4j3-576r\nGHSA-5pmj-5f4j-wp6g\nGHSA-66jp-pv2h-9x27\nGHSA-6m28-m6gv-xv6v\nGHSA-6mcc-q3mg-3qg6\nGHSA-955w-rv3v-9m9p\nGHSA-9j65-rv5x-4vrf\nGHSA-mv4p-726j-2pc3\nGHSA-qqx6-6jxm-2crq\nGHSA-rjm9-pqrp-74v6\nGHSA-w36f-4w8p-r5j5\nGHSA-whjq-92qp-qg76\nGHSA-x4gv-4vpc-956p"

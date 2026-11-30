@@ -2,6 +2,7 @@
   "vcs_url": "https://github.com/apache/druid",
   "vulnerabilities": {
     "CVE-2026-115448": {
+      "805279e52306d0956af09ae82a0b64aa030aa8b7": "build(deps): upgrade ZooKeeper from 3.8.8 to 3.9.7 (#20977)\n\n* build(deps): upgrade ZooKeeper from 3.8.8 to 3.9.7\n\nMove the bundled client to the current stable line. Existing 3.5+ ensembles keep working. Note that ZooKeeper 3.9 enables FIPS mode by default, which disables SASL DIGEST-MD5.\n\n* docs: link the ZooKeeper 3.9 upgrade note to its pull request\n\n* docs: drop the ZooKeeper upgrade note and spelling additions\n\n* build(deps): drop the ZooKeeper CVE-2026-115448 suppression\n\n3.9.7 is outside the affected range in the CVE record, so the false-positive suppression for the fixed jar is no longer needed.\n\n* build(deps): match the ZooKeeper 3.9.7 NOTICE copyright year\n\nThe 3.9.7 project NOTICE is copyright 2009-2026.",
       "8c65a0e9773700470dd45bb1b50b20a62889c0e2": "minor: update zookeper and asm versions to cover CVEs found (#20863)\n\n* Update zookeper and asm versions to cover CVEs found\n\n* Suppress CVE-2026-115448 for ZooKeeper 3.8.8 as a false positive\n\n* Update old suppressions for druid-server\n\n* Even more CVEs to suppress\n\n* Another portion of false positive\n\n* Suppress one more Hadoop-related CVE\n\n* Correction for owasp suppression"
     },
     "CVE-2026-111115": {

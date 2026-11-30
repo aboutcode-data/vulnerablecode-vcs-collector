@@ -1,6 +1,13 @@
 {
   "vcs_url": "https://github.com/apache/hadoop",
   "vulnerabilities": {
+    "CVE-2026-94301": {
+      "782e6b607a6439f0ae567676075ddaebcf158792": "HADOOP-20102. Upgrade Apache MINA Core to 2.0.31 for CVE-2026-94301. (#9061) Contributed by Shilun Fan.\n\n* HADOOP-20102. Upgrade Apache MINA Core to 2.0.31 for CVE-2026-94301.\n\nUpgrade the managed MINA Core version from 2.0.29 to 2.0.31 to address CVE-2026-94301. \nMINA is used by the FTP tests in hadoop-common and the LDAP tests in hadoop-auth.\n\nReviewed-by: Hualong Zhang <zhtttylz@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>",
+      "b8d3bebffb1f307121c72660fc1c82652140e42d": "HADOOP-20100. Stabilize TestSSLHttpServerMTLS when TLS rejection causes a socket error. (#9058)\n\n* HADOOP-20102. Upgrade Apache MINA Core to 2.0.31 for CVE-2026-94301. \n\nReviewed-by: Hualong Zhang <zhtttylz@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>"
+    },
+    "CVE-2026-24400": {
+      "b1df8f081d992664cb903bfcf0cb49dea43389a2": "HADOOP-20103. Upgrade AssertJ Core to 3.27.7 to address CVE-2026-24400. (#9062) Contributed by Shilun Fan.\n\n* HADOOP-20103. Upgrade AssertJ Core to 3.27.7 to address CVE-2026-24400. \n\nUpgrade the test-scoped AssertJ dependency from 3.12.2 to 3.27.7.\nUse assertThatIterable() in TestConfigurationHelper to preserve the IterableAssert return type with the upgraded version.\n\nReviewed-by: Attila Doroszlai <adoroszlai@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>"
+    },
     "CVE-2026-93451": {
       "880f9699ba6e6b1d2153a6917a938afa2d5f0fc7": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola\n\n(cherry picked from commit 0fbbb871af85733a161f0f369753b2d9c579b7bc)",
       "0fbbb871af85733a161f0f369753b2d9c579b7bc": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola"
