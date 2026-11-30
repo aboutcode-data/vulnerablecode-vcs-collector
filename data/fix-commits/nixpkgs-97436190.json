@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-116734": {
+      "2b54a2717ce115b7f3ebac23838d68de5f139447": "flatcc: fix CVE-2026-116734\n\nThe verifier's overflow guard in check_header was guarded by a condition\nthat is always true, making the check dead code. On 32-bit builds a\ncrafted buffer offset could wrap the bounds check and cause an\nout-of-bounds read.\n\nApply the upstream fix.\n\n(cherry picked from commit 400cd713d32bcff996c53d189df0ad5c96f7e7e0)",
+      "849e18e606adf55da74cf8c99636a92ea3581aa8": "flatcc: fix CVE-2026-116734\n\nThe verifier's overflow guard in check_header was guarded by a condition\nthat is always true, making the check dead code. On 32-bit builds a\ncrafted buffer offset could wrap the bounds check and cause an\nout-of-bounds read.\n\nApply the upstream fix.\n\n(cherry picked from commit 400cd713d32bcff996c53d189df0ad5c96f7e7e0)",
+      "4104228eeb4756862c86ad8516d4d73e67b3027b": "flatcc: fix CVE-2026-116734 (#591898)",
+      "400cd713d32bcff996c53d189df0ad5c96f7e7e0": "flatcc: fix CVE-2026-116734\n\nThe verifier's overflow guard in check_header was guarded by a condition\nthat is always true, making the check dead code. On 32-bit builds a\ncrafted buffer offset could wrap the bounds check and cause an\nout-of-bounds read.\n\nApply the upstream fix."
+    },
     "CVE-2026-132858": {
       "8091099f1fec3e2d933425ff0ca82de07269cae7": "gdm: 51.0 -> 51.2\n\nhttps://gitlab.gnome.org/GNOME/gdm/-/compare/51.0...51.2\n\nThis fixes the following security issues:\n\nCVE-2026-132858\n\nCVE-2026-133445\nhttps://github.com/NixOS/nixpkgs/issues/594121\nhttps://gitlab.gnome.org/GNOME/gdm/-/work_items/1112\n\n(cherry picked from commit c1cea80049643ff73f74835cc02aa9175f333c45)",
       "c1cea80049643ff73f74835cc02aa9175f333c45": "gdm: 51.0 -> 51.2\n\nhttps://gitlab.gnome.org/GNOME/gdm/-/compare/51.0...51.2\n\nThis fixes the following security issues:\n\nCVE-2026-132858\n\nCVE-2026-133445\nhttps://github.com/NixOS/nixpkgs/issues/594121\nhttps://gitlab.gnome.org/GNOME/gdm/-/work_items/1112"
