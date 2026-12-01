@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/ruby/ruby",
   "vulnerabilities": {
+    "CVE-2026-54696": {
+      "5ce4b0adee5bd4d95c99d26e9bc0dd68c98df1ed": "Update json to 2.18.5\n\n * Backport fix for heap overflow when writing JSON directly into an IO (JSON.generate(object, io)).\n   CVE-2026-54696. Backported from 2.19.9."
+    },
     "CVE-2026-33210": {
       "224a1ca0a6515f3500989eadc666c8edf508f980": "Upgrade json gem to 2.18.3\n\nFixes: GHSA-3m6g-2423-7cp3 / CVE-2026-33210\n\n[Bug #22258]"
     },

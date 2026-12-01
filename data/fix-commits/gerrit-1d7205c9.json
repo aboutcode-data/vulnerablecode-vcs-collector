@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://gerrit.googlesource.com/gerrit",
   "vulnerabilities": {
+    "CVE-2026-114938": {
+      "0290d670090e710789b70c43e3f6ac4602b1aa63": "Bazel: Refresh JDK 25 pins and add JDK 27 through jdk_catalog\n\nUse catalog-owned JDK repositories and register their toolchains in\nthe root module. Select Zulu 25.0.5.1 and 27.0.1.1 with the\nJava4Shell fix (CVE-2026-114938).\n\nKeep Java 25 as the default language and bytecode version. Select Java\n27 explicitly with --config=java27, remote27_gcp or remote27_bb.\nKeep upstream rules_java 9.9.0 and its Java tools unchanged.\n\nRelease-Notes: Refresh JDK 25 pins and add JDK 27 through jdk_catalog.\nChange-Id: I02ad5854098f7d8c1dec10293e0922d66a0c2c89"
+    },
     "CVE-2026-102554": {
       "3365fa5731496ec7cc01304c68aabee1c30c22ef": "Bump Guava to 33.8.0-jre\n\nUpgrade Guava and guava-testlib to fix CVE-2026-102554 and\nCVE-2026-118042 (hash flooding in HashBiMap and LinkedHashMultimap).\nRefresh the Maven lockfile, Javadoc version and WAR JAR allowlist.\n\nRelease-Notes: Fix CVE-2026-102554 and CVE-2026-118042 in Guava\nChange-Id: I96c5a809f3d616ba23ff34bd76bb6df77ca14f1f"
     },

@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/brave/brave-core",
   "vulnerabilities": {
+    "GHSA-G84C-RXFJ-3J2C": {
+      "8694e41ad0fcecdc72bca4c2d59bd39c381a6cb9": "Bump webpack-dev-middleware to 7.4.6 (GHSA-g84c-rxfj-3j2c) (#42210)\n\n7.4.5 has a path traversal when publicPath lacks a trailing slash. Not\nexploitable with our current configs, but unscope the override so both\nStorybook's and webpack-dev-server's copies get the fix.\n\nfix https://github.com/brave/brave-browser/issues/62317"
+    },
     "CVE-2026-44471": {
       "cb4242b6067bf37c20e05559f83e6a8b67cb5c8f": "`tools/crates`: bumps `cargo-audit` to `0.23.0` (#41986)\n\n* `tools/crates`: bump `cargo-audit` to `0.23.0`\n\nPins `cargo-audit` `0.23.0` in `versions.py` so `gix`/`gix-fs` resolve to versions patched for `GHSA-fr8x-3vfx-f45h` and `CVE-2026-44471`.\n\nAlso excludes `tools/crates/vendor` from ruff, so presubmit doesn't reformat vendored Python files and break their `.cargo-checksum.json` hashes.\n\n* `tools/crates`: run `pnpm run update_brave_tools_crates`"
     },

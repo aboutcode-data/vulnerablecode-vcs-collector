@@ -1,6 +1,20 @@
 {
   "vcs_url": "https://github.com/buildroot/buildroot",
   "vulnerabilities": {
+    "CVE-2026-135124": {
+      "ff0c847bac24690df0dc2427ea6be1de914d591b": "package/docker-engine: security bump to version 29.10.1\n\nhttps://github.com/moby/moby/releases/tag/docker-v29.10.1\n\nFixes CVE-2026-135124 (GHSA-vfmq-r373-x89f) and CVE-2026-135844\n(GHSA-ffh6-8jcg-cjmw).\n\nSigned-off-by: Jan \u010cerm\u00e1k <sairon@sairon.cz>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
+    },
+    "CVE-2026-135844": {
+      "ff0c847bac24690df0dc2427ea6be1de914d591b": "package/docker-engine: security bump to version 29.10.1\n\nhttps://github.com/moby/moby/releases/tag/docker-v29.10.1\n\nFixes CVE-2026-135124 (GHSA-vfmq-r373-x89f) and CVE-2026-135844\n(GHSA-ffh6-8jcg-cjmw).\n\nSigned-off-by: Jan \u010cerm\u00e1k <sairon@sairon.cz>\nSigned-off-by: Julien Olivain <ju.o@free.fr>",
+      "8ae4fdee35517b7a6329bb21ef27fefcdb9931eb": "package/docker-cli: security bump to version 29.10.1\n\nhttps://docs.docker.com/engine/release-notes/29/#29101\n\nFixes CVE-2026-135844 (GHSA-ffh6-8jcg-cjmw) in the vendored\ngithub.com/moby/sys/user module.\n\nSigned-off-by: Jan \u010cerm\u00e1k <sairon@sairon.cz>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
+    },
+    "GHSA-VFMQ-R373-X89F": {
+      "ff0c847bac24690df0dc2427ea6be1de914d591b": "package/docker-engine: security bump to version 29.10.1\n\nhttps://github.com/moby/moby/releases/tag/docker-v29.10.1\n\nFixes CVE-2026-135124 (GHSA-vfmq-r373-x89f) and CVE-2026-135844\n(GHSA-ffh6-8jcg-cjmw).\n\nSigned-off-by: Jan \u010cerm\u00e1k <sairon@sairon.cz>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
+    },
+    "GHSA-FFH6-8JCG-CJMW": {
+      "ff0c847bac24690df0dc2427ea6be1de914d591b": "package/docker-engine: security bump to version 29.10.1\n\nhttps://github.com/moby/moby/releases/tag/docker-v29.10.1\n\nFixes CVE-2026-135124 (GHSA-vfmq-r373-x89f) and CVE-2026-135844\n(GHSA-ffh6-8jcg-cjmw).\n\nSigned-off-by: Jan \u010cerm\u00e1k <sairon@sairon.cz>\nSigned-off-by: Julien Olivain <ju.o@free.fr>",
+      "8ae4fdee35517b7a6329bb21ef27fefcdb9931eb": "package/docker-cli: security bump to version 29.10.1\n\nhttps://docs.docker.com/engine/release-notes/29/#29101\n\nFixes CVE-2026-135844 (GHSA-ffh6-8jcg-cjmw) in the vendored\ngithub.com/moby/sys/user module.\n\nSigned-off-by: Jan \u010cerm\u00e1k <sairon@sairon.cz>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
+    },
     "CVE-2026-124851": {
       "fedc920d317beaead2050d116125a3eeb4703319": "package/zstd: security bump to version 1.6.0\n\nFixes CVE-2026-124851:\n  An information disclosure vulnerability in Zstandard versions 1.5.1\n  through 1.5.7 allows specially crafted compressed data to expose the\n  contents of an internal buffer through decompressed output. The buffer\n  is 64 kib in the default configuration and may contain uninitialized\n  memory or literals from earlier decompressions performed using the same\n  decompression context. An attacker who can submit compressed data and\n  observe the resulting output can recover the buffer's contents.\n\nhttps://www.cve.org/CVERecord?id=CVE-2026-124851\n\nThe release contains many additional memory safety fixes that were not\ndeemed important enough for security advisories.\n\nFor release notes and full change log, see:\nhttps://github.com/facebook/zstd/releases/tag/v1.6.0\nhttps://github.com/facebook/zstd/blob/v1.6.0/CHANGELOG\n\nTested using:\n utils/test-pkg -c /tmp/zstd-full.config -p zstd\n (Result: 6 builds, 0 skipped, 0 build failed)\n\nSigned-off-by: Shubham Chakraborty <chakrabortyshubham66@gmail.com>\n[Marcus: add CVE description to commit message, mention additional\nmemory safety fixes]\nSigned-off-by: Marcus Hoffmann <buildroot@bubu1.eu>"
     },

@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://android.googlesource.com/platform/external/expat",
   "vulnerabilities": {
+    "CVE-2026-137992": {
+      "ae1ada35c87169f48202ac37b007c27c92cc5a61": "Merge pull request #1537 from libexpat/september-24-issue-2\n\n[CVE-2026-137992] lib: Fix incomplete attribute list duplicate detection"
+    },
     "CVE-2026-137951": {
       "e263ba0223b802e24d2541f6140f667cef505e86": "Merge pull request #1534 from libexpat/no-ge-unicode\n\n[CVE-2026-137951] lib: Fix `storeSelfEntityValue` for `XML_GE == 0 && defined(XML_UNICODE)`"
     },
