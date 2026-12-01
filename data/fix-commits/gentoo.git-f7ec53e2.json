@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://gitweb.gentoo.org/repo/gentoo.git",
   "vulnerabilities": {
+    "CVE-2026-124290": {
+      "41cf7e0c855cabaca4cf58aef3624e243093f045": "dev-perl/Net-Server: add 2.18.0\n\n- add 2.18.0\n- apply patch for CVE-2026-124290\n- fix MissingVersionedVirtualPerlDependency\n- drop obsolete patch for #966221\n\nBug: https://bugs.gentoo.org/987622\nSigned-off-by: Brett A C Sheffield <bacs@librecast.net>\nPart-of: https://codeberg.org/gentoo/gentoo/pulls/2568\nMerges: https://codeberg.org/gentoo/gentoo/pulls/2568\nSigned-off-by: Sam James <sam@gentoo.org>"
+    },
     "CVE-2026-124749": {
       "9e2453386c1a35e887b715058b492251fe711a46": "sys-auth/pam_mysql: Fix authentication bypass (CVE-2026-124749) and segfaults\n\nBug: https://bugs.gentoo.org/986865\nSigned-off-by: Hanno B\u00f6ck <hanno@gentoo.org>"
     },

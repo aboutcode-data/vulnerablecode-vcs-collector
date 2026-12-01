@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/brave/brave-core",
   "vulnerabilities": {
+    "GHSA-GHV9-86VM-4V8M": {
+      "5271d2291e0fe0b142e169789dfbd911e95eacc4": "[deps] Bump cross-spawn to 7.1.2 (#42233)\n\n* [deps] Bump cross-spawn to 7.1.2 (GHSA-ghv9-86vm-4v8m)\n\n7.0.6 has a command injection on Windows when spawning batch files. CI's\nregistry now answers 403 for it, so installs fail on every PR. Override it\nto 7.1.2 and exempt that version from the release age check until it\nmatures.\n\nChange-Id: I8a8b342892d9c13c89fcb9a28147a4f7d925ad0b\n\n* [deps] Update web-discovery-project to pick up the cross-spawn bump\n\nChange-Id: I720fd26ed5aff9e4b4c6f47890fa6510ea5c2795"
+    },
     "GHSA-G84C-RXFJ-3J2C": {
       "8694e41ad0fcecdc72bca4c2d59bd39c381a6cb9": "Bump webpack-dev-middleware to 7.4.6 (GHSA-g84c-rxfj-3j2c) (#42210)\n\n7.4.5 has a path traversal when publicPath lacks a trailing slash. Not\nexploitable with our current configs, but unscope the override so both\nStorybook's and webpack-dev-server's copies get the fix.\n\nfix https://github.com/brave/brave-browser/issues/62317"
     },

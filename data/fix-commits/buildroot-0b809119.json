@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/buildroot/buildroot",
   "vulnerabilities": {
+    "CVE-2026-120377": {
+      "c3c7eb8018facfcade345aea71c6ad7ebb85745e": "package/samba4: security bump version to 4.25.2\n\nhttps://www.samba.org/samba/history/samba-4.25.2.html\n\nFixes CVE-2026-120377.\n\nSigned-off-by: Bernd Kuhls <bernd@kuhls.net>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
+    },
     "CVE-2026-135124": {
       "ff0c847bac24690df0dc2427ea6be1de914d591b": "package/docker-engine: security bump to version 29.10.1\n\nhttps://github.com/moby/moby/releases/tag/docker-v29.10.1\n\nFixes CVE-2026-135124 (GHSA-vfmq-r373-x89f) and CVE-2026-135844\n(GHSA-ffh6-8jcg-cjmw).\n\nSigned-off-by: Jan \u010cerm\u00e1k <sairon@sairon.cz>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
     },

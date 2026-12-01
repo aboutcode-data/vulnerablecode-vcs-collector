@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://android.googlesource.com/platform/external/expat",
   "vulnerabilities": {
+    "CVE-2026-139881": {
+      "506dc1424afcfea4837f3b402aa9de0ce44e08b4": "Merge pull request #1542 from libexpat/november-2-issue-11\n\n[CVE-2026-139881] lib: Fix handling of short reads in `writeRandomBytes_dev_urandom`"
+    },
     "CVE-2026-137992": {
       "ae1ada35c87169f48202ac37b007c27c92cc5a61": "Merge pull request #1537 from libexpat/september-24-issue-2\n\n[CVE-2026-137992] lib: Fix incomplete attribute list duplicate detection"
     },

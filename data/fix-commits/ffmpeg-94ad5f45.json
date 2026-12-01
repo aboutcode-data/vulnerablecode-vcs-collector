@@ -2,6 +2,7 @@
   "vcs_url": "https://github.com/FFmpeg/FFmpeg",
   "vulnerabilities": {
     "CVE-2026-30998": {
+      "f03111ac1055025edded3e1964cd78206a4fdf7d": "tools/zmqsend: close the input FILE\n\nFixes CVE-2026-30998\n\nFixes: Resource leak\nFound-by: Xinghang Lv\nSigned-off-by: James Almer <jamrial@gmail.com>\n(cherry picked from commit 18b83f2d0a0f9bcbafb0001a2911327c4b8df056)\nSigned-off-by: Michael Niedermayer <michael@niedermayer.cc>",
       "231f2e67a138835f8a72179698cac3992dee68e3": "tools/zmqsend: close the input FILE\n\nFixes CVE-2026-30998\n\nFixes: Resource leak\nFound-by: Xinghang Lv\nSigned-off-by: James Almer <jamrial@gmail.com>\n(cherry picked from commit 18b83f2d0a0f9bcbafb0001a2911327c4b8df056)\nSigned-off-by: Michael Niedermayer <michael@niedermayer.cc>",
       "8f0166f5d1310f50b710595280929a73a706c2da": "tools/zmqsend: close the input FILE\n\nFixes CVE-2026-30998\n\nFixes: Resource leak\nFound-by: Xinghang Lv\nSigned-off-by: James Almer <jamrial@gmail.com>\n(cherry picked from commit 18b83f2d0a0f9bcbafb0001a2911327c4b8df056)",
       "18b83f2d0a0f9bcbafb0001a2911327c4b8df056": "tools/zmqsend: close the input FILE\n\nFixes CVE-2026-30998\n\nFixes: Resource leak\nFound-by: Xinghang Lv\nSigned-off-by: James Almer <jamrial@gmail.com>"
