@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/brave/brave-core",
   "vulnerabilities": {
+    "GHSA-V674-7268-HVQH": {
+      "0b69af7031dd4fdb29abd1c5ba0ffafdc5029c75": "pnpm: force websocket-driver update for security advisory\n\nhttps://github.com/advisories/GHSA-v674-7268-hvqh"
+    },
     "GHSA-GHV9-86VM-4V8M": {
       "5271d2291e0fe0b142e169789dfbd911e95eacc4": "[deps] Bump cross-spawn to 7.1.2 (#42233)\n\n* [deps] Bump cross-spawn to 7.1.2 (GHSA-ghv9-86vm-4v8m)\n\n7.0.6 has a command injection on Windows when spawning batch files. CI's\nregistry now answers 403 for it, so installs fail on every PR. Override it\nto 7.1.2 and exempt that version from the release age check until it\nmatures.\n\nChange-Id: I8a8b342892d9c13c89fcb9a28147a4f7d925ad0b\n\n* [deps] Update web-discovery-project to pick up the cross-spawn bump\n\nChange-Id: I720fd26ed5aff9e4b4c6f47890fa6510ea5c2795"
     },

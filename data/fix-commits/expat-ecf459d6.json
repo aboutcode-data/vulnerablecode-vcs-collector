@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://android.googlesource.com/platform/external/expat",
   "vulnerabilities": {
+    "CVE-2026-141596": {
+      "c878885fe8fbee8b63ab2d7068be70c83cd7f1b4": "Merge pull request #1545 from libexpat/cdata-entity-suspend\n\n[CVE-2026-141596] lib: Fix handling of suspension during entity-based CDATA section (fixes #1419, alternative to #1540)"
+    },
+    "CVE-2026-141595": {
+      "d6febd894fd9e1df62af203d16bd478f7e7e50b4": "Merge pull request #1535 from ozataknurullah/harden/implied-attdef-loop\n\n[CVE-2026-141595] lib: Avoid per-tag scan over valueless default attributes"
+    },
     "CVE-2026-139881": {
       "506dc1424afcfea4837f3b402aa9de0ce44e08b4": "Merge pull request #1542 from libexpat/november-2-issue-11\n\n[CVE-2026-139881] lib: Fix handling of short reads in `writeRandomBytes_dev_urandom`"
     },

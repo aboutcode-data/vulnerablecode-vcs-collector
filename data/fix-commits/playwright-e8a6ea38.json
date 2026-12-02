@@ -1,11 +1,8 @@
 {
   "vcs_url": "https://github.com/microsoft/playwright",
   "vulnerabilities": {
-    "GHSA-GHV9-86VM-4V8M": {
-      "2dd261acc81b564c0a3ef74c3b81a85cbea09e98": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| cross-spawn | 7.0.6 | 7.1.0 | 2026-11-28 | 1,014,349 | critical: GHSA-ghv9-86vm-4v8m |\n\nNot rolled:\n- minimatch 10.2.5 (moderate, GHSA-g3hv-75wg-m249): blocked by node_modules/@typescript-eslint/typescript-estree (^10.2.2)"
-    },
-    "GHSA-G3HV-75WG-M249": {
-      "2dd261acc81b564c0a3ef74c3b81a85cbea09e98": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| cross-spawn | 7.0.6 | 7.1.0 | 2026-11-28 | 1,014,349 | critical: GHSA-ghv9-86vm-4v8m |\n\nNot rolled:\n- minimatch 10.2.5 (moderate, GHSA-g3hv-75wg-m249): blocked by node_modules/@typescript-eslint/typescript-estree (^10.2.2)"
+    "GHSA-37G9-W4HG-H9QR": {
+      "7d05f1f846b8bcb98df7ced38b44cc60bf72bab4": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| ws | 8.21.0 | 8.23.0 | 2026-11-12 | 46,731,777 | high: GHSA-37g9-w4hg-h9qr |"
     },
     "GHSA-64VR-G452-QVP3": {
       "623b2e6bc85497aceb861a89a1cdbde898685b3b": "chore: bump vite  dependency 5.0.13->5.4.6 (#32672)\n\nFixes the following:\r\n\r\n```\r\nnpm audit report\r\n\r\nvite  5.0.0 - 5.2.13\r\nSeverity: moderate\r\nVite DOM Clobbering gadget found in vite bundled scripts that leads to XSS - https://github.com/advisories/GHSA-64vr-g452-qvp3\r\n```"

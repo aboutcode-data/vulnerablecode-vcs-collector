@@ -1,6 +1,31 @@
 {
   "vcs_url": "https://github.com/apache/hadoop",
   "vulnerabilities": {
+    "CVE-2026-57914": {
+      "5d5401c4c61af27690386018ad57f4b43baaa30c": "HADOOP-20104. Upgrade Apache Kerby to 2.1.2 to address CVE-2026-57914 and CVE-2026-57915. (#9064) Contributed by Shilun Fan.\n\n* HADOOP-20104. Upgrade Apache Kerby to 2.1.2 to address CVE-2026-57914 and CVE-2026-57915.\n\nUpgrade Apache Kerby from 2.0.3 to 2.1.2 to pick up the upstream fixes for CVE-2026-57914 and CVE-2026-57915.\n\nAlign kerby-asn1 and kerby-pkix with the managed Kerby version so that Solr resolves a consistent set of Kerby dependencies in YARN Application Catalog. Update LICENSE-binary and NOTICE-binary for the new version.\n\nBased on the original patch by Aarushi Gupta in #8954.\n\nCo-authored-by: Aarushi Gupta <aarushig@palantir.com>\nReviewed-by: Cheng Pan <chengpan@apache.org>\nReviewed-by: Wei-Chiu Chuang <weichiu@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>"
+    },
+    "CVE-2026-57915": {
+      "5d5401c4c61af27690386018ad57f4b43baaa30c": "HADOOP-20104. Upgrade Apache Kerby to 2.1.2 to address CVE-2026-57914 and CVE-2026-57915. (#9064) Contributed by Shilun Fan.\n\n* HADOOP-20104. Upgrade Apache Kerby to 2.1.2 to address CVE-2026-57914 and CVE-2026-57915.\n\nUpgrade Apache Kerby from 2.0.3 to 2.1.2 to pick up the upstream fixes for CVE-2026-57914 and CVE-2026-57915.\n\nAlign kerby-asn1 and kerby-pkix with the managed Kerby version so that Solr resolves a consistent set of Kerby dependencies in YARN Application Catalog. Update LICENSE-binary and NOTICE-binary for the new version.\n\nBased on the original patch by Aarushi Gupta in #8954.\n\nCo-authored-by: Aarushi Gupta <aarushig@palantir.com>\nReviewed-by: Cheng Pan <chengpan@apache.org>\nReviewed-by: Wei-Chiu Chuang <weichiu@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>"
+    },
+    "CVE-2025-5115": {
+      "3253056aca8b181c0a0b62f3bb04173c10e0bac9": "HADOOP-19761. Upgrade jetty and http2-common to 9.4.58.v20250814 (#8146)\n\nDue to CVE-2025-5115.\n\nContributed by fuchaohong\n\n(cherry picked from commit 48448e501494cb2d3b981b5627e5a3c8c54f9928)",
+      "48448e501494cb2d3b981b5627e5a3c8c54f9928": "HADOOP-19761. Upgrade jetty and http2-common to 9.4.58.v20250814 (#8146)\n\n\nDue to CVE-2025-5115.\n\nContributed by fuchaohong"
+    },
+    "CVE-2026-93451": {
+      "922ae2ed723d940eab3aa56989f88829500c6944": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola\n\n(cherry picked from commit 0fbbb871af85733a161f0f369753b2d9c579b7bc)\n(cherry picked from commit 880f9699ba6e6b1d2153a6917a938afa2d5f0fc7)",
+      "880f9699ba6e6b1d2153a6917a938afa2d5f0fc7": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola\n\n(cherry picked from commit 0fbbb871af85733a161f0f369753b2d9c579b7bc)",
+      "0fbbb871af85733a161f0f369753b2d9c579b7bc": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola"
+    },
+    "CVE-2026-116590": {
+      "922ae2ed723d940eab3aa56989f88829500c6944": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola\n\n(cherry picked from commit 0fbbb871af85733a161f0f369753b2d9c579b7bc)\n(cherry picked from commit 880f9699ba6e6b1d2153a6917a938afa2d5f0fc7)",
+      "880f9699ba6e6b1d2153a6917a938afa2d5f0fc7": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola\n\n(cherry picked from commit 0fbbb871af85733a161f0f369753b2d9c579b7bc)",
+      "0fbbb871af85733a161f0f369753b2d9c579b7bc": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola"
+    },
+    "CVE-2026-59901": {
+      "0e6fa57e66f2c9f552198b8f346016509948a002": "HADOOP-19957. Upgrade Netty to 4.1.137 due to CVEs (#8667) Contributed by PJ Fanning\n\n* HADOOP-19957. Upgrade Netty to 4.1.136 due to CVE-2026-59901\n\nReviewed-by: Ayush Saxena <ayushsaxena@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>\n(cherry picked from commit 5a2a4923d52bc62ed0c114150a607bdb37aca8aa)\n(cherry picked from commit 172e5e5532d9ad545f991841a9088a2de50c665e)",
+      "172e5e5532d9ad545f991841a9088a2de50c665e": "HADOOP-19957. Upgrade Netty to 4.1.137 due to CVEs (#8667) Contributed by PJ Fanning\n\n* HADOOP-19957. Upgrade Netty to 4.1.136 due to CVE-2026-59901\n\nReviewed-by: Ayush Saxena <ayushsaxena@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>\n(cherry picked from commit 5a2a4923d52bc62ed0c114150a607bdb37aca8aa)",
+      "5a2a4923d52bc62ed0c114150a607bdb37aca8aa": "HADOOP-19957. Upgrade Netty to 4.1.137 due to CVEs (#8667) Contributed by PJ Fanning\n\n* HADOOP-19957. Upgrade Netty to 4.1.136 due to CVE-2026-59901\n\nReviewed-by: Ayush Saxena <ayushsaxena@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>"
+    },
     "CVE-2026-24400": {
       "53829465474f8585d505edfdd7060c2627defc88": "HADOOP-20103. Upgrade AssertJ Core to 3.27.7 to address CVE-2026-24400. (#9062) Contributed by Shilun Fan.\n\n* HADOOP-20103. Upgrade AssertJ Core to 3.27.7 to address CVE-2026-24400. \n\nUpgrade the test-scoped AssertJ dependency from 3.12.2 to 3.27.7.\nUse assertThatIterable() in TestConfigurationHelper to preserve the IterableAssert return type with the upgraded version.\n\nReviewed-by: Attila Doroszlai <adoroszlai@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>",
       "b1df8f081d992664cb903bfcf0cb49dea43389a2": "HADOOP-20103. Upgrade AssertJ Core to 3.27.7 to address CVE-2026-24400. (#9062) Contributed by Shilun Fan.\n\n* HADOOP-20103. Upgrade AssertJ Core to 3.27.7 to address CVE-2026-24400. \n\nUpgrade the test-scoped AssertJ dependency from 3.12.2 to 3.27.7.\nUse assertThatIterable() in TestConfigurationHelper to preserve the IterableAssert return type with the upgraded version.\n\nReviewed-by: Attila Doroszlai <adoroszlai@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>"
@@ -9,18 +34,6 @@
       "8d729c2c36da64b3cdbd58bf1c14d413a0df43e6": "HADOOP-20102. Upgrade Apache MINA Core to 2.0.31 for CVE-2026-94301. (#9061) Contributed by Shilun Fan.\n\n* HADOOP-20102. Upgrade Apache MINA Core to 2.0.31 for CVE-2026-94301.\n\nUpgrade the managed MINA Core version from 2.0.29 to 2.0.31 to address CVE-2026-94301. \nMINA is used by the FTP tests in hadoop-common and the LDAP tests in hadoop-auth.\n\nReviewed-by: Hualong Zhang <zhtttylz@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>",
       "782e6b607a6439f0ae567676075ddaebcf158792": "HADOOP-20102. Upgrade Apache MINA Core to 2.0.31 for CVE-2026-94301. (#9061) Contributed by Shilun Fan.\n\n* HADOOP-20102. Upgrade Apache MINA Core to 2.0.31 for CVE-2026-94301.\n\nUpgrade the managed MINA Core version from 2.0.29 to 2.0.31 to address CVE-2026-94301. \nMINA is used by the FTP tests in hadoop-common and the LDAP tests in hadoop-auth.\n\nReviewed-by: Hualong Zhang <zhtttylz@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>",
       "b8d3bebffb1f307121c72660fc1c82652140e42d": "HADOOP-20100. Stabilize TestSSLHttpServerMTLS when TLS rejection causes a socket error. (#9058)\n\n* HADOOP-20102. Upgrade Apache MINA Core to 2.0.31 for CVE-2026-94301. \n\nReviewed-by: Hualong Zhang <zhtttylz@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>"
-    },
-    "CVE-2026-93451": {
-      "880f9699ba6e6b1d2153a6917a938afa2d5f0fc7": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola\n\n(cherry picked from commit 0fbbb871af85733a161f0f369753b2d9c579b7bc)",
-      "0fbbb871af85733a161f0f369753b2d9c579b7bc": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola"
-    },
-    "CVE-2026-116590": {
-      "880f9699ba6e6b1d2153a6917a938afa2d5f0fc7": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola\n\n(cherry picked from commit 0fbbb871af85733a161f0f369753b2d9c579b7bc)",
-      "0fbbb871af85733a161f0f369753b2d9c579b7bc": "HADOOP-19782. Snappy security fixes CVE 2026 108106 (and  CVE-2026-93451, CVE-2026-116590) (#8900). Contributed by Jose Angel Riarola"
-    },
-    "CVE-2026-59901": {
-      "172e5e5532d9ad545f991841a9088a2de50c665e": "HADOOP-19957. Upgrade Netty to 4.1.137 due to CVEs (#8667) Contributed by PJ Fanning\n\n* HADOOP-19957. Upgrade Netty to 4.1.136 due to CVE-2026-59901\n\nReviewed-by: Ayush Saxena <ayushsaxena@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>\n(cherry picked from commit 5a2a4923d52bc62ed0c114150a607bdb37aca8aa)",
-      "5a2a4923d52bc62ed0c114150a607bdb37aca8aa": "HADOOP-19957. Upgrade Netty to 4.1.137 due to CVEs (#8667) Contributed by PJ Fanning\n\n* HADOOP-19957. Upgrade Netty to 4.1.136 due to CVE-2026-59901\n\nReviewed-by: Ayush Saxena <ayushsaxena@apache.org>\nSigned-off-by: Shilun Fan <slfan1989@apache.org>"
     },
     "CVE-2026-56740": {
       "38c0c417fd25f76ccee3cd1efcbd737cefac3d3e": "HADOOP-20035. Upgrade JLine to 3.30.14 to fix (unreachable) CVE-2026-56740 and CVE-2026-56741 (#8734)\n\n* Upgrade JLine to 3.30.14 to fix CVE-2026-56740 and CVE-2026-56741\n\nHadoop pins the org.jline:jline uber jar at 3.9.0. That jar bundles the\njline-remote-telnet classes, which are affected by two high-severity\ndenial-of-service issues:\n\n* CVE-2026-56740 - the Telnet server does not limit the number of\n  environment variables a client may inject via the NEW-ENVIRON option,\n  so an unauthenticated client can exhaust the JVM heap.\n* CVE-2026-56741 - the Telnet server does not bound terminal dimensions\n  received via the NAWS option, so an unauthenticated client can force\n  continuous expensive rendering work and exhaust CPU.\n\nBoth are fixed in JLine 3.30.14, 4.0.16 and 4.2.1. This moves the pinned\nversion to 3.30.14, staying on the 3.x line to avoid the API changes\nthat come with the 4.x major.\n\nNo Hadoop code starts a JLine Telnet server, so the vulnerable classes\nwere never reachable at runtime; the upgrade removes them from the\ndistribution so the artifacts no longer carry the affected code.\n\nContains content generated by  Claude Sonnet 5\n\nContributed by  Krzysztof Sikoci\u0144ski",
@@ -100,9 +113,6 @@
     "CVE-2025-68161": {
       "e3990ca57d53678bdcb66cfbf061c3b3dc071968": "HADOOP-19765. Upgrade to log4j 2.25.3 due to CVE-2025-68161 (#8157) (#8161) Contributed by PJ Fanning\n\n* HADOOP-19765. Upgrade to log4j 2.25.3 due to CVE-2025-68161\n\nSigned-off-by: Shilun Fan <slfan1989@apache.org>",
       "baca63cb2432cbf698805816ba1cec037fad6559": "HADOOP-19765. Upgrade to log4j 2.25.3 due to CVE-2025-68161 (#8157) Contributed by PJ Fanning\n\n* HADOOP-19765. Upgrade to log4j 2.25.3 due to CVE-2025-68161\n\nSigned-off-by: Shilun Fan <slfan1989@apache.org>"
-    },
-    "CVE-2025-5115": {
-      "48448e501494cb2d3b981b5627e5a3c8c54f9928": "HADOOP-19761. Upgrade jetty and http2-common to 9.4.58.v20250814 (#8146)\n\n\nDue to CVE-2025-5115.\n\nContributed by fuchaohong"
     },
     "CVE-2025-8916": {
       "ef5627d86de5385eaa6e030ba6606478ea997f77": "HADOOP-19730. Upgrade Bouncycastle to 1.82 due to CVE-2025-8916 (#8047) Contributed by PJ Fanning\n\n* HADOOP-19730. Upgrade Bouncycastle to 1.82 due to CVE-2025-8916 (#8039) \n\nSigned-off-by: Shilun Fan <slfan1989@apache.org>",
