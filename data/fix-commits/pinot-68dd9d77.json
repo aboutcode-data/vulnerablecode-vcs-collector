@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/apache/pinot",
   "vulnerabilities": {
+    "CVE-2026-59171": {
+      "ce3157317d90f3eccaad09de70500bd4db750e59": "Fix CVE-2026-59171 in the Confluent JSON plugin (#20411)\n\n* Fix CVE-2026-59171 in the Confluent JSON plugin\n\nManage JSON-java at 20260719 in pinot-confluent-json. Confluent 8.4.0 brings in JSON-java 20250107 through Everit 1.14.6. Update the binary license inventory to reflect the version included in the shaded plugin.\n\nUpstream fix: https://github.com/stleary/JSON-java/releases/tag/20260719\n\n* Manage JSON-java centrally in the Pinot parent POM\n\nApply the 20260719 version to all reactor modules that resolve org.json:json. Remove the Confluent JSON plugin override now that it inherits the root setting."
+    },
     "CVE-2026-89425": {
       "bcdbf2896bb52b9a2c08dcfb4164484deeba62b7": "[release/1.6.0-STP-2.211.x] Fix critical/high dependency CVEs (BouncyCastle, jackson, guava, lz4, async-http-client) (#923)\n\n* Exclude Pulsar's bundled bouncy-castle-bc (BouncyCastle 1.84) from pinot-pulsar (#900)\n\nCo-authored-by: Claude Opus 5.5 (1M context) <noreply@anthropic.com>\n(cherry picked from commit b743b12b9f55999ba26b1aa420a110fdf1d444d0)\n\n* Bump jackson, guava, lz4-java and async-http-client for CVE fixes\n\nSnyk on startree-pinot 2.211.6 flags these in lib/ and the prebuilt plugins:\n- jackson-core/jackson-databind 2.22.2 -> 2.22.3 (CVE-2026-89425, CVE-2026-91777)\n- guava 33.4.8/33.6.0 -> 33.7.2-jre (CVE-2026-102554); import guava-bom ahead of\n  libraries-bom so it wins over the version libraries-bom brings in\n- lz4-java 1.11.3 -> 1.11.4 (CVE-2026-106450, CVE-2026-106451)\n- async-http-client 3.0.13 -> 3.0.14 (CVE-2026-107230 critical, CVE-2026-107226/7/8)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 (1M context) <noreply@anthropic.com>"
     },

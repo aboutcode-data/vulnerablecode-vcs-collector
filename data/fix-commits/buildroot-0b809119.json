@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/buildroot/buildroot",
   "vulnerabilities": {
+    "CVE-2026-119101": {
+      "5a59c6a50c6a20605f4187d53ac92876258dc0f6": "package/runc: security bump to version 1.5.3\n\nFixes the following security issue:\n\n- CVE-2026-119101: host directory bind-mounted read-write into the\n  container on restore, due to crafted symlinks confusing CRIU external\n  mount names\n  https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw\n\nIn addition, 1.5.3 fixes a number of mount-related bugs. For details,\nsee the release notes:\n\nhttps://github.com/opencontainers/runc/releases/tag/v1.5.3\n\nSigned-off-by: Jan \u010cerm\u00e1k <sairon@sairon.cz>\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>"
+    },
+    "GHSA-G2C3-J8G3-7GPW": {
+      "5a59c6a50c6a20605f4187d53ac92876258dc0f6": "package/runc: security bump to version 1.5.3\n\nFixes the following security issue:\n\n- CVE-2026-119101: host directory bind-mounted read-write into the\n  container on restore, due to crafted symlinks confusing CRIU external\n  mount names\n  https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw\n\nIn addition, 1.5.3 fixes a number of mount-related bugs. For details,\nsee the release notes:\n\nhttps://github.com/opencontainers/runc/releases/tag/v1.5.3\n\nSigned-off-by: Jan \u010cerm\u00e1k <sairon@sairon.cz>\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>"
+    },
     "CVE-2026-140095": {
       "f4bf664152a1de54bab862bd68f382363c46bc0c": "package/python-semver: security bump to version 3.2.0\n\nFix CVE-2026-140095: limit work when parsing untrusted version\nstrings. Select the unicodedata module used to compare numeric\nidentifiers.\n\nhttps://github.com/python-semver/python-semver/security/advisories/GHSA-3qgw-g8j9-rcg4\n\nSigned-off-by: James Hilliard <james.hilliard1@gmail.com>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
     },
