@@ -1,6 +1,95 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-119586": {
+      "d2c90dbbd06455c58c761afc4a623322c54efe67": "sqlite: add patches for CVE-2026-119586\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 3f3a74f250ade5aec1999a19f35e48670b5f2fcd)",
+      "f0e810d396e257430f8f6eec93bf2c7d8fb9dad8": "[Backport staging-26.11] sqlite: add patches for CVE-2026-119586 (#592670)",
+      "19c50b3046ebad08a80fb4fbbff7af05dd373f3d": "sqlite: add patches for CVE-2026-119586\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 3f3a74f250ade5aec1999a19f35e48670b5f2fcd)",
+      "ab68983dcd22f550ed6db560baaf45eb92144fcb": "sqlite: add patches for CVE-2026-119586 (#591125)",
+      "3f3a74f250ade5aec1999a19f35e48670b5f2fcd": "sqlite: add patches for CVE-2026-119586\n\nAssisted-by: Claude Code (claude-opus-5-5)"
+    },
+    "CVE-2026-124851": {
+      "a4d6327c189aa844176161e7a7f8bd139aa797eb": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
+      "27dedf02ad359ad6fc92d498b14f05749187d93a": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
+      "d1f8baec70c3ec90735c442f5e60657c5c3a6926": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
+      "b662f702a44e5f570a1fe74540e4a4d6bedaed87": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851"
+    },
+    "CVE-2026-124317": {
+      "57fee951c85f080e0e891242a5989344ef3ef2ec": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
+      "231c5ea6b99c806ad42f523ab0d0261ba691c192": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
+      "46409c65bfb4abc1fdaad42c5926a970c5182ad4": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
+      "37fa0caf8c565f57b0d4fb92c94a5406e8719bef": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703"
+    },
+    "CVE-2026-128241": {
+      "57fee951c85f080e0e891242a5989344ef3ef2ec": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
+      "231c5ea6b99c806ad42f523ab0d0261ba691c192": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
+      "46409c65bfb4abc1fdaad42c5926a970c5182ad4": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
+      "37fa0caf8c565f57b0d4fb92c94a5406e8719bef": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703"
+    },
+    "CVE-2026-134703": {
+      "57fee951c85f080e0e891242a5989344ef3ef2ec": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
+      "231c5ea6b99c806ad42f523ab0d0261ba691c192": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
+      "46409c65bfb4abc1fdaad42c5926a970c5182ad4": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
+      "37fa0caf8c565f57b0d4fb92c94a5406e8719bef": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703"
+    },
+    "CVE-2026-85644": {
+      "3ec4c485542ec76b6c52295258a1b6870c20271c": "perlPackages.XSParseKeyword: 0.48 -> 0.51\n\nfixes CVE-2026-85644\n\nChangelog: https://metacpan.org/release/PEVANS/XS-Parse-Keyword-0.51/changes\n(cherry picked from commit 5550e94d9dfed5c4440d227174ad1d63b30abfc1)",
+      "d6e2c4b33efcaf9c4f4c891822237abcf3d7e3a2": "perlPackages.XSParseKeyword: 0.48 -> 0.51\n\nfixes CVE-2026-85644\n\nChangelog: https://metacpan.org/release/PEVANS/XS-Parse-Keyword-0.51/changes\n(cherry picked from commit 5550e94d9dfed5c4440d227174ad1d63b30abfc1)",
+      "e0bdd1cb0012ae5c3fc797a3004d9003623f3eab": "perlPackages.XSParseKeyword: 0.48 -> 0.51\n\nfixes CVE-2026-85644\n\nChangelog: https://metacpan.org/release/PEVANS/XS-Parse-Keyword-0.51/changes\n(cherry picked from commit 5550e94d9dfed5c4440d227174ad1d63b30abfc1)",
+      "5550e94d9dfed5c4440d227174ad1d63b30abfc1": "perlPackages.XSParseKeyword: 0.48 -> 0.51\n\nfixes CVE-2026-85644\n\nChangelog: https://metacpan.org/release/PEVANS/XS-Parse-Keyword-0.51/changes"
+    },
+    "CVE-2026-127039": {
+      "3ffa2967082a49bf21b95805d41e0b9386c08be0": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
+      "b6f18d3aed2c88c6e18ada210385ac73fdb50cda": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
+      "446b42f0df897d445e26b6f84a4821244f48981d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
+      "1daa6b6db203311f8ae923da8cb7a39884e2035d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231"
+    },
+    "CVE-2026-127040": {
+      "3ffa2967082a49bf21b95805d41e0b9386c08be0": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
+      "b6f18d3aed2c88c6e18ada210385ac73fdb50cda": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
+      "446b42f0df897d445e26b6f84a4821244f48981d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
+      "1daa6b6db203311f8ae923da8cb7a39884e2035d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231"
+    },
+    "CVE-2026-127231": {
+      "3ffa2967082a49bf21b95805d41e0b9386c08be0": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
+      "b6f18d3aed2c88c6e18ada210385ac73fdb50cda": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
+      "446b42f0df897d445e26b6f84a4821244f48981d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
+      "1daa6b6db203311f8ae923da8cb7a39884e2035d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231"
+    },
+    "CVE-2026-128089": {
+      "5e86a2c0663902188fb9752d655b17a01a530f61": "python3Packages.dnspython: 2.9.1 -> 2.9.2\n\nfixes CVE-2026-128089\nfixes #588144\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit 7f0ce4617646270a5d585a93b351378d4a13c528)",
+      "46559936053b3a81e04792f2ebeba052011051d2": "python3Packages.dnspython: 2.9.0 -> 2.9.2\n\nChangelog: https://dnspython.readthedocs.io/en/stable/whatsnew.html#id1\nDiff: https://github.com/rthalley/dnspython/compare/v2.9.0...v2.9.2\n\nFixes: CVE-2026-128089\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit 8fb7b3eace110935c3d762ec91ccd9c3bca5f069)",
+      "e8fa5eeca2544277dfc0a92edc90c52c0175ab99": "python3Packages.dnspython: 2.9.1 -> 2.9.2\n\nfixes CVE-2026-128089\nfixes #588144\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit 7f0ce4617646270a5d585a93b351378d4a13c528)",
+      "7f0ce4617646270a5d585a93b351378d4a13c528": "python3Packages.dnspython: 2.9.1 -> 2.9.2\n\nfixes CVE-2026-128089\nfixes #588144\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>",
+      "2fcdcddb9ce80f133e4afd37f6bcec2a99784de0": "python3Packages.dnspython: 2.9.0 -> 2.9.2\n\nChangelog: https://dnspython.readthedocs.io/en/stable/whatsnew.html#id1\nDiff: https://github.com/rthalley/dnspython/compare/v2.9.0...v2.9.2\n\nFixes: CVE-2026-128089\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit 8fb7b3eace110935c3d762ec91ccd9c3bca5f069)",
+      "8fb7b3eace110935c3d762ec91ccd9c3bca5f069": "python3Packages.dnspython: 2.9.0 -> 2.9.2\n\nChangelog: https://dnspython.readthedocs.io/en/stable/whatsnew.html#id1\nDiff: https://github.com/rthalley/dnspython/compare/v2.9.0...v2.9.2\n\nFixes: CVE-2026-128089\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>"
+    },
+    "CVE-2026-130822": {
+      "7631fa1e996d678882c9ff107df57f2bfe02d043": "valkey: 9.1.3 -> 9.2.0\n\nhttps://github.com/valkey-io/valkey/releases/tag/9.2.0\n\nIncludes the fix for CVE-2026-130822.\n\nThe test helpers call /bin/kill, which does not exist in the sandbox, so\nwrite loads were never stopped. Call kill from PATH instead; the new\nforkless full sync tests fail otherwise.\n\n(cherry picked from commit 2286831dd8c66bbe7d87dc40980af691befd013f)",
+      "e9609d869cc54bf7549c93c9ca398cbede79cd64": "valkey: 9.1.3 -> 9.2.0\n\nhttps://github.com/valkey-io/valkey/releases/tag/9.2.0\n\nIncludes the fix for CVE-2026-130822.\n\nThe test helpers call /bin/kill, which does not exist in the sandbox, so\nwrite loads were never stopped. Call kill from PATH instead; the new\nforkless full sync tests fail otherwise.\n\n(cherry picked from commit 2286831dd8c66bbe7d87dc40980af691befd013f)",
+      "2286831dd8c66bbe7d87dc40980af691befd013f": "valkey: 9.1.3 -> 9.2.0\n\nhttps://github.com/valkey-io/valkey/releases/tag/9.2.0\n\nIncludes the fix for CVE-2026-130822.\n\nThe test helpers call /bin/kill, which does not exist in the sandbox, so\nwrite loads were never stopped. Call kill from PATH instead; the new\nforkless full sync tests fail otherwise."
+    },
+    "CVE-2026-84243": {
+      "95ee22a8ac09ae779d3952424f80bf88b60a06c4": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819\n\n(cherry picked from commit bd6603bf87fe2793a4d7be358a586c68d94a8ab3)",
+      "c5b31cda0871acc4e4aa72580fcae765e3a0162c": "[26.05] glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243 (#590510)",
+      "46f6141a01a29761d015c06d511d972bc68cb01c": "glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243",
+      "286d07a34667eda8076f5b7519716822320eb615": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819\n\n(cherry picked from commit bd6603bf87fe2793a4d7be358a586c68d94a8ab3)",
+      "bd6603bf87fe2793a4d7be358a586c68d94a8ab3": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819"
+    },
+    "CVE-2026-100290": {
+      "95ee22a8ac09ae779d3952424f80bf88b60a06c4": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819\n\n(cherry picked from commit bd6603bf87fe2793a4d7be358a586c68d94a8ab3)",
+      "c5b31cda0871acc4e4aa72580fcae765e3a0162c": "[26.05] glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243 (#590510)",
+      "46f6141a01a29761d015c06d511d972bc68cb01c": "glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243",
+      "286d07a34667eda8076f5b7519716822320eb615": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819\n\n(cherry picked from commit bd6603bf87fe2793a4d7be358a586c68d94a8ab3)",
+      "bd6603bf87fe2793a4d7be358a586c68d94a8ab3": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819"
+    },
+    "CVE-2026-115819": {
+      "95ee22a8ac09ae779d3952424f80bf88b60a06c4": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819\n\n(cherry picked from commit bd6603bf87fe2793a4d7be358a586c68d94a8ab3)",
+      "c5b31cda0871acc4e4aa72580fcae765e3a0162c": "[26.05] glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243 (#590510)",
+      "46f6141a01a29761d015c06d511d972bc68cb01c": "glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243",
+      "286d07a34667eda8076f5b7519716822320eb615": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819\n\n(cherry picked from commit bd6603bf87fe2793a4d7be358a586c68d94a8ab3)",
+      "bd6603bf87fe2793a4d7be358a586c68d94a8ab3": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819"
+    },
     "CVE-2026-90707": {
       "5ba9f6527fa4fcc139b16a27bce91d1f6dd57412": "[Backport release-26.11] open5gs: CVE-2026-90707 back-apply fix (#597217)",
       "e6c933178e4aa69ca9286dca5311c749a777d51c": "open5gs: CVE-2026-90707 back-apply fix\n\nResolves #563472.\n\n(cherry picked from commit 8d3e68b3ec02f9e3db7e090e44dcb22f606e3e57)",
@@ -760,11 +849,6 @@
       "24f6b43420d97cc894c536e6ad9f3ae28176b164": "python3Packages.mcp-server-git: mark as insecure\n\nRelated security issues: CVE-2026-134465, GHSA-w766-5x43-whvw\n\nFix: https://github.com/NixOS/nixpkgs/issues/592891\n(cherry picked from commit 98197b37ca2f014ea666fc09e5dca777d28a8dff)",
       "98197b37ca2f014ea666fc09e5dca777d28a8dff": "python3Packages.mcp-server-git: mark as insecure\n\nRelated security issues: CVE-2026-134465, GHSA-w766-5x43-whvw\n\nFix: https://github.com/NixOS/nixpkgs/issues/592891"
     },
-    "CVE-2026-124851": {
-      "27dedf02ad359ad6fc92d498b14f05749187d93a": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
-      "d1f8baec70c3ec90735c442f5e60657c5c3a6926": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
-      "b662f702a44e5f570a1fe74540e4a4d6bedaed87": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851"
-    },
     "CVE-2026-109908": {
       "7ff19fa1cadb366048b8df3dcc7c845a2fdb0c36": "[release-26.05] libxfont_1: patch CVE-2026-109908 and CVE-2026-109920 (#592120)",
       "b37c500f1c064d15ac7b3855bdd31e08d70a8a1e": "libxfont_1: patch CVE-2026-109908 and CVE-2026-109920\n\nbackported from libxfont2. advisory:\nhttps://lists.x.org/archives/xorg-announce/2026-November/003765.html.\n\nNot-cherry-picked-because: package dropped on unstable"
@@ -831,37 +915,11 @@
       "c896464ecc1369a92e6ec55fc78512d1c1036cf3": "ffmpeg: mitigation for CVE-2026-125209 (#592515)",
       "7a2a0e911c1a0e121a609afb0ddd0cbcdfdb4b0a": "ffmpeg: mitigation for CVE-2026-125209\n\nUpstream patch to fix dvdsubenc byte alignment issues, which was not yet\nbackported to any versions below ffmpeg 8.\nAs this corner of ffmpeg hasn't been touched in 14 years, it still applies\ncleanly."
     },
-    "CVE-2026-119586": {
-      "f0e810d396e257430f8f6eec93bf2c7d8fb9dad8": "[Backport staging-26.11] sqlite: add patches for CVE-2026-119586 (#592670)",
-      "19c50b3046ebad08a80fb4fbbff7af05dd373f3d": "sqlite: add patches for CVE-2026-119586\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 3f3a74f250ade5aec1999a19f35e48670b5f2fcd)",
-      "ab68983dcd22f550ed6db560baaf45eb92144fcb": "sqlite: add patches for CVE-2026-119586 (#591125)",
-      "3f3a74f250ade5aec1999a19f35e48670b5f2fcd": "sqlite: add patches for CVE-2026-119586\n\nAssisted-by: Claude Code (claude-opus-5-5)"
-    },
     "CVE-2026-134401": {
       "10e1436b6a0ce971d6d42becc172d79cc571e8bf": "ungoogled-chromium: 158.0.8127.36-1 -> 158.0.8127.88-1\n\nhttps://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html\n\nThis update includes 1 security fixes.\n\nCVEs:\nCVE-2026-134401\n\n(cherry picked from commit c0222128f8bf4f9e01ad3fd9890b936764735ac6)",
       "c0222128f8bf4f9e01ad3fd9890b936764735ac6": "ungoogled-chromium: 158.0.8127.36-1 -> 158.0.8127.88-1\n\nhttps://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html\n\nThis update includes 1 security fixes.\n\nCVEs:\nCVE-2026-134401",
       "147099bc835685d6ef4833d404e7973842e8ddad": "chromium,chromedriver: 158.0.8127.36 -> 158.0.8127.88\n\nhttps://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html\n\nThis update includes 1 security fixes.\n\nCVEs:\nCVE-2026-134401\n\n(cherry picked from commit d793cbbd45790f2ecd0aa844b78c868d2e676fda)",
       "d793cbbd45790f2ecd0aa844b78c868d2e676fda": "chromium,chromedriver: 158.0.8127.36 -> 158.0.8127.88\n\nhttps://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html\n\nThis update includes 1 security fixes.\n\nCVEs:\nCVE-2026-134401"
-    },
-    "CVE-2026-124317": {
-      "231c5ea6b99c806ad42f523ab0d0261ba691c192": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
-      "46409c65bfb4abc1fdaad42c5926a970c5182ad4": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
-      "37fa0caf8c565f57b0d4fb92c94a5406e8719bef": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703"
-    },
-    "CVE-2026-128241": {
-      "231c5ea6b99c806ad42f523ab0d0261ba691c192": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
-      "46409c65bfb4abc1fdaad42c5926a970c5182ad4": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
-      "37fa0caf8c565f57b0d4fb92c94a5406e8719bef": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703"
-    },
-    "CVE-2026-134703": {
-      "231c5ea6b99c806ad42f523ab0d0261ba691c192": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
-      "46409c65bfb4abc1fdaad42c5926a970c5182ad4": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
-      "37fa0caf8c565f57b0d4fb92c94a5406e8719bef": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703"
-    },
-    "CVE-2026-85644": {
-      "d6e2c4b33efcaf9c4f4c891822237abcf3d7e3a2": "perlPackages.XSParseKeyword: 0.48 -> 0.51\n\nfixes CVE-2026-85644\n\nChangelog: https://metacpan.org/release/PEVANS/XS-Parse-Keyword-0.51/changes\n(cherry picked from commit 5550e94d9dfed5c4440d227174ad1d63b30abfc1)",
-      "e0bdd1cb0012ae5c3fc797a3004d9003623f3eab": "perlPackages.XSParseKeyword: 0.48 -> 0.51\n\nfixes CVE-2026-85644\n\nChangelog: https://metacpan.org/release/PEVANS/XS-Parse-Keyword-0.51/changes\n(cherry picked from commit 5550e94d9dfed5c4440d227174ad1d63b30abfc1)",
-      "5550e94d9dfed5c4440d227174ad1d63b30abfc1": "perlPackages.XSParseKeyword: 0.48 -> 0.51\n\nfixes CVE-2026-85644\n\nChangelog: https://metacpan.org/release/PEVANS/XS-Parse-Keyword-0.51/changes"
     },
     "CVE-2026-132779": {
       "0fdb37c0f52a5e5be5073d9bd9ef53ca7d7e1c0e": "nginxStable: 1.30.7 -> 1.30.8\n\nhttps://github.com/nginx/nginx/releases/tag/release-1.30.8\n\nfixes CVE-2026-132779\n\n(cherry picked from commit cf00fffde572103c2415dfc2e0dbea0c09b0654f)",
@@ -871,21 +929,6 @@
     },
     "GHSA-9C3V-4VV2-9WRF": {
       "1f8ec121799837074b504e0caaf2dd2eecf8bb9e": "qui: 1.35.0 -> 1.36.1\n\nFixes GHSA-9c3v-4vv2-9wrf. Skip three capture tests whose fixtures are not included by Go vendoring."
-    },
-    "CVE-2026-127039": {
-      "b6f18d3aed2c88c6e18ada210385ac73fdb50cda": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
-      "446b42f0df897d445e26b6f84a4821244f48981d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
-      "1daa6b6db203311f8ae923da8cb7a39884e2035d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231"
-    },
-    "CVE-2026-127040": {
-      "b6f18d3aed2c88c6e18ada210385ac73fdb50cda": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
-      "446b42f0df897d445e26b6f84a4821244f48981d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
-      "1daa6b6db203311f8ae923da8cb7a39884e2035d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231"
-    },
-    "CVE-2026-127231": {
-      "b6f18d3aed2c88c6e18ada210385ac73fdb50cda": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
-      "446b42f0df897d445e26b6f84a4821244f48981d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231\n(cherry picked from commit 1daa6b6db203311f8ae923da8cb7a39884e2035d)",
-      "1daa6b6db203311f8ae923da8cb7a39884e2035d": "gnutls: 3.8.13 -> 3.8.14\n\nchangelog: https://github.com/gnutls/gnutls/blob/3.8.14/NEWS\ndiff: https://github.com/gnutls/gnutls/compare/3.8.13...3.8.14\n\nFixes: CVE-2026-127039, CVE-2026-127040, CVE-2026-127231"
     },
     "CVE-2026-117557": {
       "b28f86f8214ef0feddbb1ac67e17d6c3f202e342": "{sdl3-,SDL2_}image: fix CVE-2026-117557, sdl3-image: 3.4.4 -> 3.4.8 (#592008)",
@@ -933,12 +976,6 @@
       "83c8eece67110461b59bdbdad3cac80495d7bb56": "clion,rider: add knownVulnerabilities; CVE-2026-111497\n\n(cherry picked from commit 13a2f8bf07529b0f154d11916cb300034eca52a7)",
       "00b57f9ab0e68c3e720ae18cafaaa13e074b142c": "clion,rider: add knownVulnerabilities; CVE-2026-111497 (#590462)",
       "13a2f8bf07529b0f154d11916cb300034eca52a7": "clion,rider: add knownVulnerabilities; CVE-2026-111497"
-    },
-    "CVE-2026-128089": {
-      "e8fa5eeca2544277dfc0a92edc90c52c0175ab99": "python3Packages.dnspython: 2.9.1 -> 2.9.2\n\nfixes CVE-2026-128089\nfixes #588144\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit 7f0ce4617646270a5d585a93b351378d4a13c528)",
-      "7f0ce4617646270a5d585a93b351378d4a13c528": "python3Packages.dnspython: 2.9.1 -> 2.9.2\n\nfixes CVE-2026-128089\nfixes #588144\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>",
-      "2fcdcddb9ce80f133e4afd37f6bcec2a99784de0": "python3Packages.dnspython: 2.9.0 -> 2.9.2\n\nChangelog: https://dnspython.readthedocs.io/en/stable/whatsnew.html#id1\nDiff: https://github.com/rthalley/dnspython/compare/v2.9.0...v2.9.2\n\nFixes: CVE-2026-128089\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit 8fb7b3eace110935c3d762ec91ccd9c3bca5f069)",
-      "8fb7b3eace110935c3d762ec91ccd9c3bca5f069": "python3Packages.dnspython: 2.9.0 -> 2.9.2\n\nChangelog: https://dnspython.readthedocs.io/en/stable/whatsnew.html#id1\nDiff: https://github.com/rthalley/dnspython/compare/v2.9.0...v2.9.2\n\nFixes: CVE-2026-128089\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>"
     },
     "CVE-2025-6020": {
       "e534b2ab2f0dd3b704bd47cee0bb85e8ce6a7641": "linux-pam: remove obsolete patch for CVE-2025-6020",
@@ -1009,24 +1046,6 @@
     },
     "CVE-2026-131170": {
       "dc524e0409c7f17cf4dcfc93c4cc8842f2ae994a": "pretix: 2026.9.2 -> 2026.9.3\n\nhttps://pretix.eu/about/en/blog/20261120-release-2026-9-3-adyen/\nhttps://github.com/pretix/pretix/compare/v2026.9.2...v2026.9.3\n\nFixes:\nCVE-2026-131163, CVE-2026-131164, CVE-2026-131165, CVE-2026-131166,\nCVE-2026-131167, CVE-2026-131168, CVE-2026-131169, CVE-2026-131170"
-    },
-    "CVE-2026-115819": {
-      "c5b31cda0871acc4e4aa72580fcae765e3a0162c": "[26.05] glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243 (#590510)",
-      "46f6141a01a29761d015c06d511d972bc68cb01c": "glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243",
-      "286d07a34667eda8076f5b7519716822320eb615": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819\n\n(cherry picked from commit bd6603bf87fe2793a4d7be358a586c68d94a8ab3)",
-      "bd6603bf87fe2793a4d7be358a586c68d94a8ab3": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819"
-    },
-    "CVE-2026-100290": {
-      "c5b31cda0871acc4e4aa72580fcae765e3a0162c": "[26.05] glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243 (#590510)",
-      "46f6141a01a29761d015c06d511d972bc68cb01c": "glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243",
-      "286d07a34667eda8076f5b7519716822320eb615": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819\n\n(cherry picked from commit bd6603bf87fe2793a4d7be358a586c68d94a8ab3)",
-      "bd6603bf87fe2793a4d7be358a586c68d94a8ab3": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819"
-    },
-    "CVE-2026-84243": {
-      "c5b31cda0871acc4e4aa72580fcae765e3a0162c": "[26.05] glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243 (#590510)",
-      "46f6141a01a29761d015c06d511d972bc68cb01c": "glibc: 2.42-103 -> 2.42-113; fixes CVE-2026-115819, CVE-2026-100290, CVE-2026-84243",
-      "286d07a34667eda8076f5b7519716822320eb615": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819\n\n(cherry picked from commit bd6603bf87fe2793a4d7be358a586c68d94a8ab3)",
-      "bd6603bf87fe2793a4d7be358a586c68d94a8ab3": "glibc: 2.44-57 -> 2.44-79\n\nfixes CVE-2026-84243 CVE-2026-100290 CVE-2026-115819"
     },
     "CVE-2026-116366": {
       "f25a4902f27bbe2f682041fc4846f6200b2a2f0e": "clickhouse, clickhouse-lts: fix CVE-2026-116366 (#589078)",
@@ -1221,10 +1240,6 @@
     "CVE-2026-127178": {
       "0cffa7aa1971e9f199fab0e80b4dd20588c536c0": "postfixadmin: 4.0.5 -> 4.0.7\n\nhttps://github.com/postfixadmin/postfixadmin/releases/tag/v4.0.7\n\nFixes CVE-2026-127178\nCloses #590429\n\n(cherry picked from commit a463f6d336f8aeaa282c15d893d8cf03cbc1fde9)",
       "a463f6d336f8aeaa282c15d893d8cf03cbc1fde9": "postfixadmin: 4.0.5 -> 4.0.7\n\nhttps://github.com/postfixadmin/postfixadmin/releases/tag/v4.0.7\n\nFixes CVE-2026-127178\nCloses #590429"
-    },
-    "CVE-2026-130822": {
-      "e9609d869cc54bf7549c93c9ca398cbede79cd64": "valkey: 9.1.3 -> 9.2.0\n\nhttps://github.com/valkey-io/valkey/releases/tag/9.2.0\n\nIncludes the fix for CVE-2026-130822.\n\nThe test helpers call /bin/kill, which does not exist in the sandbox, so\nwrite loads were never stopped. Call kill from PATH instead; the new\nforkless full sync tests fail otherwise.\n\n(cherry picked from commit 2286831dd8c66bbe7d87dc40980af691befd013f)",
-      "2286831dd8c66bbe7d87dc40980af691befd013f": "valkey: 9.1.3 -> 9.2.0\n\nhttps://github.com/valkey-io/valkey/releases/tag/9.2.0\n\nIncludes the fix for CVE-2026-130822.\n\nThe test helpers call /bin/kill, which does not exist in the sandbox, so\nwrite loads were never stopped. Call kill from PATH instead; the new\nforkless full sync tests fail otherwise."
     },
     "CVE-2026-48841": {
       "8bc720b3e59ef61161835a961492af1ec0725338": "php86: 8.6.0RC4 -> 8.6.0\n\nChanges: https://github.com/php/php-src/blob/php-8.6.0/NEWS\n\nAlso updates the bundled uriparser to 1.0.3 (CVE-2026-48841), from RC5.\n\nAssisted-by: Claude Code (Claude Opus 5.5)"

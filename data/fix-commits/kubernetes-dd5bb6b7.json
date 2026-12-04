@@ -1,17 +1,26 @@
 {
   "vcs_url": "https://github.com/kubernetes/kubernetes",
   "vulnerabilities": {
-    "CVE-2026-116587": {
-      "c87af0b8186e0c95ec762fea9e4430605c52eaa4": "Merge pull request #143657 from H3xKatana/bump-go-jose-v4.1.7\n\nBump go-jose to v4.1.7 for CVE-2026-116587",
-      "b81418cfc0c93ab1cd166fba43946933769df35d": "Bump go-jose to v4.1.7 for CVE-2026-116587\n\nv4.1.5 is vulnerable to a denial of service when parsing crafted JWKs.\nv4.1.7 also fixes GHSA-r39w-98wm-9pp6, GHSA-27pc-rm86-68pq,\nGHSA-p9j4-2j95-j4rv, GHSA-v6h2-qj3f-2h6v and GHSA-c67m-wr4h-2ccg.\n\nGenerated with hack/pin-dependency.sh and hack/update-vendor.sh.\n\nSigned-off-by: 0xkatana <H3xKatana@users.noreply.github.com>"
-    },
     "CVE-2026-78661": {
+      "5a96133c2e5723ce1e56fe14b0beebe597be36e3": "Merge pull request #143802 from aelmanaa/automated-cherry-pick-of-#143642-upstream-release-1.37\n\n[release-1.37] Automated cherry pick of #143642: Bump golang.org/x/net to v0.62.0 for CVE-2026-78661, CVE-2026-97045 and related",
+      "cb4612bd4cf87808c6c154656dd4ef7d3658ca1a": "Automated cherry pick of #143642: Bump golang.org/x/net to 0.62.0 for cve-2026-78661 and cve-2026-97045\n\n(cherry picked from commit bd872cb03cd0ab35a4ecc65c393317552d47bb3d,\nconflicts resolved by regenerating go.mod/go.sum/vendor)",
+      "8c329c9d1e4f6823fcfca71105c45aaec5d6c0e2": "bump golang.org/x/net to v0.62.0 and golang.org/x/text to v0.43.0 for CVE-2026-78661, CVE-2026-97045 and related\n\nBackport of #143642 to release-1.37. Fixes GO-2026-6603, GO-2026-6610,\nGO-2026-6611, GO-2026-6612, GO-2026-6617 (x/net/http2), GO-2026-6860,\nGO-2026-6866 (x/net/html) and GO-2026-6629 (x/text).\n\ngolang.org/x/net v0.62.0 requires golang.org/x/text v0.43.0, which pulls\nthe remaining golang.org/x bumps via minimum version selection:\n  golang.org/x/net    v0.57.0 -> v0.62.0\n  golang.org/x/text   v0.40.0 -> v0.43.0\n  golang.org/x/crypto v0.54.0 -> v0.58.0\n  golang.org/x/sys    v0.47.0 -> v0.49.0\n  golang.org/x/term   v0.45.0 -> v0.47.0\n  golang.org/x/sync   v0.22.0 -> v0.24.0\n  golang.org/x/tools  v0.47.0 -> v0.51.0\n  golang.org/x/mod    v0.37.0 -> v0.41.0 (indirect)\n\nGenerated with hack/pin-dependency.sh golang.org/x/net v0.62.0 and\nhack/update-vendor.sh.\n\n(cherry picked from commit bd872cb03cd0ab35a4ecc65c393317552d47bb3d,\nconflicts resolved by regenerating go.mod/go.sum/vendor)",
       "512785fb4cdbee732c2b1890709293ac27305252": "Merge pull request #143642 from yue9944882/bump-golang-net-cve\n\nBump golang.org/x/net to 0.62.0 for cve-2026-78661 and cve-2026-97045",
       "bd872cb03cd0ab35a4ecc65c393317552d47bb3d": "bump golang.org/x/net to 0.62.0 for cve-2026-78661 and cve-2026-97045\n\nSigned-off-by: Min Jin <minkimzz@amazon.com>"
     },
     "CVE-2026-97045": {
+      "5a96133c2e5723ce1e56fe14b0beebe597be36e3": "Merge pull request #143802 from aelmanaa/automated-cherry-pick-of-#143642-upstream-release-1.37\n\n[release-1.37] Automated cherry pick of #143642: Bump golang.org/x/net to v0.62.0 for CVE-2026-78661, CVE-2026-97045 and related",
+      "cb4612bd4cf87808c6c154656dd4ef7d3658ca1a": "Automated cherry pick of #143642: Bump golang.org/x/net to 0.62.0 for cve-2026-78661 and cve-2026-97045\n\n(cherry picked from commit bd872cb03cd0ab35a4ecc65c393317552d47bb3d,\nconflicts resolved by regenerating go.mod/go.sum/vendor)",
+      "8c329c9d1e4f6823fcfca71105c45aaec5d6c0e2": "bump golang.org/x/net to v0.62.0 and golang.org/x/text to v0.43.0 for CVE-2026-78661, CVE-2026-97045 and related\n\nBackport of #143642 to release-1.37. Fixes GO-2026-6603, GO-2026-6610,\nGO-2026-6611, GO-2026-6612, GO-2026-6617 (x/net/http2), GO-2026-6860,\nGO-2026-6866 (x/net/html) and GO-2026-6629 (x/text).\n\ngolang.org/x/net v0.62.0 requires golang.org/x/text v0.43.0, which pulls\nthe remaining golang.org/x bumps via minimum version selection:\n  golang.org/x/net    v0.57.0 -> v0.62.0\n  golang.org/x/text   v0.40.0 -> v0.43.0\n  golang.org/x/crypto v0.54.0 -> v0.58.0\n  golang.org/x/sys    v0.47.0 -> v0.49.0\n  golang.org/x/term   v0.45.0 -> v0.47.0\n  golang.org/x/sync   v0.22.0 -> v0.24.0\n  golang.org/x/tools  v0.47.0 -> v0.51.0\n  golang.org/x/mod    v0.37.0 -> v0.41.0 (indirect)\n\nGenerated with hack/pin-dependency.sh golang.org/x/net v0.62.0 and\nhack/update-vendor.sh.\n\n(cherry picked from commit bd872cb03cd0ab35a4ecc65c393317552d47bb3d,\nconflicts resolved by regenerating go.mod/go.sum/vendor)",
       "512785fb4cdbee732c2b1890709293ac27305252": "Merge pull request #143642 from yue9944882/bump-golang-net-cve\n\nBump golang.org/x/net to 0.62.0 for cve-2026-78661 and cve-2026-97045",
       "bd872cb03cd0ab35a4ecc65c393317552d47bb3d": "bump golang.org/x/net to 0.62.0 for cve-2026-78661 and cve-2026-97045\n\nSigned-off-by: Min Jin <minkimzz@amazon.com>"
+    },
+    "CVE-2026-78663": {
+      "cf7af2ae6fefd5b85629d98a91635211c57553fa": "Merge pull request #144424 from kaihulme/automated-cherry-pick-of-#143642-upstream-release-1.36\n\n[release-1.36] Automated cherry pick of #143642: Bump golang.org/x/net to v0.62.0 for CVE-2026-78663 and related"
+    },
+    "CVE-2026-116587": {
+      "c87af0b8186e0c95ec762fea9e4430605c52eaa4": "Merge pull request #143657 from H3xKatana/bump-go-jose-v4.1.7\n\nBump go-jose to v4.1.7 for CVE-2026-116587",
+      "b81418cfc0c93ab1cd166fba43946933769df35d": "Bump go-jose to v4.1.7 for CVE-2026-116587\n\nv4.1.5 is vulnerable to a denial of service when parsing crafted JWKs.\nv4.1.7 also fixes GHSA-r39w-98wm-9pp6, GHSA-27pc-rm86-68pq,\nGHSA-p9j4-2j95-j4rv, GHSA-v6h2-qj3f-2h6v and GHSA-c67m-wr4h-2ccg.\n\nGenerated with hack/pin-dependency.sh and hack/update-vendor.sh.\n\nSigned-off-by: 0xkatana <H3xKatana@users.noreply.github.com>"
     },
     "GHSA-R39W-98WM-9PP6": {
       "b81418cfc0c93ab1cd166fba43946933769df35d": "Bump go-jose to v4.1.7 for CVE-2026-116587\n\nv4.1.5 is vulnerable to a denial of service when parsing crafted JWKs.\nv4.1.7 also fixes GHSA-r39w-98wm-9pp6, GHSA-27pc-rm86-68pq,\nGHSA-p9j4-2j95-j4rv, GHSA-v6h2-qj3f-2h6v and GHSA-c67m-wr4h-2ccg.\n\nGenerated with hack/pin-dependency.sh and hack/update-vendor.sh.\n\nSigned-off-by: 0xkatana <H3xKatana@users.noreply.github.com>"

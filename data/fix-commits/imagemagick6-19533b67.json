@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/imagemagick/imagemagick6",
   "vulnerabilities": {
+    "GHSA-2F4J-MW5X-PWJ5": {
+      "976155471c9855e40b3e103086e686e9a5275335": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-2f4j-mw5x-pwj5"
+    },
     "GHSA-4952-2PJG-H8H8": {
       "444a360366090b0c11dfc01ed9ce277480f4c702": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-4952-2pjg-h8h8"
     },
