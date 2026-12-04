@@ -1,6 +1,10 @@
 {
   "vcs_url": "https://github.com/apache/airflow",
   "vulnerabilities": {
+    "GHSA-37G9-W4HG-H9QR": {
+      "4fca14c4590bd039a3450ac0c3b57585154671c8": "[v3-4-test] Bump ws to 8.23.1 in the React plugin template (#78117) (#78119)\n\nws 8.22.1 is affected by GHSA-37g9-w4hg-h9qr, a memory exhaustion DoS\nthrough unbounded automatic pong responses. It is fixed in 8.23.0.\n\nws is only a transitive dev dependency of the template's test tooling.\nOnly the ws entry of pnpm-lock.yaml changes.\n(cherry picked from commit 61e9b38166bc7106b8f7d13a9df729eeb82564c4)\n\nCo-authored-by: Rahul Vats <43964496+vatsrahul1001@users.noreply.github.com>\nCo-authored-by: Claude <noreply@anthropic.com>",
+      "61e9b38166bc7106b8f7d13a9df729eeb82564c4": "Bump ws to 8.23.1 in the React plugin template (#78117)\n\nws 8.22.1 is affected by GHSA-37g9-w4hg-h9qr, a memory exhaustion DoS\nthrough unbounded automatic pong responses. It is fixed in 8.23.0.\n\nws is only a transitive dev dependency of the template's test tooling.\nOnly the ws entry of pnpm-lock.yaml changes.\n\nCo-authored-by: Claude <noreply@anthropic.com>"
+    },
     "GHSA-P6PP-M3F8-5C89": {
       "8ad4d615e74ef29897886076bdd77780ecef81fb": "Bump Java SDK Jackson to 2.22.4 for high-severity advisories (#76670)\n\njackson-core 2.22.2 is affected by GHSA-p6pp-m3f8-5c89 and\nGHSA-7hhh-6rmp-j9qf, and jackson-databind 2.22.2 by GHSA-wv8q-qhhj-9h54\nand GHSA-cxp5-3px4-pw24, all high severity and fixed from 2.22.3. The SDK\npulls them into every Java Dag project, and dependency review rejects PRs\nwhose dependency snapshot includes them. The YAML and JSR-310 modules move\nwith them to stay on one Jackson release, and the trust list is\nregenerated so the Gradle build verifies the new artifacts.\n\nClaude-Session: https://claude.ai/code/session_01BVx6g7jkA4GssqTQRrKRSj"
     },

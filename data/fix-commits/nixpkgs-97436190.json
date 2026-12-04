@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-90707": {
+      "5ba9f6527fa4fcc139b16a27bce91d1f6dd57412": "[Backport release-26.11] open5gs: CVE-2026-90707 back-apply fix (#597217)",
+      "e6c933178e4aa69ca9286dca5311c749a777d51c": "open5gs: CVE-2026-90707 back-apply fix\n\nResolves #563472.\n\n(cherry picked from commit 8d3e68b3ec02f9e3db7e090e44dcb22f606e3e57)",
+      "801eab1b9bef35ab373ae346effbb87f88b7aaf0": "open5gs: CVE-2026-90707 back-apply fix (#596678)",
+      "8d3e68b3ec02f9e3db7e090e44dcb22f606e3e57": "open5gs: CVE-2026-90707 back-apply fix\n\nResolves #563472."
+    },
     "GHSA-5J82-R5FW-73XP": {
       "e0b3006adcd0424fffcedd6eba232b6618ffc9b9": "mastodon: 4.6.12 -> 4.6.13\n\nhttps://github.com/mastodon/mastodon/releases/tag/v4.6.13\n\nFixes GHSA-5j82-r5fw-73xp\n\nNot-cherry-picked-because: master is on 4.7.x",
       "e8fc616163d06aedc9cc3d2da0de3300bb8b6485": "mastodon: 4.7.6 -> 4.7.7\n\nhttps://github.com/mastodon/mastodon/releases/tag/v4.7.7\n\nFixes GHSA-5j82-r5fw-73xp\n\n(cherry picked from commit 1a221cd042a4ece3d25f52cfa5c6a48f52ab8692)",
@@ -339,6 +345,12 @@
       "1185313c1e64ed002f02ae543787edf37df34869": "shapelib: fix CVE-2026-133217\n\nReference #591295\n\n(cherry picked from commit ab58a88e6afd79c88cc8dd000b5e1afad7a277e1)",
       "353fa5fbe70ffeb85e325d69a6911738f750b088": "shapelib: fix CVE-2026-133217 (#593122)",
       "ab58a88e6afd79c88cc8dd000b5e1afad7a277e1": "shapelib: fix CVE-2026-133217\n\nReference #591295"
+    },
+    "CVE-2026-73229": {
+      "48e93841ad7f6834d2acabe8247181bdbe5be7d9": "python3Packages.djangorestframework_3_17: 3.17.1 -> 3.17.2\nFixes CVE-2026-73229 and CVE-2026-73228\nhttps://github.com/encode/django-rest-framework/compare/3.17.1...3.17.2"
+    },
+    "CVE-2026-73228": {
+      "48e93841ad7f6834d2acabe8247181bdbe5be7d9": "python3Packages.djangorestframework_3_17: 3.17.1 -> 3.17.2\nFixes CVE-2026-73229 and CVE-2026-73228\nhttps://github.com/encode/django-rest-framework/compare/3.17.1...3.17.2"
     },
     "CVE-2026-41401": {
       "692198983fe8939b3b7994d54bd267db020c2ea1": "libyang: 3.13.6 -> 6.4.13\n\nChangelog:\nhttps://github.com/CESNET/libyang/compare/v3.13.6...v6.4.13\nhttps://github.com/CESNET/libyang/releases/tag/v6.4.13\nhttps://github.com/CESNET/libyang/releases/tag/v5.8.6\nhttps://github.com/CESNET/libyang/releases/tag/v5.4.9\nhttps://github.com/CESNET/libyang/releases/tag/v4.2.2\n\nFixes CVE-2026-41401.\n\n(cherry picked from commit 71f0b838dd78e9199b0f82002cb43188ac1cf11e)",
