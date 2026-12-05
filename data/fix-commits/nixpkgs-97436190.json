@@ -1,18 +1,25 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-134856": {
+      "157c23005a848a7ae365d12c0160a94ae97da724": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 68f5bae2196025dfd1a2a24afea67c0687d3c107)",
+      "31c84d8f0ed876599426a2b309eb56a27417ac83": "snes9x: patch CVE-2026-134856; libretro.snes9x: 0-unstable-2026-09-24 -> 0-unstable-2026-12-04 (#593317)",
+      "68f5bae2196025dfd1a2a24afea67c0687d3c107": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)"
+    },
+    "CVE-2026-124851": {
+      "73ea0128c41487160cb447f373027e2655f70048": "mercurial: 7.2.4 -> 7.2.6\n\n7.2.6 is a critical security release fixing HG-SA-2026-001 to 004\n(arbitrary code execution via archive, cache poisoning integrity\nbypass, write through symlink during parallel update, config injection\nthrough malformed .hgsub). 7.2.5 also updated the vendored and Rust\nzstd for CVE-2026-124851 and other Rust dependencies with RUSTSEC\nadvisories.\n\nChangelog: https://mercurial-scm.org/relnotes/7.2\n(cherry picked from commit 4927cf152edac1866a3fad7b0c44975e6873eb38)",
+      "4927cf152edac1866a3fad7b0c44975e6873eb38": "mercurial: 7.2.4 -> 7.2.6\n\n7.2.6 is a critical security release fixing HG-SA-2026-001 to 004\n(arbitrary code execution via archive, cache poisoning integrity\nbypass, write through symlink during parallel update, config injection\nthrough malformed .hgsub). 7.2.5 also updated the vendored and Rust\nzstd for CVE-2026-124851 and other Rust dependencies with RUSTSEC\nadvisories.\n\nChangelog: https://mercurial-scm.org/relnotes/7.2",
+      "a4d6327c189aa844176161e7a7f8bd139aa797eb": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
+      "27dedf02ad359ad6fc92d498b14f05749187d93a": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
+      "d1f8baec70c3ec90735c442f5e60657c5c3a6926": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
+      "b662f702a44e5f570a1fe74540e4a4d6bedaed87": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851"
+    },
     "CVE-2026-119586": {
       "d2c90dbbd06455c58c761afc4a623322c54efe67": "sqlite: add patches for CVE-2026-119586\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 3f3a74f250ade5aec1999a19f35e48670b5f2fcd)",
       "f0e810d396e257430f8f6eec93bf2c7d8fb9dad8": "[Backport staging-26.11] sqlite: add patches for CVE-2026-119586 (#592670)",
       "19c50b3046ebad08a80fb4fbbff7af05dd373f3d": "sqlite: add patches for CVE-2026-119586\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 3f3a74f250ade5aec1999a19f35e48670b5f2fcd)",
       "ab68983dcd22f550ed6db560baaf45eb92144fcb": "sqlite: add patches for CVE-2026-119586 (#591125)",
       "3f3a74f250ade5aec1999a19f35e48670b5f2fcd": "sqlite: add patches for CVE-2026-119586\n\nAssisted-by: Claude Code (claude-opus-5-5)"
-    },
-    "CVE-2026-124851": {
-      "a4d6327c189aa844176161e7a7f8bd139aa797eb": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
-      "27dedf02ad359ad6fc92d498b14f05749187d93a": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
-      "d1f8baec70c3ec90735c442f5e60657c5c3a6926": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851\n(cherry picked from commit b662f702a44e5f570a1fe74540e4a4d6bedaed87)",
-      "b662f702a44e5f570a1fe74540e4a4d6bedaed87": "zstd: 1.5.7 -> 1.6.0\n\nchangelog: https://github.com/meta/zstd/releases/tag/v1.6.0\ndiff: https://github.com/meta/zstd/compare/v1.5.7...v1.6.0\n\nFixes: CVE-2026-124851"
     },
     "CVE-2026-124317": {
       "57fee951c85f080e0e891242a5989344ef3ef2ec": "expat: 2.10.0 -> 2.11.0\n\nblog: https://blog.hartwork.org/posts/expat-2-11-0-released/\nchangelog: https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/Changes\ndiff: https://github.com/libexpat/libexpat/compare/R_2_10_0...R_2_11_0\n\nFixes: CVE-2026-124317, CVE-2026-128241, CVE-2026-134703\n(cherry picked from commit 37fa0caf8c565f57b0d4fb92c94a5406e8719bef)",
