@@ -2,10 +2,10 @@
   "vcs_url": "https://github.com/microsoft/playwright",
   "vulnerabilities": {
     "GHSA-W3GC-668G-RF8F": {
-      "96157d4a6bf8b689b300d83e8466e95502641cc6": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| cross-spawn | 7.1.0 | 7.1.1 | 2026-11-28 | 1,527,999 | high: GHSA-w3gc-668g-rf8f |\n\nNot rolled:\n- minimatch 11.0.9 (low, GHSA-3924-r96c-gp9w): fixed versions are newer than 7 days (11.0.10 on 2026-11-30)"
+      "9002eada0d7e615176b85f8f17928e6e179a489b": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| cross-spawn | 7.1.0 | 7.1.2 | 2026-11-29 | 90,711,580 | high: GHSA-w3gc-668g-rf8f |\n\nNot rolled:\n- minimatch 11.0.9 (low, GHSA-3924-r96c-gp9w): fixed versions are newer than 7 days (11.0.10 on 2026-11-30)"
     },
     "GHSA-3924-R96C-GP9W": {
-      "96157d4a6bf8b689b300d83e8466e95502641cc6": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| cross-spawn | 7.1.0 | 7.1.1 | 2026-11-28 | 1,527,999 | high: GHSA-w3gc-668g-rf8f |\n\nNot rolled:\n- minimatch 11.0.9 (low, GHSA-3924-r96c-gp9w): fixed versions are newer than 7 days (11.0.10 on 2026-11-30)"
+      "9002eada0d7e615176b85f8f17928e6e179a489b": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| cross-spawn | 7.1.0 | 7.1.2 | 2026-11-29 | 90,711,580 | high: GHSA-w3gc-668g-rf8f |\n\nNot rolled:\n- minimatch 11.0.9 (low, GHSA-3924-r96c-gp9w): fixed versions are newer than 7 days (11.0.10 on 2026-11-30)"
     },
     "GHSA-64VR-G452-QVP3": {
       "623b2e6bc85497aceb861a89a1cdbde898685b3b": "chore: bump vite  dependency 5.0.13->5.4.6 (#32672)\n\nFixes the following:\r\n\r\n```\r\nnpm audit report\r\n\r\nvite  5.0.0 - 5.2.13\r\nSeverity: moderate\r\nVite DOM Clobbering gadget found in vite bundled scripts that leads to XSS - https://github.com/advisories/GHSA-64vr-g452-qvp3\r\n```"
