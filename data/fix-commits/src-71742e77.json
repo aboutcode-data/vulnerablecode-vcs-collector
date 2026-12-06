@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/openbsd/src",
   "vulnerabilities": {
+    "CVE-2026-40558": {
+      "c1985405a5a491d9087ff2d1f20873a65972d050": "Net::FTP connects to the server from the PASV reply\n\nhttps://lists.security.metacpan.org/cve-announce/msg/45518672/\n\nNet::FTP connects the passive data channel to the address named in\nthe server's PASV reply.\n\nFix for CVE-2026-40558"
+    },
     "GHSA-QCP5-98C5-HVH7": {
       "b26b5eeaca42706a49e9474ad25eb8a0f37a5201": "Update to pkgconf 3.0.11\n\nno concerns by sthen and jca\n\n* Security fixes:\n  - Package paths are accepted only in queries made directly on the command\n    line, not in Requires or Requires.private.  This prevents a crafted pc(5)\n    file from causing infinite recursion by requiring itself through a path.\n    See GHSA-qcp5-98c5-hvh7.\n  - Limit the bytecode produced when a variable is repeatedly redefined in\n    terms of itself.  This prevents a crafted pc(5) file from causing\n    exponential memory growth through self-referential variable expansion.\n    See GHSA-fr7f-m8jv-4qcm.\n\n* Documentation and command-line help:\n  - List the existing --debug and --license-file options in --help output.\n    Patch by Andrej730.\n\nhttps://github.com/pkgconf/pkgconf/blob/pkgconf-3.0.11/NEWS"
     },

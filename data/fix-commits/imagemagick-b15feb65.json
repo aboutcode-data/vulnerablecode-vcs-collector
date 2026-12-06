@@ -1,6 +1,10 @@
 {
   "vcs_url": "https://github.com/imagemagick/imagemagick",
   "vulnerabilities": {
+    "GHSA-CW9M-JMWJ-27W4": {
+      "c9b80a95e9ade05a7f7211643ea12e5cbe08dd28": "Simplified patch for GHSA-cw9m-jmwj-27w4.",
+      "33ac14f40db604c05f6ed432359ce0e38bfc90b2": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-cw9m-jmwj-27w4"
+    },
     "GHSA-5GG9-P566-Q4CG": {
       "d183d8cfaa7ce52900d0f3a16300abcdb1150663": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-5gg9-p566-q4cg"
     },
@@ -9,9 +13,6 @@
     },
     "GHSA-J3XX-GX3G-J8QH": {
       "12cd24e8e5d048334b6e438d11f11725e11997ec": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-j3xx-gx3g-j8qh"
-    },
-    "GHSA-CW9M-JMWJ-27W4": {
-      "33ac14f40db604c05f6ed432359ce0e38bfc90b2": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-cw9m-jmwj-27w4"
     },
     "GHSA-QCXQ-QCC7-C3V2": {
       "6c9947466627d3c05adf96957bbc2c10afb3cae5": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-qcxq-qcc7-c3v2"

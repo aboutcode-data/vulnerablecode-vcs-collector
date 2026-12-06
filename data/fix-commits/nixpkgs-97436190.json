@@ -2,6 +2,7 @@
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
     "CVE-2026-134856": {
+      "32dd12ac06ca10ee666da419f89948b5acea7753": "[Backport release-26.11] snes9x: patch CVE-2026-134856; libretro.snes9x: 0-unstable-2026-09-24 -> 0-unstable-2026-12-04 (#597737)",
       "157c23005a848a7ae365d12c0160a94ae97da724": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 68f5bae2196025dfd1a2a24afea67c0687d3c107)",
       "31c84d8f0ed876599426a2b309eb56a27417ac83": "snes9x: patch CVE-2026-134856; libretro.snes9x: 0-unstable-2026-09-24 -> 0-unstable-2026-12-04 (#593317)",
       "68f5bae2196025dfd1a2a24afea67c0687d3c107": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)"
@@ -370,6 +371,9 @@
       "c560eb11ee403355838327976d76ed385aa8345f": "umami: patch for GHSA-vhf9-rcmp-v5fc/CVE-2026-138445\n\nUpstream has not yet released a version with the patch.\n\nCloses #595548\n\n(cherry picked from commit ba67aa29f41274aa7e48bb2b44940c9e0e9a829a)",
       "18012618136628e96684b214d2ee4f63c337bd8f": "umami: patch for GHSA-vhf9-rcmp-v5fc/CVE-2026-138445 (#595622)",
       "ba67aa29f41274aa7e48bb2b44940c9e0e9a829a": "umami: patch for GHSA-vhf9-rcmp-v5fc/CVE-2026-138445\n\nUpstream has not yet released a version with the patch.\n\nCloses #595548"
+    },
+    "CVE-2026-126049": {
+      "b80b18d46d40b12756b577d7c209fffa3619893b": "gwenhywfar: 5.14.2 -> 5.14.4\n\nCVE-2026-126049\nFixes #586712"
     },
     "CVE-2026-116734": {
       "18b29685633d8d610a39022f367ac64b60d6aa24": "[Backport release-26.05] flatcc: fix CVE-2026-116734 (#595122)",
