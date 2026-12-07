@@ -1,6 +1,22 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-126765": {
+      "bc6fddd60cb11980a6f453e0c8dbbd9e679d5cad": "[26.05] glibc: 2.42-113 -> 2.42-118; fix CVE-2026-126765, CVE-2026-124024 (#595279)",
+      "617cb044dd37d88c1f29e09375b73862c6e866f4": "[Backport staging-26.11] glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#596542)",
+      "55dbdbd75bf958399538d061ca4c54f26c6e7097": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765\n\n(cherry picked from commit bc2fed1abffffcc45ef9ba02993fc83898e39fc1)",
+      "7d622ab053fd97dc5a0a6fa036bb080854c0e088": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#595269)",
+      "e262521c9b901b535fc8623f21ed3cba75edad45": "glibc: 2.42-113 -> 2.42-118; fix CVE-2026-126765, CVE-2026-124024",
+      "bc2fed1abffffcc45ef9ba02993fc83898e39fc1": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765"
+    },
+    "CVE-2026-124024": {
+      "bc6fddd60cb11980a6f453e0c8dbbd9e679d5cad": "[26.05] glibc: 2.42-113 -> 2.42-118; fix CVE-2026-126765, CVE-2026-124024 (#595279)",
+      "617cb044dd37d88c1f29e09375b73862c6e866f4": "[Backport staging-26.11] glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#596542)",
+      "55dbdbd75bf958399538d061ca4c54f26c6e7097": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765\n\n(cherry picked from commit bc2fed1abffffcc45ef9ba02993fc83898e39fc1)",
+      "7d622ab053fd97dc5a0a6fa036bb080854c0e088": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#595269)",
+      "e262521c9b901b535fc8623f21ed3cba75edad45": "glibc: 2.42-113 -> 2.42-118; fix CVE-2026-126765, CVE-2026-124024",
+      "bc2fed1abffffcc45ef9ba02993fc83898e39fc1": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765"
+    },
     "CVE-2026-134856": {
       "32dd12ac06ca10ee666da419f89948b5acea7753": "[Backport release-26.11] snes9x: patch CVE-2026-134856; libretro.snes9x: 0-unstable-2026-09-24 -> 0-unstable-2026-12-04 (#597737)",
       "157c23005a848a7ae365d12c0160a94ae97da724": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 68f5bae2196025dfd1a2a24afea67c0687d3c107)",
@@ -180,18 +196,6 @@
       "082dff6af47eecf6c2569d4975d8fc74f674fcc8": "python3Packages.django_6: 6.1.3 -> 6.1.4\n\nhttps://docs.djangoproject.com/en/6.1/releases/6.1.4/\nhttps://www.djangoproject.com/weblog/2026/dec/02/security-releases/\n\nFixes:\nCVE-2026-115868, CVE-2026-125673, CVE-2026-119642, CVE-2026-127929,\nCVE-2026-132809, CVE-2026-132092"
     },
     "CVE-2026-121758": {
-      "617cb044dd37d88c1f29e09375b73862c6e866f4": "[Backport staging-26.11] glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#596542)",
-      "55dbdbd75bf958399538d061ca4c54f26c6e7097": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765\n\n(cherry picked from commit bc2fed1abffffcc45ef9ba02993fc83898e39fc1)",
-      "7d622ab053fd97dc5a0a6fa036bb080854c0e088": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#595269)",
-      "bc2fed1abffffcc45ef9ba02993fc83898e39fc1": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765"
-    },
-    "CVE-2026-124024": {
-      "617cb044dd37d88c1f29e09375b73862c6e866f4": "[Backport staging-26.11] glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#596542)",
-      "55dbdbd75bf958399538d061ca4c54f26c6e7097": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765\n\n(cherry picked from commit bc2fed1abffffcc45ef9ba02993fc83898e39fc1)",
-      "7d622ab053fd97dc5a0a6fa036bb080854c0e088": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#595269)",
-      "bc2fed1abffffcc45ef9ba02993fc83898e39fc1": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765"
-    },
-    "CVE-2026-126765": {
       "617cb044dd37d88c1f29e09375b73862c6e866f4": "[Backport staging-26.11] glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#596542)",
       "55dbdbd75bf958399538d061ca4c54f26c6e7097": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765\n\n(cherry picked from commit bc2fed1abffffcc45ef9ba02993fc83898e39fc1)",
       "7d622ab053fd97dc5a0a6fa036bb080854c0e088": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#595269)",
