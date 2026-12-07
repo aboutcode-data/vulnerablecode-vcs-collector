@@ -372,6 +372,9 @@
       "18012618136628e96684b214d2ee4f63c337bd8f": "umami: patch for GHSA-vhf9-rcmp-v5fc/CVE-2026-138445 (#595622)",
       "ba67aa29f41274aa7e48bb2b44940c9e0e9a829a": "umami: patch for GHSA-vhf9-rcmp-v5fc/CVE-2026-138445\n\nUpstream has not yet released a version with the patch.\n\nCloses #595548"
     },
+    "CVE-2022-33047": {
+      "f70a8b8456d86afbab0e9b443e290840b569d63b": "otfcc: remove\n\nRepo was archived June 2022.\n\nCVE-2022-33047 and 86 more med/low, though most appear to be automated asan output that mitre approved in bulk.\nhttps://nvd.nist.gov/vuln/search?sortOrder=3&sortDirection=1&keyword=%22OTFCC%22&resultType=records"
+    },
     "CVE-2026-126049": {
       "b80b18d46d40b12756b577d7c209fffa3619893b": "gwenhywfar: 5.14.2 -> 5.14.4\n\nCVE-2026-126049\nFixes #586712"
     },
