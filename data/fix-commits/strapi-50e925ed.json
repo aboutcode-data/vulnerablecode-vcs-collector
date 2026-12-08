@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/strapi/strapi",
   "vulnerabilities": {
+    "GHSA-GHV9-86VM-4V8M": {
+      "e93672b6dc6737554bc80008393fd61b1daa8e40": "fix(deps): bump cross-spawn to fix GHSA-ghv9-86vm-4v8m (#29052)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
     "GHSA-P4F5-76Q4-FFQ7": {
       "51262864ac31be4af4aba1867103e64b62833b32": "fix(deps): bump vite to 6.4.6 (#28880)\n\n@strapi/admin and @strapi/strapi pin vite to exactly 6.4.5, which is in\nthe affected range of GHSA-p4f5-76q4-ffq7 (critical: RCE / arbitrary file\nread through the __vite-browser-external virtual module when the dev\nserver is exposed with --host). The fix shipped in vite 6.4.6. Because\nthe pin is exact, users cannot pick up the patch without an overrides\nentry, so bump the pin.\n\nvite 6.4.6 has the same dependencies and peer dependencies as 6.4.5; the\nlockfile change is limited to the version, resolution and checksum.\n\nFixes #28744\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
     },
