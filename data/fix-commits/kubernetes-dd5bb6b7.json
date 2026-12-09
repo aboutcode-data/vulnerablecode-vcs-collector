@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/kubernetes/kubernetes",
   "vulnerabilities": {
+    "GHSA-49PP-H3PG-V763": {
+      "1aa32ee733fe088640d8f7c5ec5c827041fe9634": "Bump to otel v1.48.0\n\nSee\nhttps://github.com/open-telemetry/opentelemetry-go/releases/tag/v1.48.0\nand\nhttps://github.com/open-telemetry/opentelemetry-go-contrib/releases/tag/v1.48.0\nfor details.\n\nThis fixes GHSA-49pp-h3pg-v763, see\nhttps://github.com/open-telemetry/opentelemetry-go/security/advisories/GHSA-49pp-h3pg-v763\nfor details.\n\nSigned-off-by: Stephen Kitt <skitt@redhat.com>"
+    },
     "CVE-2026-78661": {
       "5a96133c2e5723ce1e56fe14b0beebe597be36e3": "Merge pull request #143802 from aelmanaa/automated-cherry-pick-of-#143642-upstream-release-1.37\n\n[release-1.37] Automated cherry pick of #143642: Bump golang.org/x/net to v0.62.0 for CVE-2026-78661, CVE-2026-97045 and related",
       "cb4612bd4cf87808c6c154656dd4ef7d3658ca1a": "Automated cherry pick of #143642: Bump golang.org/x/net to 0.62.0 for cve-2026-78661 and cve-2026-97045\n\n(cherry picked from commit bd872cb03cd0ab35a4ecc65c393317552d47bb3d,\nconflicts resolved by regenerating go.mod/go.sum/vendor)",

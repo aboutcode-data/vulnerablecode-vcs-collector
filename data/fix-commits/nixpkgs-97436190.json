@@ -1,6 +1,32 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-135295": {
+      "9836b1f0f5f004c1071f186581fe00966c1c4810": "[Backport staging-26.11] fontforge: patch CVE-2026-135295 (#599577)",
+      "6c6f2c7e4fc44088a2cd3c797c648499ae25b4c3": "[Backport staging-26.05] fontforge: patch CVE-2026-135295 (#599575)",
+      "bd298cbae0c3c053ca9430e57ff57b64b4542423": "fontforge: patch CVE-2026-135295\n\nBackport upstream fix for the heap out-of-bounds write in the PCF\nencodings table parser.\n\nPR: https://github.com/fontforge/fontforge/pull/5957\n(cherry picked from commit c7c79e687443563e311d3d6bc2f1bfed3f28ed4b)",
+      "9faa9bd00c6314d7460467b67638496b82c5ddb4": "fontforge: patch CVE-2026-135295\n\nBackport upstream fix for the heap out-of-bounds write in the PCF\nencodings table parser.\n\nPR: https://github.com/fontforge/fontforge/pull/5957\n(cherry picked from commit c7c79e687443563e311d3d6bc2f1bfed3f28ed4b)",
+      "46e106d01bc019c07a9ec4641ac0f83f4467966f": "fontforge: patch CVE-2026-135295 (#593461)",
+      "c7c79e687443563e311d3d6bc2f1bfed3f28ed4b": "fontforge: patch CVE-2026-135295\n\nBackport upstream fix for the heap out-of-bounds write in the PCF\nencodings table parser.\n\nPR: https://github.com/fontforge/fontforge/pull/5957"
+    },
+    "CVE-2026-144622": {
+      "9288af2e6ec91d427f7f3d531fa75eb0b9e9210e": "tusd: 2.9.2 -> 2.10.4\n\nManual backport of #595816 to release-26.05. Fixes CVE-2026-144622 /\nGHSA-xgf2-wxx4-3r42 (and GHSA-4jc4-7xx3-gfcv), fixed upstream in 2.10.3+.\n\nNot-cherry-picked-because: release-26.05 still had tusd 2.9.2, so cherry-picking 7ffb8d0489056903a4f239aff847af76e6745585 (2.10.2 -> 2.10.4) failed; applied the same package update as on master instead.\n\nAssisted-by: Cursor"
+    },
+    "GHSA-XGF2-WXX4-3R42": {
+      "9288af2e6ec91d427f7f3d531fa75eb0b9e9210e": "tusd: 2.9.2 -> 2.10.4\n\nManual backport of #595816 to release-26.05. Fixes CVE-2026-144622 /\nGHSA-xgf2-wxx4-3r42 (and GHSA-4jc4-7xx3-gfcv), fixed upstream in 2.10.3+.\n\nNot-cherry-picked-because: release-26.05 still had tusd 2.9.2, so cherry-picking 7ffb8d0489056903a4f239aff847af76e6745585 (2.10.2 -> 2.10.4) failed; applied the same package update as on master instead.\n\nAssisted-by: Cursor"
+    },
+    "GHSA-4JC4-7XX3-GFCV": {
+      "9288af2e6ec91d427f7f3d531fa75eb0b9e9210e": "tusd: 2.9.2 -> 2.10.4\n\nManual backport of #595816 to release-26.05. Fixes CVE-2026-144622 /\nGHSA-xgf2-wxx4-3r42 (and GHSA-4jc4-7xx3-gfcv), fixed upstream in 2.10.3+.\n\nNot-cherry-picked-because: release-26.05 still had tusd 2.9.2, so cherry-picking 7ffb8d0489056903a4f239aff847af76e6745585 (2.10.2 -> 2.10.4) failed; applied the same package update as on master instead.\n\nAssisted-by: Cursor"
+    },
+    "CVE-2026-134856": {
+      "90a8885c6896a1503822d5fd7761fecf51438c48": "[Backport release-26.05] libretro.snes9x, snes9x: patch CVE-2026-134856 (#597747)",
+      "32dd12ac06ca10ee666da419f89948b5acea7753": "[Backport release-26.11] snes9x: patch CVE-2026-134856; libretro.snes9x: 0-unstable-2026-09-24 -> 0-unstable-2026-12-04 (#597737)",
+      "86e7388a270eba3bcf491673fb77487fb9881268": "libretro.snes9x: patch CVE-2026-134856\n\nNot-cherry-picked-because: master updated to a newer version that includes the fix\nAssisted-by: Claude Code (claude-opus-5-5)",
+      "89670b5dde3941c3864d5f8fefc387758a483ae5": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 68f5bae2196025dfd1a2a24afea67c0687d3c107)",
+      "157c23005a848a7ae365d12c0160a94ae97da724": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 68f5bae2196025dfd1a2a24afea67c0687d3c107)",
+      "31c84d8f0ed876599426a2b309eb56a27417ac83": "snes9x: patch CVE-2026-134856; libretro.snes9x: 0-unstable-2026-09-24 -> 0-unstable-2026-12-04 (#593317)",
+      "68f5bae2196025dfd1a2a24afea67c0687d3c107": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)"
+    },
     "CVE-2026-126765": {
       "bc6fddd60cb11980a6f453e0c8dbbd9e679d5cad": "[26.05] glibc: 2.42-113 -> 2.42-118; fix CVE-2026-126765, CVE-2026-124024 (#595279)",
       "617cb044dd37d88c1f29e09375b73862c6e866f4": "[Backport staging-26.11] glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#596542)",
@@ -16,12 +42,6 @@
       "7d622ab053fd97dc5a0a6fa036bb080854c0e088": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765 (#595269)",
       "e262521c9b901b535fc8623f21ed3cba75edad45": "glibc: 2.42-113 -> 2.42-118; fix CVE-2026-126765, CVE-2026-124024",
       "bc2fed1abffffcc45ef9ba02993fc83898e39fc1": "glibc: 2.44-79 -> 2.44-94, fixes CVE-2026-121758, CVE-2026-124024, CVE-2026-126765"
-    },
-    "CVE-2026-134856": {
-      "32dd12ac06ca10ee666da419f89948b5acea7753": "[Backport release-26.11] snes9x: patch CVE-2026-134856; libretro.snes9x: 0-unstable-2026-09-24 -> 0-unstable-2026-12-04 (#597737)",
-      "157c23005a848a7ae365d12c0160a94ae97da724": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)\n(cherry picked from commit 68f5bae2196025dfd1a2a24afea67c0687d3c107)",
-      "31c84d8f0ed876599426a2b309eb56a27417ac83": "snes9x: patch CVE-2026-134856; libretro.snes9x: 0-unstable-2026-09-24 -> 0-unstable-2026-12-04 (#593317)",
-      "68f5bae2196025dfd1a2a24afea67c0687d3c107": "snes9x: patch CVE-2026-134856\n\nAssisted-by: Claude Code (claude-opus-5-5)"
     },
     "CVE-2026-124851": {
       "73ea0128c41487160cb447f373027e2655f70048": "mercurial: 7.2.4 -> 7.2.6\n\n7.2.6 is a critical security release fixing HG-SA-2026-001 to 004\n(arbitrary code execution via archive, cache poisoning integrity\nbypass, write through symlink during parallel update, config injection\nthrough malformed .hgsub). 7.2.5 also updated the vendored and Rust\nzstd for CVE-2026-124851 and other Rust dependencies with RUSTSEC\nadvisories.\n\nChangelog: https://mercurial-scm.org/relnotes/7.2\n(cherry picked from commit 4927cf152edac1866a3fad7b0c44975e6873eb38)",
