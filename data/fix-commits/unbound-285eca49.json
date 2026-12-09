@@ -1,6 +1,39 @@
 {
   "vcs_url": "https://github.com/nlnetlabs/unbound",
   "vulnerabilities": {
+    "CVE-2026-129515": {
+      "23ce5c3b5d2e28160abe81a5cb9cc2741ca4f5f6": "- Fix CVE-2026-129515, Crash on empty CNAME RRset on ANY and RRSIG\n  queries. Thanks to Yuheng Zhang and Jianjun Chen (Tsinghua University) for\n  the report."
+    },
+    "CVE-2026-129554": {
+      "86e716e01456c4a5e4f96ee28ae8b41cbc128a1b": "- Fix CVE-2026-129554, Possible heap use-after-free when a client query over\n  a stream transport is jostled out. Thanks to Kenichi Suzuki (Internet\n  Initiative Japan Inc.) for the report. Thanks to JPCERT/CC for the\n  coordination."
+    },
+    "CVE-2026-131913": {
+      "c8c95436072a67c5fd2816470f3806cba885b4c4": "- Fix CVE-2026-131913, CONNECTION_CLOSE with empty reason crashes the\n  DNS-over-QUIC logging path at verbosity 3 and above. Thanks to Yuqi Qiu and\n  Xiang Li (Nankai University, AOSP Lab) for the report."
+    },
+    "CVE-2026-133557": {
+      "8b385138204a6b2d8509acdad7d050dafd16f917": "- Fix CVE-2026-133557, Possible arbitrary code execution via the DNS-over-QUIC\n  acknowledgment callback. Thanks to OpenAI Security Research for the\n  report. Thanks to huhpn (Independent Security Researcher) for the\n  report. Thanks to Ben Morris (Anthropic) for the report."
+    },
+    "CVE-2026-133569": {
+      "69e9756f9a4aeee88914086fd344035e1f379f5e": "- Fix CVE-2026-133569, Possible arbitrary code execution when jostling\n  a DNS-over-QUIC stream. Thanks to Adel Karimi (Perplexity) for the\n  report. Thanks to OpenAI Security Research for the report."
+    },
+    "CVE-2026-133572": {
+      "5ba5679207315f33a4fc0657bc4761ecf937aca4": "- Fix CVE-2026-133572, Leak of uninitialized heap memory on the cleartext\n  error path of DNSCrypt processing. Thanks to Dubh3 for the report."
+    },
+    "CVE-2026-134904": {
+      "a90f58d06700d26af1f0f09858d35248c40de307": "- Fix CVE-2026-134904, Possible crash when combining fast_reload, respip and\n  tags. Thanks to Qifan Zhang (Palo Alto Networks) for the report. Thanks to\n  Yuqi Qiu and Xiang Li (Nankai University, AOSP Lab) for the report."
+    },
+    "CVE-2026-134909": {
+      "bb7319ebe6939060ffd2216733ffc789a1b8cca0": "- Fix CVE-2026-134909, Race condition on TCP outbound traffic could lead to\n  denial of service. Thanks to Yuqi Qiu and Xiang Li (Nankai University, AOSP\n  Lab) for the report."
+    },
+    "CVE-2026-134912": {
+      "04bde39730909d8462a56ffa594dd80387a9e928": "- Fix CVE-2026-134912, Case-sensitive comparison for DNS64 PTR query can\n  partially deny synthesis. Thanks to Qifan Zhang (Palo Alto Networks) for the\n  report."
+    },
+    "CVE-2026-134918": {
+      "33745387c65fa2423c879fc3b172e0d1c99ddc0b": "- Fix CVE-2026-134918, Possible crash when combining fast_reload and logically\n  malformed configuration. Thanks to Qifan Zhang (Palo Alto Networks) for the\n  report."
+    },
+    "CVE-2026-137154": {
+      "75467e8fc4593770902355abaf140fd55043481b": "- Fix CVE-2026-137154, Possible denial of service with tcp-connection-limit.\n  Thanks to Qifan Zhang (Palo Alto Networks) for the report."
+    },
     "CVE-2026-35501": {
       "37776636b685a7a0ea764ff428148ed8f506fea8": "- Unit test for CVE-2026-35501.",
       "f0cd7067d950921427c91ade4ecf060e944f88eb": "- Fix CVE-2026-35501, Bypass of a configured island trust anchor\n  underneath an insecure parent from an attacker-controlled NSEC\n  record. Thanks to Qifan Zhang from Palo Alto Networks for the\n  report."
