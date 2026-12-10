@@ -1,6 +1,10 @@
 {
   "vcs_url": "https://github.com/canonical/cloud-init",
   "vulnerabilities": {
+    "CVE-2026-122155": {
+      "0113d8c1bd4fa9cf1aaafc85ece37ba89ea63ce1": "Merge commit from fork\n\nThe entire datasource-crawled metadata scoped under the 'ds' key may\ncontain sensitive content such as security credentials and user-data\nwhich the cloud exposed only to this instance. Add 'ds' to\nDataSource.sensitive_metadata_keys so the world-readable\n/run/cloud-init/instance-data.json is written with the whole 'ds' key\nredacted for non-root users.\n\nRoot users are unaffected: unredacted content remains available in the\nroot-only /run/cloud-init/instance-data-sensitive.json (mode 0600) and\nvia `sudo cloud-init query`, and jinja template rendering during boot\ncontinues to source the sensitive file.\n\nUpdate docs describing instance-data 'ds' visibility\n\nCredit: Kakeru Oi (GH: Martian028)\nCredit: Shogo Fukuoka (GH: mozqnet)\n\nCVE-2026-122155",
+      "1fdba01a658b21aa9d0779f944a039101152657c": "Merge commit from fork\n\nThe entire datasource-crawled metadata scoped under the 'ds' key may\ncontain sensitive content such as security credentials and user-data\nwhich the cloud exposed only to this instance. Add 'ds' to\nDataSource.sensitive_metadata_keys so the world-readable\n/run/cloud-init/instance-data.json is written with the whole 'ds' key\nredacted for non-root users.\n\nRoot users are unaffected: unredacted content remains available in the\nroot-only /run/cloud-init/instance-data-sensitive.json (mode 0600) and\nvia `sudo cloud-init query`, and jinja template rendering during boot\ncontinues to source the sensitive file.\n\nUpdate docs describing instance-data 'ds' visibility\n\nCredit: Kakeru Oi (GH: Martian028)\nCredit: Shogo Fukuoka (GH: mozqnet)\n\nCVE-2026-122155"
+    },
     "CVE-2024-6174": {
       "28084738638b9fce57b4d09d96e54d2e942eac9e": "cherry-pick 8c3ae1bb\n\nCVE-2024-6174\nLP: #2069607",
       "e0d298ee57c8f3b958a2f70fe627d49f090bb469": "cherry-pick 8c3ae1bb\n\nCVE-2024-6174\nLP: #2069607",
