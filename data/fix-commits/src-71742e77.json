@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/openbsd/src",
   "vulnerabilities": {
+    "CVE-2026-124317": {
+      "0816ba261ff60476fd3a0be1bbc177b67e974d94": "Update libexpat to version 2.11.0\n\nRelevant for OpenBSD are security fixes #1492 #1519, bug fixes #1469\n#1485 #1430 #1481 #1491 #1501 #1505 #1506 #1507 #1517, new features\n#1476 #1503 #1455 #171 #1507 #1520, other changes #1462 #1464 #1465\n#1466 #1475 #1479 #1480 #1487 #1471 #1422 #1468 #1472 #1473 #1496\n#1477 #1483 #1493 #1507 #1521.\nMinor library bump is necessary as new functions were added.\nCVE-2026-124317 CVE-2026-134703\n\nOK tb@"
+    },
+    "CVE-2026-134703": {
+      "0816ba261ff60476fd3a0be1bbc177b67e974d94": "Update libexpat to version 2.11.0\n\nRelevant for OpenBSD are security fixes #1492 #1519, bug fixes #1469\n#1485 #1430 #1481 #1491 #1501 #1505 #1506 #1507 #1517, new features\n#1476 #1503 #1455 #171 #1507 #1520, other changes #1462 #1464 #1465\n#1466 #1475 #1479 #1480 #1487 #1471 #1422 #1468 #1472 #1473 #1496\n#1477 #1483 #1493 #1507 #1521.\nMinor library bump is necessary as new functions were added.\nCVE-2026-124317 CVE-2026-134703\n\nOK tb@"
+    },
     "CVE-2026-40558": {
       "c1985405a5a491d9087ff2d1f20873a65972d050": "Net::FTP connects to the server from the PASV reply\n\nhttps://lists.security.metacpan.org/cve-announce/msg/45518672/\n\nNet::FTP connects the passive data channel to the address named in\nthe server's PASV reply.\n\nFix for CVE-2026-40558"
     },
