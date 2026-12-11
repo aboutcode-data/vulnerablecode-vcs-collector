@@ -1,6 +1,10 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-145888": {
+      "07864cfeca165fb3d514acc85268fa69d300283e": "picgo: 3.0.3 -> 3.0.5\n\nChangelog: https://github.com/Molunerfinn/PicGo/releases/tag/v3.0.5\nDiff: https://github.com/Molunerfinn/PicGo/compare/v3.0.3...v3.0.5\n\n- Includes the fix for CVE-2026-145888 (from v3.0.4)\n- Drop postPatch for restoring maximized window state, fixed upstream in v3.0.5\n- Bump fetchPnpmDeps fetcherVersion from 3 to 5\n- Add meta.changelog and update outdated meta.longDescription\n\n(cherry picked from commit f0185ce9194641e6b9a64c3bc282d83af5210eb5)",
+      "f0185ce9194641e6b9a64c3bc282d83af5210eb5": "picgo: 3.0.3 -> 3.0.5\n\nChangelog: https://github.com/Molunerfinn/PicGo/releases/tag/v3.0.5\nDiff: https://github.com/Molunerfinn/PicGo/compare/v3.0.3...v3.0.5\n\n- Includes the fix for CVE-2026-145888 (from v3.0.4)\n- Drop postPatch for restoring maximized window state, fixed upstream in v3.0.5\n- Bump fetchPnpmDeps fetcherVersion from 3 to 5\n- Add meta.changelog and update outdated meta.longDescription"
+    },
     "CVE-2026-143951": {
       "1ae67f3ab26adfa7ff65173a3d2d9cfa804332f6": "dbus: 1.16.4 -> 1.16.6\n\nchangelog: https://gitlab.freedesktop.org/dbus/dbus/-/blob/dbus-1.16.6/NEWS\ndiff: https://gitlab.freedesktop.org/dbus/dbus/-/compare/dbus-1.16.4...dbus-1.16.6\n\nFixes: CVE-2026-143951, CVE-2026-143952\n(cherry picked from commit 5d7958becbe4a76b442709146576f8284fee72bb)",
       "e4e6019bd3890fa56b6d7684a18f4e73b52ae14f": "dbus: 1.16.4 -> 1.16.6\n\nchangelog: https://gitlab.freedesktop.org/dbus/dbus/-/blob/dbus-1.16.6/NEWS\ndiff: https://gitlab.freedesktop.org/dbus/dbus/-/compare/dbus-1.16.4...dbus-1.16.6\n\nFixes: CVE-2026-143951, CVE-2026-143952\n(cherry picked from commit 5d7958becbe4a76b442709146576f8284fee72bb)",

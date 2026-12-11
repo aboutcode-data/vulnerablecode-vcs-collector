@@ -2,7 +2,7 @@
   "vcs_url": "https://github.com/strapi/strapi",
   "vulnerabilities": {
     "GHSA-7MX3-VVMW-HJMV": {
-      "0047c3e699e70c85dc78986813a3eb7ad4bd5eaf": "security(deps): vulnerable graphql-tools, ws and tar versions in the lockfile\n\nBump @graphql-tools/schema from 10.0.3 to 10.1.5 in the graphql plugin, so\nit resolves the patched @graphql-tools/utils 12.1.0 (GHSA-7mx3-vvmw-hjmv).\n\nRefresh the transitive ws (8.21.2 -> 8.23.1) and tar (7.5.22 -> 7.5.24)\ncopies within their existing ranges.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+      "041d77ca38e7daa71d163c1a5341c4646685a782": "security(deps): vulnerable graphql-tools, ws and tar versions in the lockfile (#29134)\n\nBump @graphql-tools/schema from 10.0.3 to 10.1.5 in the graphql plugin, so\nit resolves the patched @graphql-tools/utils 12.1.0 (GHSA-7mx3-vvmw-hjmv).\n\nRefresh the transitive ws (8.21.2 -> 8.23.1) and tar (7.5.22 -> 7.5.24)\ncopies within their existing ranges.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
     },
     "GHSA-GHV9-86VM-4V8M": {
       "e93672b6dc6737554bc80008393fd61b1daa8e40": "fix(deps): bump cross-spawn to fix GHSA-ghv9-86vm-4v8m (#29052)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"

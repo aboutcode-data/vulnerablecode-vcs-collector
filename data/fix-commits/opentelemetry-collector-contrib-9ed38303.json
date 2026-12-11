@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
   "vulnerabilities": {
+    "CVE-2026-97044": {
+      "3b601d3b34897eaa48423a68961e4569d131024e": "[chore] Bump golang.org/x/net to v0.64.0 to fix GO-2026-7051 (#54344)\n\n#### Description\nThis PR fixes govulncheck failures on main and on pull requests, which\nstarted when GO-2026-7051 (CVE-2026-97044) was added to the Go\nvulnerability database. The advisory is fixed in `golang.org/x/net`\nv0.64.0, and 94 modules still pinned v0.60.0 to v0.63.0.\n\nThose modules are bumped to v0.64.0, followed by `make gotidy`. The tidy\nalso raises other `golang.org/x` modules to the versions v0.64.0\nrequires.\n\n#### Authorship\n\n- [x] I, a human, wrote this pull request description myself.\n\nSigned-off-by: singhvibhanshu <find.vibhanshu@gmail.com>"
+    },
     "GHSA-Q76V-G4HF-H9J7": {
       "7e9906883314fb733a76928e6f9e1f583a46735a": "[extension/awslogsencoding] Skip null entries in CloudTrail resources (#54180)\n\n<!--Ex. Fixing a bug - Describe the bug and how this fixes the issue.\nEx. Adding a feature - Explain what this achieves.-->\n#### Description\n\nAdds a check to prevent null entries from causing a panic.\n\n<!-- Issue number (e.g. #1234) or full URL to issue, if applicable. -->\n#### Link to tracking issue\n\n\nhttps://github.com/open-telemetry/opentelemetry-collector-contrib/security/advisories/GHSA-q76v-g4hf-h9j7\n\n<!--Describe what testing was performed and which tests were added.-->\n#### Testing\n\nUnit test added.\n\n<!--Authorship attestation. See AGENTS.md for details. AI agents must\nnot check this box on behalf\nof the user; the human author must check it themselves before the PR is\nready for review.-->\n#### Authorship\n\n- [x] I, a human, wrote this pull request description myself.\n\n<!--Please delete paragraphs that you did not use before submitting.-->"
     },

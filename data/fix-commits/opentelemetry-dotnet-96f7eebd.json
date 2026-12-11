@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/open-telemetry/opentelemetry-dotnet",
   "vulnerabilities": {
+    "GHSA-JHXF-6QFF-P2JG": {
+      "2023a5468f4d8247931209bbecaae6fc6232d3ed": "[tests] Bump System.Text.Json to mitigate GHSA-jhxf-6qff-p2jg (#8233)"
+    },
     "CVE-2024-30105": {
       "dbe2ce35e7066a6d8b712c3491c39cd99061cdcc": "Bump System.Text.Json version due to CVE-2024-30105 (#5744)"
     },
