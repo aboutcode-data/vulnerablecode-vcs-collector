@@ -1,6 +1,15 @@
 {
   "vcs_url": "https://github.com/getsentry/sentry-javascript",
   "vulnerabilities": {
+    "GHSA-C6WH-W8C3-CV3G": {
+      "4204db1add363b8e641397d7c51e0931ccbb6c0f": "fix(deps): Bump glob to v14 in aws-serverless-layer E2E app\n\nResolves GHSA-c6wh-w8c3-cv3g (medium). The app only uses globSync with cwd,\nwhich is unchanged in v14.\n\nDependabot alert:\nhttps://github.com/getsentry/sentry-javascript/security/dependabot/3639\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
+    "GHSA-77W5-J825-V4QM": {
+      "bd4540439a5c21f6bf4138cf645b2492115f95e1": "fix(deps): Bump mongodb-memory-server-global to v12\n\nv12 depends on mongodb ^7.9.0, which replaces mongodb 7.1.0 in the\nintegration tests and resolves GHSA-77w5-j825-v4qm (high) and\nGHSA-c5cf-gf4q-92vj (medium).\n\nDependabot alerts:\nhttps://github.com/getsentry/sentry-javascript/security/dependabot/3648\nhttps://github.com/getsentry/sentry-javascript/security/dependabot/3654\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
+    "GHSA-C5CF-GF4Q-92VJ": {
+      "bd4540439a5c21f6bf4138cf645b2492115f95e1": "fix(deps): Bump mongodb-memory-server-global to v12\n\nv12 depends on mongodb ^7.9.0, which replaces mongodb 7.1.0 in the\nintegration tests and resolves GHSA-77w5-j825-v4qm (high) and\nGHSA-c5cf-gf4q-92vj (medium).\n\nDependabot alerts:\nhttps://github.com/getsentry/sentry-javascript/security/dependabot/3648\nhttps://github.com/getsentry/sentry-javascript/security/dependabot/3654\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
     "GHSA-3924-R96C-GP9W": {
       "2a2fd9c4dc3868cbc5b7f4857f067e8c9ab065a5": "fix(deps): Bump minimatch to 11.0.10 (#27187)\n\n## What\n\nBumps the transitive minimatch dependency from 11.0.9 to 11.0.10.\n\n## Why\n\nThis fixes the Dependabot alert\nhttps://github.com/getsentry/sentry-javascript/security/dependabot/3641\n(GHSA-3924-r96c-gp9w).\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
     },

@@ -1,6 +1,10 @@
 {
   "vcs_url": "https://github.com/apache/tika",
   "vulnerabilities": {
+    "CVE-2026-149058": {
+      "7c639735bac073a76fb0c80c7b57483529e48005": "TIKA-5065: restore tests, comments and docs held for CVE-2026-149058; fail on tesseract list reads (#3762)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+      "72e6ca5ad8d233b1feda2e41108c961aac6ae0f3": "TIKA-5065: restore tests, comments and docs held for CVE-2026-149058; fail on tesseract list reads (#3761)\n\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>"
+    },
     "CVE-2026-2332": {
       "979136ba1e2bacbbed45db5da3602256d02b8115": "fix(security): upgrade Jetty 11.0.26 -> 12.0.35 to fix CVE-2026-2332 (#2894)"
     },

@@ -1,6 +1,49 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-142181": {
+      "44ea35df40d7c1c9a8729f5b023d5efac005272b": "[Backport release-26.11] dgraph: add known vulnerability CVE-2026-142181 (#600893)",
+      "b6321456520d8299ec24d21cd10dec6ec432d2ec": "dgraph: mark as insecure per CVE-2026-142181\n\n(cherry picked from commit 30de79ff4e4a0dca557b5e79b147a9e286463697)",
+      "d3d414c658007b98bfd996345dfa3f7b0ce8f916": "dgraph: add known vulnerability CVE-2026-142181 (#600027)",
+      "30de79ff4e4a0dca557b5e79b147a9e286463697": "dgraph: mark as insecure per CVE-2026-142181"
+    },
+    "CVE-2026-148587": {
+      "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
+      "6aa9bd6c7b2e0a881bb45c7802b697c428966c55": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165"
+    },
+    "CVE-2026-148588": {
+      "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
+      "6aa9bd6c7b2e0a881bb45c7802b697c428966c55": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165"
+    },
+    "CVE-2026-148669": {
+      "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
+      "6aa9bd6c7b2e0a881bb45c7802b697c428966c55": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165"
+    },
+    "CVE-2026-148586": {
+      "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
+      "6aa9bd6c7b2e0a881bb45c7802b697c428966c55": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165"
+    },
+    "CVE-2026-131172": {
+      "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
+      "6aa9bd6c7b2e0a881bb45c7802b697c428966c55": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165"
+    },
+    "CVE-2026-148668": {
+      "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
+      "6aa9bd6c7b2e0a881bb45c7802b697c428966c55": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165"
+    },
+    "CVE-2026-148589": {
+      "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
+      "6aa9bd6c7b2e0a881bb45c7802b697c428966c55": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165"
+    },
+    "CVE-2026-148590": {
+      "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
+      "6aa9bd6c7b2e0a881bb45c7802b697c428966c55": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165"
+    },
+    "CVE-2026-131165": {
+      "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
+      "6aa9bd6c7b2e0a881bb45c7802b697c428966c55": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165",
+      "dc524e0409c7f17cf4dcfc93c4cc8842f2ae994a": "pretix: 2026.9.2 -> 2026.9.3\n\nhttps://pretix.eu/about/en/blog/20261120-release-2026-9-3-adyen/\nhttps://github.com/pretix/pretix/compare/v2026.9.2...v2026.9.3\n\nFixes:\nCVE-2026-131163, CVE-2026-131164, CVE-2026-131165, CVE-2026-131166,\nCVE-2026-131167, CVE-2026-131168, CVE-2026-131169, CVE-2026-131170"
+    },
     "CVE-2026-145888": {
       "07864cfeca165fb3d514acc85268fa69d300283e": "picgo: 3.0.3 -> 3.0.5\n\nChangelog: https://github.com/Molunerfinn/PicGo/releases/tag/v3.0.5\nDiff: https://github.com/Molunerfinn/PicGo/compare/v3.0.3...v3.0.5\n\n- Includes the fix for CVE-2026-145888 (from v3.0.4)\n- Drop postPatch for restoring maximized window state, fixed upstream in v3.0.5\n- Bump fetchPnpmDeps fetcherVersion from 3 to 5\n- Add meta.changelog and update outdated meta.longDescription\n\n(cherry picked from commit f0185ce9194641e6b9a64c3bc282d83af5210eb5)",
       "f0185ce9194641e6b9a64c3bc282d83af5210eb5": "picgo: 3.0.3 -> 3.0.5\n\nChangelog: https://github.com/Molunerfinn/PicGo/releases/tag/v3.0.5\nDiff: https://github.com/Molunerfinn/PicGo/compare/v3.0.3...v3.0.5\n\n- Includes the fix for CVE-2026-145888 (from v3.0.4)\n- Drop postPatch for restoring maximized window state, fixed upstream in v3.0.5\n- Bump fetchPnpmDeps fetcherVersion from 3 to 5\n- Add meta.changelog and update outdated meta.longDescription"
@@ -1352,9 +1395,6 @@
       "dc524e0409c7f17cf4dcfc93c4cc8842f2ae994a": "pretix: 2026.9.2 -> 2026.9.3\n\nhttps://pretix.eu/about/en/blog/20261120-release-2026-9-3-adyen/\nhttps://github.com/pretix/pretix/compare/v2026.9.2...v2026.9.3\n\nFixes:\nCVE-2026-131163, CVE-2026-131164, CVE-2026-131165, CVE-2026-131166,\nCVE-2026-131167, CVE-2026-131168, CVE-2026-131169, CVE-2026-131170"
     },
     "CVE-2026-131164": {
-      "dc524e0409c7f17cf4dcfc93c4cc8842f2ae994a": "pretix: 2026.9.2 -> 2026.9.3\n\nhttps://pretix.eu/about/en/blog/20261120-release-2026-9-3-adyen/\nhttps://github.com/pretix/pretix/compare/v2026.9.2...v2026.9.3\n\nFixes:\nCVE-2026-131163, CVE-2026-131164, CVE-2026-131165, CVE-2026-131166,\nCVE-2026-131167, CVE-2026-131168, CVE-2026-131169, CVE-2026-131170"
-    },
-    "CVE-2026-131165": {
       "dc524e0409c7f17cf4dcfc93c4cc8842f2ae994a": "pretix: 2026.9.2 -> 2026.9.3\n\nhttps://pretix.eu/about/en/blog/20261120-release-2026-9-3-adyen/\nhttps://github.com/pretix/pretix/compare/v2026.9.2...v2026.9.3\n\nFixes:\nCVE-2026-131163, CVE-2026-131164, CVE-2026-131165, CVE-2026-131166,\nCVE-2026-131167, CVE-2026-131168, CVE-2026-131169, CVE-2026-131170"
     },
     "CVE-2026-131166": {
