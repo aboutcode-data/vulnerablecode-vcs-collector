@@ -1,6 +1,11 @@
 {
   "vcs_url": "https://github.com/apache/activemq",
   "vulnerabilities": {
+    "CVE-2026-114938": {
+      "1e1e05ed3259c0946acca73b877c23c7c0420d66": "[6.3.x] fix(docker): pin Eclipse Temurin 25.0.5.1_2-jre for CVE-2026-114938 (Java4Shell)",
+      "24602f85a95f7624a7856a5bf9da76d0dc3eace7": "[6.4.x] fix(docker): pin Eclipse Temurin 25.0.5.1_2-jre for CVE-2026-114938 (Java4Shell)",
+      "ac4558e031f9abcbc088bf2bd1fba1f47141d1c5": "fix(docker): pin Eclipse Temurin 25.0.5.1_2-jre for CVE-2026-114938 (Java4Shell)"
+    },
     "CVE-2026-47323": {
       "09a74c5fb9b582ff300130c4696ab559f54bb822": "Bump dependencies for CVE fixes on 6.2.x (#2030)\n\n- camel 4.14.4 -> 4.14.7 (CVE-2026-47323, CVE-2026-27172, CVE-2026-28367)\n- jolokia 2.5.0 -> 2.6.0\n- snappy 1.1.2 -> 1.1.10.7 (CVE-2023-34455, CVE-2023-43642)\n- spring 6.2.16 -> 6.2.18"
     },
