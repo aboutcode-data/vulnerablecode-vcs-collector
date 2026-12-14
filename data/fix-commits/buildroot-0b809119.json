@@ -1,6 +1,24 @@
 {
   "vcs_url": "https://github.com/buildroot/buildroot",
   "vulnerabilities": {
+    "CVE-2026-97053": {
+      "608ce89204edcdb22fb6727eed57620c2cba8ea6": "package/go: security bump version to 1.27.5\n\nhttps://go.dev/doc/devel/release#go1.27.5\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\n\nFixes CVE-2026-97053, CVE-2026-97044, CVE-2026-97050, CVE-2026-97049,\nCVE-2026-97048 & CVE-2026-97047.\n\nSigned-off-by: Bernd Kuhls <bernd@kuhls.net>\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>"
+    },
+    "CVE-2026-97044": {
+      "608ce89204edcdb22fb6727eed57620c2cba8ea6": "package/go: security bump version to 1.27.5\n\nhttps://go.dev/doc/devel/release#go1.27.5\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\n\nFixes CVE-2026-97053, CVE-2026-97044, CVE-2026-97050, CVE-2026-97049,\nCVE-2026-97048 & CVE-2026-97047.\n\nSigned-off-by: Bernd Kuhls <bernd@kuhls.net>\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>"
+    },
+    "CVE-2026-97050": {
+      "608ce89204edcdb22fb6727eed57620c2cba8ea6": "package/go: security bump version to 1.27.5\n\nhttps://go.dev/doc/devel/release#go1.27.5\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\n\nFixes CVE-2026-97053, CVE-2026-97044, CVE-2026-97050, CVE-2026-97049,\nCVE-2026-97048 & CVE-2026-97047.\n\nSigned-off-by: Bernd Kuhls <bernd@kuhls.net>\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>"
+    },
+    "CVE-2026-97049": {
+      "608ce89204edcdb22fb6727eed57620c2cba8ea6": "package/go: security bump version to 1.27.5\n\nhttps://go.dev/doc/devel/release#go1.27.5\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\n\nFixes CVE-2026-97053, CVE-2026-97044, CVE-2026-97050, CVE-2026-97049,\nCVE-2026-97048 & CVE-2026-97047.\n\nSigned-off-by: Bernd Kuhls <bernd@kuhls.net>\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>"
+    },
+    "CVE-2026-97048": {
+      "608ce89204edcdb22fb6727eed57620c2cba8ea6": "package/go: security bump version to 1.27.5\n\nhttps://go.dev/doc/devel/release#go1.27.5\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\n\nFixes CVE-2026-97053, CVE-2026-97044, CVE-2026-97050, CVE-2026-97049,\nCVE-2026-97048 & CVE-2026-97047.\n\nSigned-off-by: Bernd Kuhls <bernd@kuhls.net>\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>"
+    },
+    "CVE-2026-97047": {
+      "608ce89204edcdb22fb6727eed57620c2cba8ea6": "package/go: security bump version to 1.27.5\n\nhttps://go.dev/doc/devel/release#go1.27.5\nhttps://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI\n\nFixes CVE-2026-97053, CVE-2026-97044, CVE-2026-97050, CVE-2026-97049,\nCVE-2026-97048 & CVE-2026-97047.\n\nSigned-off-by: Bernd Kuhls <bernd@kuhls.net>\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>"
+    },
     "CVE-2025-55763": {
       "3385eeb3327413f9322c469c3ca79733f23137f9": "package/civetweb: bump to version to git commit 3309a6cac0\n\nthis version includes the support for Lua 5.5\n\nremove upstream patches\n\nupdate homepage\n\ndiff LICENSE.md: update copyright years\n\nSigned-off-by: Francois Perrad <francois.perrad.86@gmail.com>\n[Julien: add link to upstream commit fixing CVE-2025-55763 in .mk]\nSigned-off-by: Julien Olivain <ju.o@free.fr>",
       "a017d534d901b32d472d3131dc2c360da46013b5": "package/civetweb: add patch for CVE-2025-55763\n\nThis fixes the following vulnerability:\n\n- CVE-2025-55763\n\nBuffer Overflow in the URI parser of CivetWeb 1.14 through 1.16 (latest)\nallows a remote attacker to achieve remote code execution via a crafted\nHTTP request. This vulnerability is triggered during request processing\nand may allow an attacker to corrupt heap memory, potentially leading to\ndenial of service or arbitrary code execution.\n\nFor more information, see:\n  - https://nvd.nist.gov//vuln/detail/CVE-2025-55763\n  - https://github.com/civetweb/civetweb/commit/76e222bcb77ba8452e5da4e82ae6cecd499c25e0\n\nSigned-off-by: Thomas Perale <thomas.perale@mind.be>\nSigned-off-by: Julien Olivain <ju.o@free.fr>\n(cherry picked from commit 426d7635c7e99af49c3cc24c122c95b1ed89c082)\nSigned-off-by: Thomas Perale <thomas.perale@mind.be>",

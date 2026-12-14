@@ -1,6 +1,11 @@
 {
   "vcs_url": "https://github.com/laravel/framework",
   "vulnerabilities": {
+    "GHSA-VVJ3-C3RP-C85P": {
+      "f2412f31e774184531cdc434bda6abff2167d3ef": "[12.x] Ignore the laravel/pint security advisory in Composer audit (#62940)\n\nComposer blocks package versions with a known security advisory by\ndefault. PKSA-dsy9-9bhh-pkx6 affects laravel/pint before 1.32.2, and the\npatched versions require PHP 8.3, so dependencies can no longer be\ninstalled on PHP 8.2 and every PHP 8.2 CI job fails.\n\nPint is only a dev dependency used to check code style, so ignore the\nadvisory as is already done for GHSA-vvj3-c3rp-c85p.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+      "0b184b2199c89f400706af6291b4ec1bfafbeee4": "[13.x] Bump minimum PHPUnit (#58537)\n\n* [13.x] Bump minimum PHPUnit\n\nAvoid using versions affected by https://github.com/sebastianbergmann/phpunit/security/advisories/GHSA-vvj3-c3rp-c85p\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>\n\n* update workflows\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>\n\n---------\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>",
+      "89007cb97236634864d31220c7a1c74a760fc732": "[13.x] Bump minimum PHPUnit\n\nAvoid using versions affected by https://github.com/sebastianbergmann/phpunit/security/advisories/GHSA-vvj3-c3rp-c85p\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>"
+    },
     "CVE-2026-114509": {
       "47781ee0cc09940c2d706623160e14d7c6eb6b36": "Reject non-string tokens in TokenGuard (#62177)\n\nBackport of the 12.x/13.x fix for GHSA-f9x3-7vq9-cph6 (CVE-2026-114509).\nTokenGuard::user() and validate() now ignore non-string token values,\nso a crafted value such as api_token=[0] is never passed to the user\nprovider. On MySQL/MariaDB such values could otherwise match an existing\nuser through type coercion.\n\nMirrors laravel/framework@8dbb08bccac1be095dba4a9d259a419620f1e8a5."
     },
@@ -9,10 +14,6 @@
     },
     "GHSA-QRR6-MG7R-M243": {
       "6d067e531ea17b698a187727125d7dbb5bff1105": "Ignore PHPUnit security advisory GHSA-qrr6-mg7r-m243 (#59761)"
-    },
-    "GHSA-VVJ3-C3RP-C85P": {
-      "0b184b2199c89f400706af6291b4ec1bfafbeee4": "[13.x] Bump minimum PHPUnit (#58537)\n\n* [13.x] Bump minimum PHPUnit\n\nAvoid using versions affected by https://github.com/sebastianbergmann/phpunit/security/advisories/GHSA-vvj3-c3rp-c85p\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>\n\n* update workflows\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>\n\n---------\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>",
-      "89007cb97236634864d31220c7a1c74a760fc732": "[13.x] Bump minimum PHPUnit\n\nAvoid using versions affected by https://github.com/sebastianbergmann/phpunit/security/advisories/GHSA-vvj3-c3rp-c85p\n\nSigned-off-by: Mior Muhammad Zaki <crynobone@gmail.com>"
     },
     "CVE-2025-22145": {
       "86eae446b9fa9f3db8627e8b6bd29d72b291d3e4": "Patch CVE-2025-22145 in nesbot/carbon package (#54335)"
