@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/github/codeql-action",
   "vulnerabilities": {
+    "GHSA-R4RR-X8P7-QV2X": {
+      "258d8c78bc21520af1b88ff9e8d46ebde6fac2fa": "Add the GHSA-r4rr-x8p7-qv2x advisory URL to DocUrl\n\nCo-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
+    },
     "GHSA-JXXR-4GWJ-5JF2": {
       "a134948b87e69d30508cc585ceb2296f899f11e9": "Bump `brace-expansion`\n\nAddress https://github.com/juliangruber/brace-expansion/security/advisories/GHSA-jxxr-4gwj-5jf2"
     },
