@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/nextcloud/android",
   "vulnerabilities": {
+    "CVE-2026-102554": {
+      "6d0a32aa208ba92e20049ebb311baeba17f4bae1": "Merge pull request #18270 from nextcloud/fix/bump-guava-cve-2026-102554\n\nManually bump transient deps"
+    },
     "GHSA-VJP2-F63V-W479": {
       "627caba60e69e223b0fc89c4cb18eaa76a95db95": "Merge pull request from GHSA-vjp2-f63v-w479\n\n[stable-3.18] Harden FileContentProvider for public Uri paths",
       "98465ab3fbcd531fb24fbd08999b931d05e8c79e": "Merge pull request from GHSA-vjp2-f63v-w479\n\nHarden FileContentProvider's public Uri paths"

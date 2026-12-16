@@ -1,6 +1,15 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "GHSA-V7P5-939X-236R": {
+      "50d765abe85d799ec04d4631a604bcad973cedef": "cloud-hypervisor: add knownVulnerabilities\n\nhttps://github.com/cloud-hypervisor/cloud-hypervisor/security/advisories/GHSA-v7p5-939x-236r"
+    },
+    "CVE-2026-144668": {
+      "379366391bed5504073313c13fa7c4f73d9e2a56": "pixelfed: fix CVE-2026-144668\n\nSee: https://github.com/NixOS/nixpkgs/issues/599352\n\nCo-authored-by: Thomas Gerbet <thomas@gerbet.me>\n(cherry picked from commit e4814321f4aaf78674e13ea8945610f0f7b4dbe8)",
+      "d396783a9280facfc796cef5e33367954fd40320": "pixelfed: fix CVE-2026-144668\n\nSee: https://github.com/NixOS/nixpkgs/issues/599352\n\nCo-authored-by: Thomas Gerbet <thomas@gerbet.me>\n(cherry picked from commit e4814321f4aaf78674e13ea8945610f0f7b4dbe8)",
+      "ca5c22f8f9da83a7e1f6693e440ae05590823220": "pixelfed: fix CVE-2026-144668 (#602236)",
+      "e4814321f4aaf78674e13ea8945610f0f7b4dbe8": "pixelfed: fix CVE-2026-144668\n\nSee: https://github.com/NixOS/nixpkgs/issues/599352\n\nCo-authored-by: Thomas Gerbet <thomas@gerbet.me>"
+    },
     "CVE-2026-135167": {
       "d57083eab0a87fc935264d367f47e34998fe9d1d": "[Backport staging-26.11] libraw: add patch for CVE-2026-135167 (#601354)",
       "71f4f873e3c65a064c1f50e39392101fac49c605": "libraw: add patch for CVE-2026-135167\n\n(cherry picked from commit 585dfeded17d0b615cd6a51205f2bcfb46d1d219)",
