@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/apache/karaf",
   "vulnerabilities": {
+    "CVE-2026-129959": {
+      "1de83a69819cee2c36917610ab42efff53c22d94": "Restrict shell file reading, writing and URL fetching built-ins to the admin role (#3171)\n\nThe Gogo/shell built-ins cat, grep, sort, head, tail, wc, less, ls, tac, source\nand history ship with no command ACL, and Karaf command ACLs fail open on\nSpecificity.NO_MATCH. Any user who can log in to the console (including a viewer)\ncould therefore:\n\n- read etc/users.properties (clear text passwords by default), etc/host.key or\n  any other file the Karaf process can access (cat, grep, sort, head, tail, wc,\n  less, ls, history);\n- fetch arbitrary file:/http(s): URLs, i.e. a full-response SSRF (cat, sort,\n  source);\n- write arbitrary files (tac, history).\n\nReading the admin password this way defeats the SFTP/SCP restriction added for\nCVE-2026-129959 and allows escalation to the admin role.\n\nRestrict these commands to the admin role in the shell command ACL\n(org.apache.karaf.command.acl.shell) in the standard feature, the child instance\ntemplate and the integration test fixture. Command-name rules are used rather\nthan argument rules because the commands also read from stdin in a pipe and an\nargument rule cannot reliably tell a file argument from piped input.\n\nBecause shell:less is now admin-only, the default help alias no longer pipes\nthrough the pager ('more'), which would otherwise fail for non-admin users.\n\nExpand ShellCommandSecurityTest to verify that a viewer and a manager are denied\nall of these commands, that a viewer cannot read a file via shell:cat or write\none via shell:tac, and that an admin still can."
+    },
     "CVE-2026-54513": {
       "31f1b3fdac58aa883270f577a0b3a2e2826b48f8": "Upgrade jackson 2.18 legacy features to 2.18.10 (#2901)\n\nFixes CVE-2026-54513."
     },

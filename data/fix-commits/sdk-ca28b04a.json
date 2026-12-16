@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/dart-lang/sdk",
   "vulnerabilities": {
+    "CVE-2024-38998": {
+      "746c21ef9ef72e5e33f419a388ab7a742dd1e0fa": "[deps] Update third_party/requirejs to 2.3.8\n\nUpdate vendored RequireJS from 2.3.3 to 2.3.8 to address the\nprototype pollution vulnerability (CVE-2024-38998 / CVE-2024-38999)\nflagged by CodeQL (js/prototype-pollution-utility):\nhttps://github.com/dart-lang/sdk/security/code-scanning/12\n\nChanges between 2.3.3 and 2.3.8 in require.js:\n- Guard against `__proto__` and `constructor` in `eachProp()`.\n- Update error documentation link from http:// to https://.\n- Bump version string to 2.3.8.\n\nAlso updates README.md (http:// -> https:// links) and README.google\nmetadata.\n\nTEST=Verified prototype pollution fix and AMD loading in d8\nChange-Id: I12e5fdec1a256a6cc26960aebf8fe4a1f27ddf6d\nReviewed-on: https://dart-review.googlesource.com/c/sdk/+/591778\nCommit-Queue: Nate Biggs <natebiggs@google.com>\nReviewed-by: Nate Biggs <natebiggs@google.com>\nAuto-Submit: Michael Goderbauer <goderbauer@google.com>"
+    },
+    "CVE-2024-38999": {
+      "746c21ef9ef72e5e33f419a388ab7a742dd1e0fa": "[deps] Update third_party/requirejs to 2.3.8\n\nUpdate vendored RequireJS from 2.3.3 to 2.3.8 to address the\nprototype pollution vulnerability (CVE-2024-38998 / CVE-2024-38999)\nflagged by CodeQL (js/prototype-pollution-utility):\nhttps://github.com/dart-lang/sdk/security/code-scanning/12\n\nChanges between 2.3.3 and 2.3.8 in require.js:\n- Guard against `__proto__` and `constructor` in `eachProp()`.\n- Update error documentation link from http:// to https://.\n- Bump version string to 2.3.8.\n\nAlso updates README.md (http:// -> https:// links) and README.google\nmetadata.\n\nTEST=Verified prototype pollution fix and AMD loading in d8\nChange-Id: I12e5fdec1a256a6cc26960aebf8fe4a1f27ddf6d\nReviewed-on: https://dart-review.googlesource.com/c/sdk/+/591778\nCommit-Queue: Nate Biggs <natebiggs@google.com>\nReviewed-by: Nate Biggs <natebiggs@google.com>\nAuto-Submit: Michael Goderbauer <goderbauer@google.com>"
+    },
     "CVE-2022-0451": {
       "e69217fe280425f532e46b4058e5db92731bfeef": "Add CVE-2022-0451 to changelog\n\nChange-Id: I6fffab997fbd1b63c54cfc883e10280c97a6366a\nReviewed-on: https://dart-review.googlesource.com/c/sdk/+/231560\nAuto-Submit: Michael Thomsen <mit@google.com>\nReviewed-by: Brian Quinlan <bquinlan@google.com>\nCommit-Queue: Brian Quinlan <bquinlan@google.com>"
     }

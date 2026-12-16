@@ -2,6 +2,7 @@
   "vcs_url": "https://github.com/capstone-engine/capstone",
   "vulnerabilities": {
     "GHSA-5Q63-4654-94V6": {
+      "5bb929e36bf2edbaac59207f1e8a0eca8724bd35": "Fix OOB read in SH module. (#3201)\n\n* Fix OOB read in SH module.\n\n* Add several bound checking asserts to SH disassembler.\n* Fix macro formatting for readability.\n* Add asserts in case of opening failure to detect them.\n* Remove wheel binary check.\n\nReported by @pant0m in GHSA-5q63-4654-94v6 and @dkgkdfg65 for the v5 branch.",
       "de4b58b2e74b92296a1e181f4121c42bd65eb286": "Merge commit from fork\n\n* Fix OOB read in SH module.\n\nReported by @pant0m in GHSA-5q63-4654-94v6.\n\n* Add several bound checking asserts to SH disassembler.\n\n* Fix macro formatting for readability.\n\n* Add asserts in case of opening failure to detect them."
     },
     "CVE-2026-55893": {

@@ -1,6 +1,39 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-135167": {
+      "d57083eab0a87fc935264d367f47e34998fe9d1d": "[Backport staging-26.11] libraw: add patch for CVE-2026-135167 (#601354)",
+      "71f4f873e3c65a064c1f50e39392101fac49c605": "libraw: add patch for CVE-2026-135167\n\n(cherry picked from commit 585dfeded17d0b615cd6a51205f2bcfb46d1d219)",
+      "8bf19294247cd5cc223ef4b3ab43045faf3b90b6": "libraw: add patch for CVE-2026-135167\n\n(cherry picked from commit 585dfeded17d0b615cd6a51205f2bcfb46d1d219)",
+      "5f729ff253ca133eed844163aa33cd7dbdc6f7eb": "libraw: add patch for CVE-2026-135167 (#593437)",
+      "585dfeded17d0b615cd6a51205f2bcfb46d1d219": "libraw: add patch for CVE-2026-135167"
+    },
+    "CVE-2026-150246": {
+      "201489db8bab126105b3a144f1b864fba4672952": "shadow: 4.20.4 -> 4.20.5\n\nhttps://github.com/shadow-maint/shadow/releases/tag/4.20.5\n\nfixes CVE-2026-150246\n\n(cherry picked from commit 97b5455393dcf4dd9351b99b05ad15f41fe29a4e)",
+      "460b58503c021b10ac2fa3d6965d60ba94f4b609": "shadow: 4.20.4 -> 4.20.5\n\nhttps://github.com/shadow-maint/shadow/releases/tag/4.20.5\n\nfixes CVE-2026-150246\n\n(cherry picked from commit 97b5455393dcf4dd9351b99b05ad15f41fe29a4e)",
+      "97b5455393dcf4dd9351b99b05ad15f41fe29a4e": "shadow: 4.20.4 -> 4.20.5\n\nhttps://github.com/shadow-maint/shadow/releases/tag/4.20.5\n\nfixes CVE-2026-150246"
+    },
+    "CVE-2026-151084": {
+      "d9dd234372092318dc836e2d71b5aceb60459511": "exiftool: 13.60 -> 13.68\n\nhttps://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/changes\n\nfixes CVE-2026-151084\n\n(cherry picked from commit 97ce9b0fc5696a86e035e8ba0e768339c90c362a)",
+      "97ce9b0fc5696a86e035e8ba0e768339c90c362a": "exiftool: 13.60 -> 13.68\n\nhttps://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/changes\n\nfixes CVE-2026-151084"
+    },
+    "CVE-2026-92728": {
+      "ce638811330102d437308463e050f1cfb3d800ee": "[Backport staging-nixos-26.11] grub2: add patch for CVE-2026-92728 (#602274)",
+      "bc857f40759cfd813db1a6e3f21972ca45fa06f7": "grub2: add patch for CVE-2026-92728\n\nhttps://nvd.nist.gov/vuln/detail/CVE-2026-92728\nhttps://gitlab.freedesktop.org/gnu-grub/grub/-/commit/9ed762f4d7d9b184dca478f7a16fc0c0eed501d0\nFixes #599405\n\nAssisted-by: Claude Code (Claude Opus 5.5)\n(cherry picked from commit 67b5efb23cf0282514f1f9509487621795eb8957)",
+      "a7d0264d6ed220adf9809b51f7f9fbcd93869973": "grub2: add patch for CVE-2026-92728 (#600231)",
+      "67b5efb23cf0282514f1f9509487621795eb8957": "grub2: add patch for CVE-2026-92728\n\nhttps://nvd.nist.gov/vuln/detail/CVE-2026-92728\nhttps://gitlab.freedesktop.org/gnu-grub/grub/-/commit/9ed762f4d7d9b184dca478f7a16fc0c0eed501d0\nFixes #599405\n\nAssisted-by: Claude Code (Claude Opus 5.5)"
+    },
+    "CVE-2026-144438": {
+      "47659b83ead41221b48847690afa0e644da339ce": "pappl: fix CVE-2026-144438\n\nSigned-off-by: NotAShelf <raf@notashelf.dev>\nChange-Id: I0991d2216ea4752429840d67b22622a96a6a6964\n(cherry picked from commit de5663da87ecabf4415513bb5d98e1a479f658e2)",
+      "f2599850b06782866c3e85d481e902b04761600f": "pappl: fix CVE-2026-144438; 1.4.12 -> 1.4.13 & enable Darwin (#599528)",
+      "de5663da87ecabf4415513bb5d98e1a479f658e2": "pappl: fix CVE-2026-144438\n\nSigned-off-by: NotAShelf <raf@notashelf.dev>\nChange-Id: I0991d2216ea4752429840d67b22622a96a6a6964"
+    },
+    "CVE-2023-47466": {
+      "fe4eb4217f64a11715c68401d1a229b1a65f641c": "taglib_1: patch CVE-2023-47466\n\nBackport the upstream fix (dfa33bec) that checks for an empty RIFF\nchunk vector before updateGlobalSize() calls front(). Fetch the\nupstream patch and restrict it to the code change because the full\ncommit also adds a binary WAV test fixture. TagLib 2.0 contains\nthe fix. VLC 3.0.24 still uses the 1.13.1 legacy attribute.\n\n(cherry picked from commit 4759e55a784a10913146c50eaa85e1d3d38e12b8)",
+      "14217f928c856b457b7bb1f8c4c58daa1ffce694": "taglib_1: patch CVE-2023-47466\n\nBackport the upstream fix (dfa33bec) that checks for an empty RIFF\nchunk vector before updateGlobalSize() calls front(). Fetch the\nupstream patch and restrict it to the code change because the full\ncommit also adds a binary WAV test fixture. TagLib 2.0 contains\nthe fix. VLC 3.0.24 still uses the 1.13.1 legacy attribute.\n\n(cherry picked from commit 4759e55a784a10913146c50eaa85e1d3d38e12b8)",
+      "af2bd602d7978fc74c30e44efd4f6b1bea4e9451": "taglib_1: patch CVE-2023-47466 (#598476)",
+      "4759e55a784a10913146c50eaa85e1d3d38e12b8": "taglib_1: patch CVE-2023-47466\n\nBackport the upstream fix (dfa33bec) that checks for an empty RIFF\nchunk vector before updateGlobalSize() calls front(). Fetch the\nupstream patch and restrict it to the code change because the full\ncommit also adds a binary WAV test fixture. TagLib 2.0 contains\nthe fix. VLC 3.0.24 still uses the 1.13.1 legacy attribute."
+    },
     "GHSA-MFPR-WW27-42P4": {
       "feaffad8963f1b3d255296cacafaf2bfb0e05833": "[Backport release-26.11] nixos/frigate: resolve GHSA-mfpr-ww27-42p4 (#602475)",
       "a27c783a22a082068f628c3c2cc5ae366354dae7": "nixos/frigate: resolve GHSA-mfpr-ww27-42p4\n\n(cherry picked from commit 6cdb672e470cef2bc426ea259ca692bbfacc13a9)",
@@ -14,11 +47,6 @@
       "be9112810a1956d813528f2e4c8f6aae2186a990": "gonic: patch CVE-2026-142316\n\nhttps://tracker.security.nixos.org/suggestions/by-id/83784\n\n(cherry picked from commit 912cdf3666940d29ee9dc26161f25c476161d057)",
       "27c2f68823d052c524ef624db128b7a4256339cf": "gonic: patch CVE-2026-142316 (#600933)",
       "912cdf3666940d29ee9dc26161f25c476161d057": "gonic: patch CVE-2026-142316\n\nhttps://tracker.security.nixos.org/suggestions/by-id/83784"
-    },
-    "CVE-2026-92728": {
-      "bc857f40759cfd813db1a6e3f21972ca45fa06f7": "grub2: add patch for CVE-2026-92728\n\nhttps://nvd.nist.gov/vuln/detail/CVE-2026-92728\nhttps://gitlab.freedesktop.org/gnu-grub/grub/-/commit/9ed762f4d7d9b184dca478f7a16fc0c0eed501d0\nFixes #599405\n\nAssisted-by: Claude Code (Claude Opus 5.5)\n(cherry picked from commit 67b5efb23cf0282514f1f9509487621795eb8957)",
-      "a7d0264d6ed220adf9809b51f7f9fbcd93869973": "grub2: add patch for CVE-2026-92728 (#600231)",
-      "67b5efb23cf0282514f1f9509487621795eb8957": "grub2: add patch for CVE-2026-92728\n\nhttps://nvd.nist.gov/vuln/detail/CVE-2026-92728\nhttps://gitlab.freedesktop.org/gnu-grub/grub/-/commit/9ed762f4d7d9b184dca478f7a16fc0c0eed501d0\nFixes #599405\n\nAssisted-by: Claude Code (Claude Opus 5.5)"
     },
     "CVE-2026-107159": {
       "988333b03318b4cfbe6e5b9091608e74a89b1d61": "miniupnpd: 2.3.10 -> 2.3.12\n\nFixes CVE-2026-107159.\n\nSigned-off-by: Felix Singer <felixsinger@posteo.net>\n(cherry picked from commit 2eb7caf92a23c76188785d8763e8c0536e00f094)",
@@ -159,12 +187,6 @@
       "a86e3f3f5d6aa3fc6c6cb7e0d199aa2d06bf3aa7": "json-glib: fix CVE-2026-120194\n\nCVE-2026-120194\nhttps://github.com/NixOS/nixpkgs/issues/581718\nhttps://gitlab.gnome.org/GNOME/json-glib/-/issues/96\n\n(cherry picked from commit d7dd6632bb139c5af24a728b255e93253f629fad)",
       "9ee3404d9cbfcfd6be41c05cd93ec143e562c358": "json-glib: fix CVE-2026-120194 (#601065)",
       "d7dd6632bb139c5af24a728b255e93253f629fad": "json-glib: fix CVE-2026-120194\n\nCVE-2026-120194\nhttps://github.com/NixOS/nixpkgs/issues/581718\nhttps://gitlab.gnome.org/GNOME/json-glib/-/issues/96"
-    },
-    "CVE-2026-135167": {
-      "71f4f873e3c65a064c1f50e39392101fac49c605": "libraw: add patch for CVE-2026-135167\n\n(cherry picked from commit 585dfeded17d0b615cd6a51205f2bcfb46d1d219)",
-      "8bf19294247cd5cc223ef4b3ab43045faf3b90b6": "libraw: add patch for CVE-2026-135167\n\n(cherry picked from commit 585dfeded17d0b615cd6a51205f2bcfb46d1d219)",
-      "5f729ff253ca133eed844163aa33cd7dbdc6f7eb": "libraw: add patch for CVE-2026-135167 (#593437)",
-      "585dfeded17d0b615cd6a51205f2bcfb46d1d219": "libraw: add patch for CVE-2026-135167"
     },
     "GHSA-9CFF-VX96-FWPV": {
       "9b41213c1650aad1094c3a80f0ecdd561390a0ca": "python3Packages.flask-security: 5.8.2 -> 5.8.5\n\n5.9.x introduce breaking changes\nthis release fixes the following security bugs:\n\nGHSA-9cff-vx96-fwpv\nGHSA-xmfm-chhh-ch9j\nGHSA-ccgp-pv8r-95wm\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit a0d2d365f86a1d7a6e88a3e34efa877202644057)",
