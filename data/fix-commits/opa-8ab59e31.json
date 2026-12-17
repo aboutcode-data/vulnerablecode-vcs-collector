@@ -2,6 +2,7 @@
   "vcs_url": "https://github.com/open-policy-agent/opa",
   "vulnerabilities": {
     "GHSA-VR2Q-GVQR-8546": {
+      "8ad7fda5594361d37eb1bd3e817b7dc6caea675d": "server: Protect `system` packages in the Policy API\n\nConfigurable override in `server.apis.policy`.\n\nFixes: GHSA-vr2q-gvqr-8546\n\nSigned-off-by: Johan Fylling <johan.dev@fylling.se>\n(cherry picked from commit d18427dd157ad519b8e25423dbf1a062a21c3485)",
       "d18427dd157ad519b8e25423dbf1a062a21c3485": "server: Protect `system` packages in the Policy API\n\nConfigurable override in `server.apis.policy`.\n\nFixes: GHSA-vr2q-gvqr-8546\n\nSigned-off-by: Johan Fylling <johan.dev@fylling.se>"
     },
     "CVE-2026-97054": {

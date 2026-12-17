@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://android.googlesource.com/platform/external/expat",
   "vulnerabilities": {
+    "CVE-2026-154165": {
+      "d2fde09e5503f8ff70750f92f37292be2748b15c": "Merge pull request #1575 from libexpat/september-24-issue-7\n\n[CVE-2026-154165] lib: Be more robust against subparsers breaking the shared DTD / fix ouf-of-bounds write in `doProlog`"
+    },
     "CVE-2026-141596": {
       "c878885fe8fbee8b63ab2d7068be70c83cd7f1b4": "Merge pull request #1545 from libexpat/cdata-entity-suspend\n\n[CVE-2026-141596] lib: Fix handling of suspension during entity-based CDATA section (fixes #1419, alternative to #1540)"
     },

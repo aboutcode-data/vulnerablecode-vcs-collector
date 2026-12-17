@@ -1,14 +1,24 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
-    "GHSA-V7P5-939X-236R": {
-      "50d765abe85d799ec04d4631a604bcad973cedef": "cloud-hypervisor: add knownVulnerabilities\n\nhttps://github.com/cloud-hypervisor/cloud-hypervisor/security/advisories/GHSA-v7p5-939x-236r"
-    },
     "CVE-2026-144668": {
+      "ce72236b8499118354c8f265a653ac133725948c": "[Backport release-26.05] pixelfed: fix CVE-2026-144668 (#603210)",
+      "b33d286120ebb41dc162a27993f7db6b0c476001": "[Backport release-26.11] pixelfed: fix CVE-2026-144668 (#603212)",
       "379366391bed5504073313c13fa7c4f73d9e2a56": "pixelfed: fix CVE-2026-144668\n\nSee: https://github.com/NixOS/nixpkgs/issues/599352\n\nCo-authored-by: Thomas Gerbet <thomas@gerbet.me>\n(cherry picked from commit e4814321f4aaf78674e13ea8945610f0f7b4dbe8)",
       "d396783a9280facfc796cef5e33367954fd40320": "pixelfed: fix CVE-2026-144668\n\nSee: https://github.com/NixOS/nixpkgs/issues/599352\n\nCo-authored-by: Thomas Gerbet <thomas@gerbet.me>\n(cherry picked from commit e4814321f4aaf78674e13ea8945610f0f7b4dbe8)",
       "ca5c22f8f9da83a7e1f6693e440ae05590823220": "pixelfed: fix CVE-2026-144668 (#602236)",
       "e4814321f4aaf78674e13ea8945610f0f7b4dbe8": "pixelfed: fix CVE-2026-144668\n\nSee: https://github.com/NixOS/nixpkgs/issues/599352\n\nCo-authored-by: Thomas Gerbet <thomas@gerbet.me>"
+    },
+    "CVE-2026-120194": {
+      "739af4bca9a4803cf510a802cbd0ec23a099d877": "[Backport staging-26.05] json-glib: fix CVE-2026-120194 (#601359)",
+      "d3d099a6efcd839e912434df96771f2f580db50e": "[Backport staging-26.11] json-glib: fix CVE-2026-120194 (#601360)",
+      "6750703528935e762a6b4859e420dbaed1fd4d87": "json-glib: fix CVE-2026-120194\n\nCVE-2026-120194\nhttps://github.com/NixOS/nixpkgs/issues/581718\nhttps://gitlab.gnome.org/GNOME/json-glib/-/issues/96\n\n(cherry picked from commit d7dd6632bb139c5af24a728b255e93253f629fad)",
+      "a86e3f3f5d6aa3fc6c6cb7e0d199aa2d06bf3aa7": "json-glib: fix CVE-2026-120194\n\nCVE-2026-120194\nhttps://github.com/NixOS/nixpkgs/issues/581718\nhttps://gitlab.gnome.org/GNOME/json-glib/-/issues/96\n\n(cherry picked from commit d7dd6632bb139c5af24a728b255e93253f629fad)",
+      "9ee3404d9cbfcfd6be41c05cd93ec143e562c358": "json-glib: fix CVE-2026-120194 (#601065)",
+      "d7dd6632bb139c5af24a728b255e93253f629fad": "json-glib: fix CVE-2026-120194\n\nCVE-2026-120194\nhttps://github.com/NixOS/nixpkgs/issues/581718\nhttps://gitlab.gnome.org/GNOME/json-glib/-/issues/96"
+    },
+    "GHSA-V7P5-939X-236R": {
+      "50d765abe85d799ec04d4631a604bcad973cedef": "cloud-hypervisor: add knownVulnerabilities\n\nhttps://github.com/cloud-hypervisor/cloud-hypervisor/security/advisories/GHSA-v7p5-939x-236r"
     },
     "CVE-2026-135167": {
       "d57083eab0a87fc935264d367f47e34998fe9d1d": "[Backport staging-26.11] libraw: add patch for CVE-2026-135167 (#601354)",
@@ -190,12 +200,6 @@
     "CVE-2026-137898": {
       "2b33207ebb811f1e2b3736452a8ecdbbe8066d92": "linux-pam: 1.7.3 -> 1.7.4\n\nFixes CVE-2026-137898\nCloses https://github.com/NixOS/nixpkgs/issues/598181\nRelease notes: https://github.com/linux-pam/linux-pam/releases/tag/v1.7.4\n\nUpstream changed how version/release date is baked into their tarballs [1].\nAs far as I can tell, they did partially intend to mark \"unofficial\" builds,\nand I personally do not want to bump a release date string every update,\nso release date is pinned to \"nixpkgs\" overriding the upstream default of\n\"unreleased\". For tarball version, we use the package version as declared\nfor fetching the tarball in the first place.\n\n[1] https://github.com/linux-pam/linux-pam/pull/1034\n\n(cherry picked from commit 9d3c83b5814a9a22033634eadce106cfe7c36fb6)",
       "9d3c83b5814a9a22033634eadce106cfe7c36fb6": "linux-pam: 1.7.3 -> 1.7.4\n\nFixes CVE-2026-137898\nCloses https://github.com/NixOS/nixpkgs/issues/598181\nRelease notes: https://github.com/linux-pam/linux-pam/releases/tag/v1.7.4\n\nUpstream changed how version/release date is baked into their tarballs [1].\nAs far as I can tell, they did partially intend to mark \"unofficial\" builds,\nand I personally do not want to bump a release date string every update,\nso release date is pinned to \"nixpkgs\" overriding the upstream default of\n\"unreleased\". For tarball version, we use the package version as declared\nfor fetching the tarball in the first place.\n\n[1] https://github.com/linux-pam/linux-pam/pull/1034"
-    },
-    "CVE-2026-120194": {
-      "6750703528935e762a6b4859e420dbaed1fd4d87": "json-glib: fix CVE-2026-120194\n\nCVE-2026-120194\nhttps://github.com/NixOS/nixpkgs/issues/581718\nhttps://gitlab.gnome.org/GNOME/json-glib/-/issues/96\n\n(cherry picked from commit d7dd6632bb139c5af24a728b255e93253f629fad)",
-      "a86e3f3f5d6aa3fc6c6cb7e0d199aa2d06bf3aa7": "json-glib: fix CVE-2026-120194\n\nCVE-2026-120194\nhttps://github.com/NixOS/nixpkgs/issues/581718\nhttps://gitlab.gnome.org/GNOME/json-glib/-/issues/96\n\n(cherry picked from commit d7dd6632bb139c5af24a728b255e93253f629fad)",
-      "9ee3404d9cbfcfd6be41c05cd93ec143e562c358": "json-glib: fix CVE-2026-120194 (#601065)",
-      "d7dd6632bb139c5af24a728b255e93253f629fad": "json-glib: fix CVE-2026-120194\n\nCVE-2026-120194\nhttps://github.com/NixOS/nixpkgs/issues/581718\nhttps://gitlab.gnome.org/GNOME/json-glib/-/issues/96"
     },
     "GHSA-9CFF-VX96-FWPV": {
       "9b41213c1650aad1094c3a80f0ecdd561390a0ca": "python3Packages.flask-security: 5.8.2 -> 5.8.5\n\n5.9.x introduce breaking changes\nthis release fixes the following security bugs:\n\nGHSA-9cff-vx96-fwpv\nGHSA-xmfm-chhh-ch9j\nGHSA-ccgp-pv8r-95wm\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit a0d2d365f86a1d7a6e88a3e34efa877202644057)",
