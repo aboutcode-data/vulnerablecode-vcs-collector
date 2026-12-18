@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/vim/vim",
   "vulnerabilities": {
+    "CVE-2026-155335": {
+      "b83c446b35a0d45122a5eeda80dbdb0f17941a32": "patch 9.2.1542: [security]: crash in spell_read_tree()\n\nProblem:  [security]: spell: a crafted spell file with a shared BY_INDEX\n          reference into the middle of a tree node makes a character\n          byte be used as a sibling count, causing a crash (SounLabs).\nSolution: When reading a tree, check that every child index points to\n          the start of a node.\n\nGithub Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-f3v7-jmv2-27hx\n\nCVE-2026-155335\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
+    },
+    "GHSA-F3V7-JMV2-27HX": {
+      "b83c446b35a0d45122a5eeda80dbdb0f17941a32": "patch 9.2.1542: [security]: crash in spell_read_tree()\n\nProblem:  [security]: spell: a crafted spell file with a shared BY_INDEX\n          reference into the middle of a tree node makes a character\n          byte be used as a sibling count, causing a crash (SounLabs).\nSolution: When reading a tree, check that every child index points to\n          the start of a node.\n\nGithub Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-f3v7-jmv2-27hx\n\nCVE-2026-155335\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
+    },
     "CVE-2026-155334": {
       "29d8c3a47a06bba2503408e3302fe4c27e8da5df": "patch 9.2.1541: [security]: libvterm: string fragment length underflow\n\nProblem:  [security]: libvterm: when the terminal output ends with ESC\n          followed by a C0 control inside an OSC or DCS string, the\n          length of the final string fragment underflows, causing an\n          out-of-bounds read and a crash (wlk-worker).\nSolution: Only subtract the pending ESC from the fragment length when it\n          is not empty.\n\nGithub Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-2x85-p3fc-4wmv\n\nCVE-2026-155334\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
     },

@@ -2,39 +2,63 @@
   "vcs_url": "https://github.com/lxc/lxd",
   "vulnerabilities": {
     "CVE-2026-135366": {
+      "dd676bfb20d7fa6cf8bc194bafdfb0732696e7d4": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 49235c824efe66309d29d81da5c18a9f6b53e803)",
+      "633a72fcd8ec8bcfd1a3eeb2f782e0fd4956346d": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "e6e0ad09330719ac13e0e2bc3d6e4a2d449e968f": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "CVE-2026-135362": {
+      "dd676bfb20d7fa6cf8bc194bafdfb0732696e7d4": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 49235c824efe66309d29d81da5c18a9f6b53e803)",
+      "633a72fcd8ec8bcfd1a3eeb2f782e0fd4956346d": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "e6e0ad09330719ac13e0e2bc3d6e4a2d449e968f": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "GHSA-294G-RPGW-RFF8": {
+      "dd676bfb20d7fa6cf8bc194bafdfb0732696e7d4": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 49235c824efe66309d29d81da5c18a9f6b53e803)",
+      "633a72fcd8ec8bcfd1a3eeb2f782e0fd4956346d": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "e6e0ad09330719ac13e0e2bc3d6e4a2d449e968f": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "GHSA-G3V3-3JG9-GXH7": {
+      "dd676bfb20d7fa6cf8bc194bafdfb0732696e7d4": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 49235c824efe66309d29d81da5c18a9f6b53e803)",
+      "633a72fcd8ec8bcfd1a3eeb2f782e0fd4956346d": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "e6e0ad09330719ac13e0e2bc3d6e4a2d449e968f": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "CVE-2026-135371": {
+      "5cb28af48dff1d4af9b3df87937a56be3d3ae500": "incus-migrate: Only talk to the approved server certificate\n\nThis addresses GHSA-56hv-f7cx-cvpm (CVE-2026-135371)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 8299af453344b368ee183cdc0946885c8d1a93dd)",
+      "1b57e8232727fc2c56be33ea178e495bb44bf744": "incus-migrate: Only talk to the approved server certificate\n\nThis addresses GHSA-56hv-f7cx-cvpm (CVE-2026-135371)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "3e60e3d1024e3bfb9d081ea8a94540c207ea6539": "incus-migrate: Only talk to the approved server certificate\n\nThis addresses GHSA-56hv-f7cx-cvpm (CVE-2026-135371)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "GHSA-56HV-F7CX-CVPM": {
+      "5cb28af48dff1d4af9b3df87937a56be3d3ae500": "incus-migrate: Only talk to the approved server certificate\n\nThis addresses GHSA-56hv-f7cx-cvpm (CVE-2026-135371)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 8299af453344b368ee183cdc0946885c8d1a93dd)",
+      "1b57e8232727fc2c56be33ea178e495bb44bf744": "incus-migrate: Only talk to the approved server certificate\n\nThis addresses GHSA-56hv-f7cx-cvpm (CVE-2026-135371)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "3e60e3d1024e3bfb9d081ea8a94540c207ea6539": "incus-migrate: Only talk to the approved server certificate\n\nThis addresses GHSA-56hv-f7cx-cvpm (CVE-2026-135371)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "CVE-2026-135364": {
+      "2c1d09ce205d5eedd6c810c79deb4b2574bbbbfb": "incus/remote: Always check the server certificate against the token\n\nThis addresses GHSA-9gmg-gmgj-437v (CVE-2026-135364)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 74e6c6c60a14821a0c0d5b716fffee2f3528af5a)",
+      "2b67266e42d1fad2a320876e47e25dbf0ba5a226": "incus/remote: Always check the server certificate against the token\n\nThis addresses GHSA-9gmg-gmgj-437v (CVE-2026-135364)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "e413d1921ef7a0d985bcaf127cce61fd0050e991": "incus/remote: Always check the server certificate against the token\n\nThis addresses GHSA-9gmg-gmgj-437v (CVE-2026-135364)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "GHSA-9GMG-GMGJ-437V": {
+      "2c1d09ce205d5eedd6c810c79deb4b2574bbbbfb": "incus/remote: Always check the server certificate against the token\n\nThis addresses GHSA-9gmg-gmgj-437v (CVE-2026-135364)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 74e6c6c60a14821a0c0d5b716fffee2f3528af5a)",
+      "2b67266e42d1fad2a320876e47e25dbf0ba5a226": "incus/remote: Always check the server certificate against the token\n\nThis addresses GHSA-9gmg-gmgj-437v (CVE-2026-135364)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "e413d1921ef7a0d985bcaf127cce61fd0050e991": "incus/remote: Always check the server certificate against the token\n\nThis addresses GHSA-9gmg-gmgj-437v (CVE-2026-135364)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "GHSA-CWGV-QHVR-87W4": {
+      "d52e51a7326ebcfadd85afa3e98ddf7d14f436ae": "incusd/util: Reject CA signed certificates when the CRL isn't current\n\nThis addresses GHSA-cwgv-qhvr-87w4 (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 9de23be8d61e0beeeff3ad5864483d3f33114e84)",
+      "085890e5acef29c5f217b59dc07b49a5e8debb68": "incusd/util: Reject CA signed certificates when the CRL isn't current\n\nThis addresses GHSA-cwgv-qhvr-87w4 (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "ca36fa09c74bb289bd70b3a01aaacfe8fb6dc9b0": "incusd/util: Reject CA signed certificates when the CRL isn't current\n\nThis addresses GHSA-cwgv-qhvr-87w4 (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "CVE-2026-135370": {
+      "27787d532ba56820144f79b66a66c8a0b2ed3718": "shared/tls: Only trust the pinned server certificate\n\nThis addresses GHSA-rh8m-46jq-v9cq (CVE-2026-135370)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit ba70ccf7648f157850e70ad2124beeeba95e73b8)",
+      "27b193c4b808f27cfadb9b564650d491f224d6e7": "shared/tls: Only trust the pinned server certificate\n\nThis addresses GHSA-rh8m-46jq-v9cq (CVE-2026-135370)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "e2e422f7e11c7f18465d0ce5265a6ea21d6d3dda": "shared/tls: Only trust the pinned server certificate\n\nThis addresses GHSA-rh8m-46jq-v9cq (CVE-2026-135370)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "GHSA-RH8M-46JQ-V9CQ": {
+      "27787d532ba56820144f79b66a66c8a0b2ed3718": "shared/tls: Only trust the pinned server certificate\n\nThis addresses GHSA-rh8m-46jq-v9cq (CVE-2026-135370)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit ba70ccf7648f157850e70ad2124beeeba95e73b8)",
+      "27b193c4b808f27cfadb9b564650d491f224d6e7": "shared/tls: Only trust the pinned server certificate\n\nThis addresses GHSA-rh8m-46jq-v9cq (CVE-2026-135370)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "e2e422f7e11c7f18465d0ce5265a6ea21d6d3dda": "shared/tls: Only trust the pinned server certificate\n\nThis addresses GHSA-rh8m-46jq-v9cq (CVE-2026-135370)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "GHSA-RC2Q-6638-4368": {
+      "6ec7479b72d0cae68302184e7b1805403cd9b2a0": "incusd/project: Check default profile updates against the projects using them\n\nThis addresses GHSA-rc2q-6638-4368 (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>\n(cherry picked from commit 74a0526425d588eeff4ed6399befdb0c156110b5)",
+      "ffb96aff55f4a17cd5606fb53c708d0016956584": "incusd/project: Check default profile updates against the projects using them\n\nThis addresses GHSA-rc2q-6638-4368 (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "4110d18f4e85e80fc86fb5cf573f7273c4c1abb5": "incusd/project: Check default profile updates against the projects using them\n\nThis addresses GHSA-rc2q-6638-4368 (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
     },
     "GHSA-63P9-V6JG-FVVP": {
