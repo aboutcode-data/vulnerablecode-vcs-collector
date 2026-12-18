@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/vim/vim",
   "vulnerabilities": {
+    "CVE-2026-154491": {
+      "fd094a8cf02011014a05a497b6ebad4f44518d75": "patch 9.2.1540: [security]: arbitrary Ex command execution during C omni-completion\n\nProblem:  arbitrary Ex command execution during C omni-completion via\n\t  tag file names (Johnny Wang)\nSolution: Escape the | for all returned tag files\n\nGithub Security Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-hrrc-wp6p-3mc7\n\nCVE-2026-154491\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
+    },
+    "GHSA-HRRC-WP6P-3MC7": {
+      "fd094a8cf02011014a05a497b6ebad4f44518d75": "patch 9.2.1540: [security]: arbitrary Ex command execution during C omni-completion\n\nProblem:  arbitrary Ex command execution during C omni-completion via\n\t  tag file names (Johnny Wang)\nSolution: Escape the | for all returned tag files\n\nGithub Security Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-hrrc-wp6p-3mc7\n\nCVE-2026-154491\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
+    },
     "CVE-2026-28417": {
       "4d14119c8e2e7e421d237d74b49dcdb4a6968547": "patch 9.2.1530: netrw does not allow trailing dot as valid hostname\n\nProblem:  netrw does not allow trailing dot as valid hostname\nSolution: Relax regexp and allow for an optional trailing dot to account\n          for valid FQDN (Brian Murrell).\n\nAllow an optional trailing dot in s:NetrwValidateHostname() so valid\nFully Qualified Domain Names (FQDNs) such as scp://example.com./file\nare accepted.\n\nPer RFC 1034, Section 3.1 (Domain Name Space and Resource Records), a\ncomplete/absolute domain name ends with the null root label, leading to\na printed representation ending with a trailing dot (.) to distinguish\nit from relative names subject to local search-domain completion.\nFurthermore, RFC 3696, Section 2 (Restrictions on Domain Names)\nexplicitly states that a trailing period denoting the root is permitted\nby the DNS specification and \"is required to be accepted by applications.\"\n\nThis addresses a regression introduced in patch 9.2.0073\n(CVE-2026-28417) where hostnames were strictly required to end with\n[a-zA-Z0-9_], similar to previous follow-up fixes in patches 9.2.0089\nand 9.2.0553.\n\nfixes:  #22085\ncloses: #22090\n\nSigned-off-by: Brian J. Murrell <brian@interlinx.bc.ca>\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
     },

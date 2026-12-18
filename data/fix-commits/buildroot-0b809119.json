@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/buildroot/buildroot",
   "vulnerabilities": {
+    "CVE-2026-19567": {
+      "0f2115cb8325bbd7d1ab3104e0ff2f8ded0b1d68": "package/udisks: security bump to version 2.12.1\n\nThis fixes this CVE:\nCVE-2026-19567:\nhttps://github.com/storaged-project/udisks/security/advisories/GHSA-8h7h-9hpp-hvhv\n\nRelease notes:\nhttps://github.com/storaged-project/udisks/releases/tag/udisks-2.12.1\n\nAssisted-by: Claude Fable 5.2\nSigned-off-by: Giulio Benetti <giulio.benetti@benettiengineering.com>\nSigned-off-by: Marcus Hoffmann <buildroot@bubu1.eu>"
+    },
+    "GHSA-8H7H-9HPP-HVHV": {
+      "0f2115cb8325bbd7d1ab3104e0ff2f8ded0b1d68": "package/udisks: security bump to version 2.12.1\n\nThis fixes this CVE:\nCVE-2026-19567:\nhttps://github.com/storaged-project/udisks/security/advisories/GHSA-8h7h-9hpp-hvhv\n\nRelease notes:\nhttps://github.com/storaged-project/udisks/releases/tag/udisks-2.12.1\n\nAssisted-by: Claude Fable 5.2\nSigned-off-by: Giulio Benetti <giulio.benetti@benettiengineering.com>\nSigned-off-by: Marcus Hoffmann <buildroot@bubu1.eu>"
+    },
     "CVE-2026-132779": {
       "e993d0fa8b6291ed35ff86cc3d5cb5702c0c5695": "package/nginx: security bump to version 1.30.8\n\nFixes the following vulnerability:\n\nCVE-2026-132779: Excessive CPU usage in TLS 1.3 with ssl_early_data\nhttps://my.f5.com/manage/s/article/K000163947\n\nChangelog: https://nginx.org/en/CHANGES-1.30\n\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>\nSigned-off-by: Julien Olivain <ju.o@free.fr>\n(cherry picked from commit 558d20a57e4de06dadef8491297f3abcae39c3b7)\nSigned-off-by: Thomas Perale <thomas.perale@mind.be>",
       "b8ec22c58ed4acb852e7a6912c52b75d010df03c": "package/nginx: security bump to version 1.30.8\n\nFixes the following vulnerability:\n\nCVE-2026-132779: Excessive CPU usage in TLS 1.3 with ssl_early_data\nhttps://my.f5.com/manage/s/article/K000163947\n\nChangelog: https://nginx.org/en/CHANGES-1.30\n\nSigned-off-by: Peter Korsgaard <peter@korsgaard.com>\nSigned-off-by: Julien Olivain <ju.o@free.fr>\n(cherry picked from commit 558d20a57e4de06dadef8491297f3abcae39c3b7)\nSigned-off-by: Thomas Perale <thomas.perale@mind.be>",
