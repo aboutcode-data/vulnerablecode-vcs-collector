@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/github/docs",
   "vulnerabilities": {
+    "CVE-2026-143945": {
+      "7c3b88c701d329c944d469a238011cc8a3807a43": "Require Node >= 26.15.1 at image build (CVE-2026-143945) (#65314)"
+    },
     "CVE-2026-131800": {
       "717cbe03bc3846568738d9056108b3003c2a5218": "Update GHES release notes for CVE-2026-131800 (#64781)\n\nCo-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
     },

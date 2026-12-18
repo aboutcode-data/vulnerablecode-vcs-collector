@@ -1,6 +1,26 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-152809": {
+      "2c854247972d024eb1343125b620ae277e132bd3": "neovim-unwrapped: apply CVE-2026-152809.patch (#604136)",
+      "b2742d75a0546e03ea9f86802c37400c4dea8c53": "neovim-unwrapped: apply CVE-2026-152809.patch\n\nNot-cherry-picked-because: neovim-unwrapped on master is on 0.13"
+    },
+    "CVE-2026-154258": {
+      "045cd12b127395889f17f4c24d7ddacea6952c08": "pretix: 2026.10.1 -> 2026.10.2\n\nhttps://github.com/pretix/pretix/compare/v2026.10.1...v2026.10.2\n\nFixes: CVE-2026-154258, CVE-2026-154256, CVE-2026-154257, CVE-2026-154259\n(cherry picked from commit 3840d1b33cdde5d668a86d0a682269cc3e9c144b)",
+      "3840d1b33cdde5d668a86d0a682269cc3e9c144b": "pretix: 2026.10.1 -> 2026.10.2\n\nhttps://github.com/pretix/pretix/compare/v2026.10.1...v2026.10.2\n\nFixes: CVE-2026-154258, CVE-2026-154256, CVE-2026-154257, CVE-2026-154259"
+    },
+    "CVE-2026-154256": {
+      "045cd12b127395889f17f4c24d7ddacea6952c08": "pretix: 2026.10.1 -> 2026.10.2\n\nhttps://github.com/pretix/pretix/compare/v2026.10.1...v2026.10.2\n\nFixes: CVE-2026-154258, CVE-2026-154256, CVE-2026-154257, CVE-2026-154259\n(cherry picked from commit 3840d1b33cdde5d668a86d0a682269cc3e9c144b)",
+      "3840d1b33cdde5d668a86d0a682269cc3e9c144b": "pretix: 2026.10.1 -> 2026.10.2\n\nhttps://github.com/pretix/pretix/compare/v2026.10.1...v2026.10.2\n\nFixes: CVE-2026-154258, CVE-2026-154256, CVE-2026-154257, CVE-2026-154259"
+    },
+    "CVE-2026-154257": {
+      "045cd12b127395889f17f4c24d7ddacea6952c08": "pretix: 2026.10.1 -> 2026.10.2\n\nhttps://github.com/pretix/pretix/compare/v2026.10.1...v2026.10.2\n\nFixes: CVE-2026-154258, CVE-2026-154256, CVE-2026-154257, CVE-2026-154259\n(cherry picked from commit 3840d1b33cdde5d668a86d0a682269cc3e9c144b)",
+      "3840d1b33cdde5d668a86d0a682269cc3e9c144b": "pretix: 2026.10.1 -> 2026.10.2\n\nhttps://github.com/pretix/pretix/compare/v2026.10.1...v2026.10.2\n\nFixes: CVE-2026-154258, CVE-2026-154256, CVE-2026-154257, CVE-2026-154259"
+    },
+    "CVE-2026-154259": {
+      "045cd12b127395889f17f4c24d7ddacea6952c08": "pretix: 2026.10.1 -> 2026.10.2\n\nhttps://github.com/pretix/pretix/compare/v2026.10.1...v2026.10.2\n\nFixes: CVE-2026-154258, CVE-2026-154256, CVE-2026-154257, CVE-2026-154259\n(cherry picked from commit 3840d1b33cdde5d668a86d0a682269cc3e9c144b)",
+      "3840d1b33cdde5d668a86d0a682269cc3e9c144b": "pretix: 2026.10.1 -> 2026.10.2\n\nhttps://github.com/pretix/pretix/compare/v2026.10.1...v2026.10.2\n\nFixes: CVE-2026-154258, CVE-2026-154256, CVE-2026-154257, CVE-2026-154259"
+    },
     "CVE-2026-155242": {
       "b5c41db52b408b7abd223ff40c814e5074ca2637": "ungoogled-chromium: 159.0.8154.107-1 -> 159.0.8154.112-1\n\nhttps://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\n\nThis update includes 16 security fixes.\n\nCVEs:\nCVE-2026-155242 CVE-2026-155243 CVE-2026-155244 CVE-2026-155245\nCVE-2026-155246 CVE-2026-155247 CVE-2026-155248 CVE-2026-155249\nCVE-2026-155250 CVE-2026-155251 CVE-2026-155252 CVE-2026-155253\nCVE-2026-155254 CVE-2026-155255 CVE-2026-155256 CVE-2026-155257\n\n(cherry picked from commit c9b390f6661d679585180d2722ad03adf9a46702)",
       "43be3caaf7625dc884305f9f41e00e0f66d91302": "chromium,chromedriver: 159.0.8154.107 -> 159.0.8154.112\n\nhttps://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\n\nThis update includes 16 security fixes.\n\nCVEs:\nCVE-2026-155242 CVE-2026-155243 CVE-2026-155244 CVE-2026-155245\nCVE-2026-155246 CVE-2026-155247 CVE-2026-155248 CVE-2026-155249\nCVE-2026-155250 CVE-2026-155251 CVE-2026-155252 CVE-2026-155253\nCVE-2026-155254 CVE-2026-155255 CVE-2026-155256 CVE-2026-155257\n\n(cherry picked from commit 2a159d5bb8f00b34023184f1698f7ef7802bb8b7)",
