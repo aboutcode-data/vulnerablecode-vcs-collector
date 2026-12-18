@@ -1,6 +1,42 @@
 {
   "vcs_url": "https://github.com/lxc/lxd",
   "vulnerabilities": {
+    "CVE-2026-135366": {
+      "e6e0ad09330719ac13e0e2bc3d6e4a2d449e968f": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "CVE-2026-135362": {
+      "e6e0ad09330719ac13e0e2bc3d6e4a2d449e968f": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "GHSA-294G-RPGW-RFF8": {
+      "e6e0ad09330719ac13e0e2bc3d6e4a2d449e968f": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "GHSA-G3V3-3JG9-GXH7": {
+      "e6e0ad09330719ac13e0e2bc3d6e4a2d449e968f": "incus: Filter shell syntax out of completions\n\nThis addresses GHSA-294g-rpgw-rff8 (CVE-2026-135366) and GHSA-g3v3-3jg9-gxh7 (CVE-2026-135362)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "CVE-2026-135371": {
+      "3e60e3d1024e3bfb9d081ea8a94540c207ea6539": "incus-migrate: Only talk to the approved server certificate\n\nThis addresses GHSA-56hv-f7cx-cvpm (CVE-2026-135371)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "GHSA-56HV-F7CX-CVPM": {
+      "3e60e3d1024e3bfb9d081ea8a94540c207ea6539": "incus-migrate: Only talk to the approved server certificate\n\nThis addresses GHSA-56hv-f7cx-cvpm (CVE-2026-135371)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "CVE-2026-135364": {
+      "e413d1921ef7a0d985bcaf127cce61fd0050e991": "incus/remote: Always check the server certificate against the token\n\nThis addresses GHSA-9gmg-gmgj-437v (CVE-2026-135364)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "GHSA-9GMG-GMGJ-437V": {
+      "e413d1921ef7a0d985bcaf127cce61fd0050e991": "incus/remote: Always check the server certificate against the token\n\nThis addresses GHSA-9gmg-gmgj-437v (CVE-2026-135364)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "GHSA-CWGV-QHVR-87W4": {
+      "ca36fa09c74bb289bd70b3a01aaacfe8fb6dc9b0": "incusd/util: Reject CA signed certificates when the CRL isn't current\n\nThis addresses GHSA-cwgv-qhvr-87w4 (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "CVE-2026-135370": {
+      "e2e422f7e11c7f18465d0ce5265a6ea21d6d3dda": "shared/tls: Only trust the pinned server certificate\n\nThis addresses GHSA-rh8m-46jq-v9cq (CVE-2026-135370)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "GHSA-RH8M-46JQ-V9CQ": {
+      "e2e422f7e11c7f18465d0ce5265a6ea21d6d3dda": "shared/tls: Only trust the pinned server certificate\n\nThis addresses GHSA-rh8m-46jq-v9cq (CVE-2026-135370)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
+    "GHSA-RC2Q-6638-4368": {
+      "4110d18f4e85e80fc86fb5cf573f7273c4c1abb5": "incusd/project: Check default profile updates against the projects using them\n\nThis addresses GHSA-rc2q-6638-4368 (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>"
+    },
     "GHSA-63P9-V6JG-FVVP": {
       "840fd7d249b22e6d99e285b119185fab640bd394": "incusd: Bind guest API connections to the peer's pidfd\n\nThe caller was resolved from the PID number recorded at accept time, so\na PID freed and reused by another instance answered as that instance.\n\nThis addresses GHSA-63p9-v6jg-fvvp (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
       "2f46a964846c6a71e661221bbf74d988041a16e1": "incusd: Bind guest API connections to the peer's pidfd\n\nThe caller was resolved from the PID number recorded at accept time, so\na PID freed and reused by another instance answered as that instance.\n\nThis addresses GHSA-63p9-v6jg-fvvp (CVE pending)\n\nSigned-off-by: St\u00e9phane Graber <stgraber@stgraber.org>",
