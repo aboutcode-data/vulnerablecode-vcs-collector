@@ -1,6 +1,14 @@
 {
   "vcs_url": "https://github.com/videolan/vlc",
   "vulnerabilities": {
+    "CVE-2026-110713": {
+      "91353d653eed67e656c61219881de3cef3aebd03": "contrib: smb2: update to 7.0.0\n\nThe API/ABI has changed [^1] but it seems we don't use these API's.\n\nIt also includes some CVE fixes (CVE-2026-110713, CVE-2026-110714).\n\n[^1]: https://github.com/sahlberg/libsmb2/releases/tag/libsmb2-7.0.0\n\n(cherry picked from commit 391a3bf87302769a3e45143b8a2f9961be45db0e)",
+      "391a3bf87302769a3e45143b8a2f9961be45db0e": "contrib: smb2: update to 7.0.0\n\nThe API/ABI has changed [^1] but it seems we don't use these API's.\n\nIt also includes some CVE fixes (CVE-2026-110713, CVE-2026-110714).\n\n[^1]: https://github.com/sahlberg/libsmb2/releases/tag/libsmb2-7.0.0"
+    },
+    "CVE-2026-110714": {
+      "91353d653eed67e656c61219881de3cef3aebd03": "contrib: smb2: update to 7.0.0\n\nThe API/ABI has changed [^1] but it seems we don't use these API's.\n\nIt also includes some CVE fixes (CVE-2026-110713, CVE-2026-110714).\n\n[^1]: https://github.com/sahlberg/libsmb2/releases/tag/libsmb2-7.0.0\n\n(cherry picked from commit 391a3bf87302769a3e45143b8a2f9961be45db0e)",
+      "391a3bf87302769a3e45143b8a2f9961be45db0e": "contrib: smb2: update to 7.0.0\n\nThe API/ABI has changed [^1] but it seems we don't use these API's.\n\nIt also includes some CVE fixes (CVE-2026-110713, CVE-2026-110714).\n\n[^1]: https://github.com/sahlberg/libsmb2/releases/tag/libsmb2-7.0.0"
+    },
     "CVE-2026-46675": {
       "f75692b966e5a8b951a5c4d39436ce03e727d002": "contrib: png: update to 1.6.59\n\nChangelog [^1]:\n\n* Fixed CVE-2026-46675 (medium severity): Use-after-free of zlib input in png_read_end after incomplete zTXt, iTXt or iCCP decompression. (Reported independently by Ze Sheng and JasonHonKL@users.noreply.github.com.)\n* Fixed a regression introduced in version 1.6.47 that caused libpng to reject hIST chunks in their correct position, after PLTE. (Contributed by Yuki Sekiguchi.)\n* Prevented a double free of png_struct members after an allocation failure. (Contributed by Anthony Hurtado.)\n* Applied fixes and updates to the CMake build.\n* Adopted the REUSE Specification for licensing the CI files.\n\n[^1]: https://sourceforge.net/projects/libpng/files/libpng16/1.6.59/\n\n(cherry picked from commit 978212a42d569a8d13fd83eae205e1bff4c7096d)\nSigned-off-by: Steve Lhomme <robux4@ycbcr.xyz>",
       "978212a42d569a8d13fd83eae205e1bff4c7096d": "contrib: png: update to 1.6.59\n\nChangelog [^1]:\n\n* Fixed CVE-2026-46675 (medium severity): Use-after-free of zlib input in png_read_end after incomplete zTXt, iTXt or iCCP decompression. (Reported independently by Ze Sheng and JasonHonKL@users.noreply.github.com.)\n* Fixed a regression introduced in version 1.6.47 that caused libpng to reject hIST chunks in their correct position, after PLTE. (Contributed by Yuki Sekiguchi.)\n* Prevented a double free of png_struct members after an allocation failure. (Contributed by Anthony Hurtado.)\n* Applied fixes and updates to the CMake build.\n* Adopted the REUSE Specification for licensing the CI files.\n\n[^1]: https://sourceforge.net/projects/libpng/files/libpng16/1.6.59/"
@@ -16,12 +24,6 @@
     "CVE-2026-5673": {
       "f70601fb7925441be4ad590feb4d040082fdd95d": "contrib: theora: use latest git hash\n\nIt should fix arm build and fixes CVE-2026-5673\n\n(cherry picked from commit b3fea20f91a756161d160d6fc480e3b5ac99eb46)\nSigned-off-by: Steve Lhomme <robux4@ycbcr.xyz>",
       "b3fea20f91a756161d160d6fc480e3b5ac99eb46": "contrib: theora: use latest git hash\n\nIt should fix arm build and fixes CVE-2026-5673"
-    },
-    "CVE-2026-110713": {
-      "391a3bf87302769a3e45143b8a2f9961be45db0e": "contrib: smb2: update to 7.0.0\n\nThe API/ABI has changed [^1] but it seems we don't use these API's.\n\nIt also includes some CVE fixes (CVE-2026-110713, CVE-2026-110714).\n\n[^1]: https://github.com/sahlberg/libsmb2/releases/tag/libsmb2-7.0.0"
-    },
-    "CVE-2026-110714": {
-      "391a3bf87302769a3e45143b8a2f9961be45db0e": "contrib: smb2: update to 7.0.0\n\nThe API/ABI has changed [^1] but it seems we don't use these API's.\n\nIt also includes some CVE fixes (CVE-2026-110713, CVE-2026-110714).\n\n[^1]: https://github.com/sahlberg/libsmb2/releases/tag/libsmb2-7.0.0"
     },
     "GHSA-P2VX-RPW8-HP43": {
       "7156ac5395c4c3b43c02a97980d81c7bf3bc06ff": "contrib: zvbi: update to 0.2.46\n\nFixes security advisory GHSA-p2vx-rpw8-hp43 [^1].\n\n[^1]: https://github.com/zapping-vbi/zvbi/security/advisories/GHSA-p2vx-rpw8-hp43\n\n(cherry picked from commit 6ae433cc2c45c30563c4db9fb792ba0d64f8b059)\nSigned-off-by: Steve Lhomme <robux4@ycbcr.xyz>",

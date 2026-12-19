@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://gitweb.gentoo.org/repo/gentoo.git",
   "vulnerabilities": {
+    "CVE-2026-143945": {
+      "da08fdea85bc4368f335ea9fd46440328782e3fb": "net-libs/nodejs: add 26.15.1\n\nFixes: CVE-2026-143945 - (Critical)\nSee: https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\n\nSigned-off-by: Mike Pagano <mpagano@gentoo.org>"
+    },
     "CVE-2026-145930": {
       "da2cf977b5986f39c61722d91948c23e4a08a1c6": "sys-kernel/gentoo-sources: stabilize 6.18.68\n\nContains fix for: https://www.cve.org/CVERecord?id=CVE-2026-145930\nSee: https://agus.red/DirtyWrap\n\nSigned-off-by: Mike Pagano <mpagano@gentoo.org>",
       "a1300792bd8047c6582143ed349fb15392a67c11": "sys-kernel/gentoo-sources: stabilize 6.6.165\n\nContains fix for: https://www.cve.org/CVERecord?id=CVE-2026-145930\nSee: https://agus.red/DirtyWrap\n\nSigned-off-by: Mike Pagano <mpagano@gentoo.org>",

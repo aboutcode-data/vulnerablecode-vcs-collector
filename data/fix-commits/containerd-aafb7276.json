@@ -2,6 +2,7 @@
   "vcs_url": "https://github.com/containerd/containerd",
   "vulnerabilities": {
     "CVE-2026-133553": {
+      "b5874d204deff1596d93650b2451619c4402d0ea": "Merge pull request #14817 from k8s-infra-cherrypick-robot/cherry-pick-14813-to-release/2.4\n\n[release/2.4] update runc binary to v1.6.1 to fix CVE-2026-133553",
       "03880288c96bd9526177eacfa3a0d64a69043294": "Merge pull request #14813 from ningmingxiao/update_runc\n\nupdate runc binary to v1.6.1 to fix CVE-2026-133553"
     },
     "CVE-2026-97053": {

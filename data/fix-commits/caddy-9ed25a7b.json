@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/caddyserver/caddy",
   "vulnerabilities": {
+    "CVE-2026-97044": {
+      "e3716ae16d2b12a0a797f2d40e5e0d1b2411dc9f": "chore: upgrade smallstep/certificates to v0.31.0 and go.step.sm/crypto to v0.96.0 (#8551)\n\nAlso bumps golang.org/x/net\nto v0.65.0 (CVE-2026-97044, CVE-2026-97047)."
+    },
+    "CVE-2026-97047": {
+      "e3716ae16d2b12a0a797f2d40e5e0d1b2411dc9f": "chore: upgrade smallstep/certificates to v0.31.0 and go.step.sm/crypto to v0.96.0 (#8551)\n\nAlso bumps golang.org/x/net\nto v0.65.0 (CVE-2026-97044, CVE-2026-97047)."
+    },
     "GHSA-F59H-Q822-G45G": {
       "947087cadd596c6e391e0df09e7e975afd2b4cbc": "Merge commit from fork\n\nCaddy's underscore header filter (GHSA-f59h-q822-g45g) only checked\nfor `_`. PHP folds `.` to `_` when registering $_SERVER keys the same\nway CGI/FastCGI folds `-` to `_`, so a dotted alias (e.g. Remote.User)\nsurvived the filter and collided with the legitimate hyphenated\nheader once it reached a PHP/FastCGI backend, bypassing forward_auth\ncopy_headers the same way the underscore alias did.\n\nExtends the filter to drop `.` symmetrically, adds an\n`expected_dot_headers` allowlist mirroring `expected_underscore_headers`,\nand handles header names containing both separators (only an exact\nallowlist entry is honored there, since a prefix glob's free-form\nsuffix can't be vetted for an embedded second separator).\n\nRoot cause identified by @iliaal in the FrankenPHP advisory\nGHSA-49wc-4hcv-v58q."
     },
