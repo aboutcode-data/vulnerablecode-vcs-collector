@@ -1,6 +1,14 @@
 {
   "vcs_url": "https://github.com/github/advisory-database",
   "vulnerabilities": {
+    "GHSA-R5FR-RJXR-66JC": {
+      "01ad3f8458aadaa88b2950c2df0f6e1e4d45be0d": "Improve GHSA-r5fr-rjxr-66jc",
+      "5d5860ea69261ec9e76d8d36f0a74da8559f2c85": "Publish Advisories\n\nGHSA-f23m-r3pf-42rh\nGHSA-r5fr-rjxr-66jc"
+    },
+    "GHSA-CCF2-6MF6-J78J": {
+      "219b797f5a7249e9e74169522a86fefd93f59365": "Improve GHSA-ccf2-6mf6-j78j",
+      "0e7ca5775d0d009b3ec8f24882bf01300c88381d": "Publish Advisories\n\nGHSA-8xch-674f-grqr\nGHSA-ccf2-6mf6-j78j\nGHSA-hjxg-4v29-j33c"
+    },
     "GHSA-8MX6-HRQG-PVXV": {
       "2803bfd8329b6621fab2e871cecbe98637298350": "Publish Advisories\n\nGHSA-8mx6-hrqg-pvxv\nGHSA-h477-8cjj-jqcw\nGHSA-wgq7-mx94-r7wm\nGHSA-xw5c-c862-hrw3"
     },
@@ -4834,9 +4842,6 @@
       "43642f7d01cbab8abdc57ddb3b7cd40eeb137878": "Publish GHSA-662q-v5rm-78gm"
     },
     "GHSA-8XCH-674F-GRQR": {
-      "0e7ca5775d0d009b3ec8f24882bf01300c88381d": "Publish Advisories\n\nGHSA-8xch-674f-grqr\nGHSA-ccf2-6mf6-j78j\nGHSA-hjxg-4v29-j33c"
-    },
-    "GHSA-CCF2-6MF6-J78J": {
       "0e7ca5775d0d009b3ec8f24882bf01300c88381d": "Publish Advisories\n\nGHSA-8xch-674f-grqr\nGHSA-ccf2-6mf6-j78j\nGHSA-hjxg-4v29-j33c"
     },
     "GHSA-HJXG-4V29-J33C": {
@@ -65454,9 +65459,6 @@
     },
     "GHSA-32WQ-PPWG-3W4M": {
       "ed65bc8b8a51419381e97ff412cbd9f4607662b0": "Publish GHSA-32wq-ppwg-3w4m"
-    },
-    "GHSA-R5FR-RJXR-66JC": {
-      "5d5860ea69261ec9e76d8d36f0a74da8559f2c85": "Publish Advisories\n\nGHSA-f23m-r3pf-42rh\nGHSA-r5fr-rjxr-66jc"
     },
     "GHSA-GMPC-FXG2-VCMQ": {
       "57223bf14870027b4184289cf861bc7b1851d1ba": "Publish Advisories\n\nGHSA-gmpc-fxg2-vcmq\nGHSA-r4f2-3m54-pp7q"
