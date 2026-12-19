@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/gin-gonic/gin",
   "vulnerabilities": {
+    "CVE-2026-97044": {
+      "fb80bbdcf8d22f4e2fdc49adaae49ea2b58509f7": "build(deps): upgrade golang.org/x/net to v0.64.0 (#4980)\n\n- Upgrade golang.org/x/net from v0.62.0 to v0.64.0 to fix CVE-2026-97044 and CVE-2026-97047\n- Bump transitive golang.org/x/crypto, x/sys and x/text to match\n- Restore passing Trivy security scan on master\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
+    "CVE-2026-97047": {
+      "fb80bbdcf8d22f4e2fdc49adaae49ea2b58509f7": "build(deps): upgrade golang.org/x/net to v0.64.0 (#4980)\n\n- Upgrade golang.org/x/net from v0.62.0 to v0.64.0 to fix CVE-2026-97044 and CVE-2026-97047\n- Bump transitive golang.org/x/crypto, x/sys and x/text to match\n- Restore passing Trivy security scan on master\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
     "CVE-2026-78661": {
       "ef44f50a32ee2c0a13d71281657147c0ae3bb4dd": "build(deps): upgrade golang.org/x/net to v0.62.0 (#4972)\n\n- Upgrade golang.org/x/net from v0.60.0 to v0.62.0 to fix CVE-2026-78661 and CVE-2026-97045 reported by Trivy\n- Bump indirect golang.org/x/crypto, sys, and text dependencies accordingly\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
     },
