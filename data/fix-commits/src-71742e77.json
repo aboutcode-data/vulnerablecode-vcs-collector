@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/openbsd/src",
   "vulnerabilities": {
+    "CVE-2026-151129": {
+      "0931d43b4fc25b66c43875e146fd8fcf3d8b84b1": "Update Module::Load to 0.40\n\n* _to_file: drop every leading empty name element\n  CVE-2026-151129\n* load_remote: do not interpolate the module name and imports\n  CVE-2026-151128"
+    },
+    "CVE-2026-151128": {
+      "0931d43b4fc25b66c43875e146fd8fcf3d8b84b1": "Update Module::Load to 0.40\n\n* _to_file: drop every leading empty name element\n  CVE-2026-151129\n* load_remote: do not interpolate the module name and imports\n  CVE-2026-151128"
+    },
     "CVE-2026-139841": {
       "7ce8cf598a564cbb5a95d7fca9ee7b04b0dedf53": "Update File::Path to 2.23\n\nAddressed 4 security/platform vulnerabilities reported by CPAN security team.\n\n    CVE-2026-139841: make_path applies chmod/owner by name after mkdir\n    CVE-2026-139842: make_path recurses once per missing component\n    CVE-2026-139843: remove_tree holds the whole path at every level\n    CVE-2026-139845: remove_tree's fallback open blocks on a FIFO\n\nIncludes code \"Co-Authored-By: Claude Opus 5.5\"",
       "fb93fe21dfcc3209a3fefe5fc3f8831bc2af0dd2": "Update File::Path to 2.23\n\nAddressed 4 security/platform vulnerabilities reported by CPAN security team.\n\n    CVE-2026-139841: make_path applies chmod/owner by name after mkdir\n    CVE-2026-139842: make_path recurses once per missing component\n    CVE-2026-139843: remove_tree holds the whole path at every level\n    CVE-2026-139845: remove_tree's fallback open blocks on a FIFO\n\nIncludes code \"Co-Authored-By: Claude Opus 5.5\""

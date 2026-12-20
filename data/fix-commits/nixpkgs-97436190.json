@@ -1,6 +1,13 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-151535": {
+      "d761a1e1d62dbde4a1f193743b377e00a3d5ccca": "wpa_supplicant: add patches for CVE-2026-151535\n\nwpa_supplicant links the same authenticator code (src/ap/wpa_auth.c) for AP, P2P GO, and mesh mode.\n\nhttps://tracker.security.nixos.org/issues/NIXPKGS-2026-3990\n\n(cherry picked from commit d42be65ff34b60e0e4c691d581e8176da10234a7)",
+      "06b8302b3b307d4fa0be65243fe9a8fc267d7865": "hostapd: add patches for CVE-2026-151535\n\nhttps://tracker.security.nixos.org/issues/NIXPKGS-2026-3990\n\n(cherry picked from commit 4005a159926a6bdd4c399c75b49cf9e0395c0fbc)",
+      "32ca2dba7d04ce90977c7616fa1d27331b098894": "hostapd: patch CVE-2026-151535 (#604124)",
+      "d42be65ff34b60e0e4c691d581e8176da10234a7": "wpa_supplicant: add patches for CVE-2026-151535\n\nwpa_supplicant links the same authenticator code (src/ap/wpa_auth.c) for AP, P2P GO, and mesh mode.\n\nhttps://tracker.security.nixos.org/issues/NIXPKGS-2026-3990",
+      "4005a159926a6bdd4c399c75b49cf9e0395c0fbc": "hostapd: add patches for CVE-2026-151535\n\nhttps://tracker.security.nixos.org/issues/NIXPKGS-2026-3990"
+    },
     "CVE-2026-131917": {
       "56b9236058cb4debae0b6986f0f3d9fd24ea1a79": "krb5: 1.22.3 -> 1.22.5\n\nannouncement v1.22.4: https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000214.html\nannouncement v1.22.5: https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000215.html\ndiff: https://github.com/krb5/krb5/compare/krb5-1.22.3-final...krb5-1.22.5-final\n\nFixes: CVE-2026-131917, CVE-2026-131918, CVE-2026-137717,\nCVE-2026-138338, CVE-2026-144713, CVE-2026-144714, CVE-2026-144716,\nCVE-2026-155441\n\n(cherry picked from commit 46338ad9157c6cd9cee41d9cd1b20847f678304b)",
       "29c717d40b7f74c87b62e409fcf96ef29725934f": "krb5: 1.22.3 -> 1.22.5\n\nannouncement v1.22.4: https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000214.html\nannouncement v1.22.5: https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000215.html\ndiff: https://github.com/krb5/krb5/compare/krb5-1.22.3-final...krb5-1.22.5-final\n\nFixes: CVE-2026-131917, CVE-2026-131918, CVE-2026-137717,\nCVE-2026-138338, CVE-2026-144713, CVE-2026-144714, CVE-2026-144716,\nCVE-2026-155441\n\n(cherry picked from commit 46338ad9157c6cd9cee41d9cd1b20847f678304b)",

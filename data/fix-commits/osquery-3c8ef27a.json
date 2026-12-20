@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/osquery/osquery",
   "vulnerabilities": {
+    "CVE-2026-0994": {
+      "c674b90772be875ac610328d31eb22c5230ae066": "manifest: ignore protobuf CVE-2026-0994 and grpc CVE-2026-33186 (#9426)"
+    },
+    "CVE-2026-33186": {
+      "c674b90772be875ac610328d31eb22c5230ae066": "manifest: ignore protobuf CVE-2026-0994 and grpc CVE-2026-33186 (#9426)"
+    },
     "CVE-2025-3277": {
       "70f58f73ce32a347ecfa40a990ecb4e562957486": "Security issue ignores (sqlite, zlib) (#9338)\n\n## Summary\n\nAdds `ignored-cves` entries to the third-party libraries manifest for\nfive CVEs that were triaged in their issues as not affecting osquery, so\nthe scheduled CVE scan stops flagging them:\n\n| CVE | Library | Why osquery is not affected |\n| --- | --- | --- |\n| CVE-2025-3277 | sqlite | `concat_ws()` was introduced in SQLite\n3.44.0; osquery's pin is 3.42.0, so the vulnerable function is not\npresent in the vendored amalgamation |\n| CVE-2026-119378 | sqlite | `SQLITE_ENABLE_RTREE` is not set in\nosquery's build, so R-Tree is not compiled in |\n| CVE-2026-119379 | sqlite | `sqlite3changeset_apply()` is not used\nanywhere in osquery (same conclusion as the CVE-2023-7104 triage) |\n| CVE-2026-119586 | sqlite | targets the standalone shell's `.recover`\ncommand; osquery builds `sqlite3.c`, not `shell.c` |\n| CVE-2026-22184 | zlib | the flaw is in the `untgz` contrib utility, a\nstandalone example program osquery does not build or invoke |\n\nEach justification is documented in the linked issue thread.\n\n**No expat entries** are needed for the two expat issues: libexpat was\nremoved from osquery entirely in #8997, so those close without a\nmanifest change.\n\nCloses #8660, \ncloses #8745, \ncloses #8880, \ncloses #8882, \ncloses #9263, \ncloses #9264, and \ncloses #9265."
     },
