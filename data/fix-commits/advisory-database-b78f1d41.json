@@ -1,6 +1,14 @@
 {
   "vcs_url": "https://github.com/github/advisory-database",
   "vulnerabilities": {
+    "GHSA-FR98-MJQ9-7JMJ": {
+      "b9978bc4001402ddce8ace89c22009e2d171b617": "Improve GHSA-fr98-mjq9-7jmj",
+      "d0738addcec7a40190e12210eb8388a3d8b74f7b": "Improve GHSA-fr98-mjq9-7jmj",
+      "006e70d6d004d24bfe8714ba48bef3a335d22ba8": "Publish GHSA-fr98-mjq9-7jmj"
+    },
+    "GHSA-GX9W-9QQ8-M485": {
+      "4e1b4ff541fa28582ce975d1bfc531f6bfe0eba4": "Improve GHSA-gx9w-9qq8-m485"
+    },
     "GHSA-MC8W-WJHW-45X5": {
       "fe919ba181a107fe7a1ea5530815de41361ead5c": "Improve GHSA-mc8w-wjhw-45x5",
       "b8cb19a1f05166f2bb39ab4a99790839cee55d79": "Publish GHSA-mc8w-wjhw-45x5"
@@ -392,10 +400,6 @@
     "GHSA-CF2H-PXJQ-68XW": {
       "ff70a4534e16594079a2ac8734357f9b11788f64": "Improve GHSA-cf2h-pxjq-68xw",
       "1cd9f89026e6b5cf0034b4da5e68825a091da088": "Publish GHSA-cf2h-pxjq-68xw"
-    },
-    "GHSA-FR98-MJQ9-7JMJ": {
-      "d0738addcec7a40190e12210eb8388a3d8b74f7b": "Improve GHSA-fr98-mjq9-7jmj",
-      "006e70d6d004d24bfe8714ba48bef3a335d22ba8": "Publish GHSA-fr98-mjq9-7jmj"
     },
     "GHSA-H6CJ-26G5-67FV": {
       "32470f3b4c7779c2c4a67325be17350a241712b3": "Publish GHSA-h6cj-26g5-67fv",
