@@ -1,6 +1,10 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "GHSA-P5R4-9HM8-F583": {
+      "bc3ff2923bc2c8414e696fd40051a0fa71f59640": "python3Packages.limnoria: 2026.5.8 -> 2026.12.19\n\nhttps://github.com/progval/Limnoria/security/advisories/GHSA-p5r4-9hm8-f583\n\nFixes: GHSA-p5r4-9hm8-f583\n(cherry picked from commit 89cb005243ca8e9f24df4abdb84a6f40f5c8c83f)",
+      "89cb005243ca8e9f24df4abdb84a6f40f5c8c83f": "python3Packages.limnoria: 2026.5.8 -> 2026.12.19\n\nhttps://github.com/progval/Limnoria/security/advisories/GHSA-p5r4-9hm8-f583\n\nFixes: GHSA-p5r4-9hm8-f583"
+    },
     "CVE-2026-151535": {
       "a11c593278af0e246408f6fb0f4847d64b7c5c04": "[Backport release-26.11] hostapd: patch CVE-2026-151535 (#604816)",
       "d761a1e1d62dbde4a1f193743b377e00a3d5ccca": "wpa_supplicant: add patches for CVE-2026-151535\n\nwpa_supplicant links the same authenticator code (src/ap/wpa_auth.c) for AP, P2P GO, and mesh mode.\n\nhttps://tracker.security.nixos.org/issues/NIXPKGS-2026-3990\n\n(cherry picked from commit d42be65ff34b60e0e4c691d581e8176da10234a7)",
