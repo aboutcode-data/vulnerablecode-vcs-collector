@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-151931": {
+      "24e08188124a7b2d7482e4d9bcee7c9a6e2faeeb": "[Backport release-26.05] python3Packages.osxphotos: patch CVE-2026-151931 (#604467)",
+      "30bc4a63c4737ebf752a105677f453fefd4c28dc": "python3Packages.osxphotos: patch for CVE-2026-151931\n\n(cherry picked from commit 37b240de012616f0bd121625bbb1b23c191e13a9)",
+      "2d4a8be5142319f9d8b56534585695f435d1fd84": "[Backport release-26.05] python3Packages.osxphotos: patch CVE-2026-151931\n\n(cherry picked from commit 37b240d)",
+      "37b240de012616f0bd121625bbb1b23c191e13a9": "python3Packages.osxphotos: patch for CVE-2026-151931"
+    },
     "CVE-2026-72591": {
       "7d6913baf89713fe27bc76f93dfc46dd55cc5d2c": "[Backport release-26.11] koito: add known vulnerability CVE-2026-72591 (#605678)",
       "26c0fa408272f463ee2f7ee00f7d51c13df17691": "koito: add known vulnerability CVE-2026-72591\n\n(cherry picked from commit b3054452789289fc0da632e7eda0d5958df18b21)",

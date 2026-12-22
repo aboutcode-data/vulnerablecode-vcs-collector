@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://android.googlesource.com/platform/external/libxml2",
   "vulnerabilities": {
+    "CVE-2026-137069": {
+      "3ddce0f8dd91b31173ab171e5e590fa4f63a4de9": "Reset the state on xmlTextReaderSetup\n\nFixes CVE-2026-137069\n\nSee https://gitlab.gnome.org/GNOME/libxml2/-/work_items/1163"
+    },
     "CVE-2025-24928": {
       "61e5f3ea97609bb221a355579d2285ddd28d90d2": "fix: add bounds checks to xmlSnprintfElements in valid.c\n\nCVE-2025-24928 fixed xmlSnprintfElementContent for unchecked strcat()\nwrites, but the sibling function xmlSnprintfElements has the identical\nunfixed pattern. The strcat(buf, \"(\") before the while loop and\nstrcat(buf, \")\") after the loop exit have no bounds checks.\n\nAdd remaining-space checks before both strcat calls, with early return\nand ellipsis when space is insufficient.",
       "8c8753ad5280ee13aee5eec9b0f6eee2ed920f57": "[CVE-2025-24928] Fix stack-buffer-overflow in xmlSnprintfElements\n\nFixes #847."
