@@ -1,6 +1,26 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-133276": {
+      "b2a475513faf28024e72fec73456792972867e53": "[Backport staging-26.11] python3Packages.pydantic: CVE-2026-133276, CVE-2026-133421, CVE-2026-133422, CVE-2026-133424, CVE-2026-133428 (#598511)",
+      "6e599f5d5fa88d61dc0585e3b250edae0ad13184": "python3Packages.pydantic: fix CVE-2026-133276"
+    },
+    "CVE-2026-133421": {
+      "b2a475513faf28024e72fec73456792972867e53": "[Backport staging-26.11] python3Packages.pydantic: CVE-2026-133276, CVE-2026-133421, CVE-2026-133422, CVE-2026-133424, CVE-2026-133428 (#598511)",
+      "1cbeb459b77d674019a8db4b9ee8f1050987f17c": "python3Packages.pydantic: fix CVE-2026-133421"
+    },
+    "CVE-2026-133422": {
+      "b2a475513faf28024e72fec73456792972867e53": "[Backport staging-26.11] python3Packages.pydantic: CVE-2026-133276, CVE-2026-133421, CVE-2026-133422, CVE-2026-133424, CVE-2026-133428 (#598511)",
+      "756e7c008b4b43a08e0e06344b45bbd9051fef77": "python3Packages.pydantic: fix CVE-2026-133422"
+    },
+    "CVE-2026-133424": {
+      "b2a475513faf28024e72fec73456792972867e53": "[Backport staging-26.11] python3Packages.pydantic: CVE-2026-133276, CVE-2026-133421, CVE-2026-133422, CVE-2026-133424, CVE-2026-133428 (#598511)",
+      "8fd760627fa853ef938c5dd6739fb70e551f2ac4": "python3Packages.pydantic: fix CVE-2026-133424\n\nSkip Python test hunks requiring newer fixtures."
+    },
+    "CVE-2026-133428": {
+      "b2a475513faf28024e72fec73456792972867e53": "[Backport staging-26.11] python3Packages.pydantic: CVE-2026-133276, CVE-2026-133421, CVE-2026-133422, CVE-2026-133424, CVE-2026-133428 (#598511)",
+      "5c688851692248b3e3f457550acb5427093896ee": "python3Packages.pydantic: fix CVE-2026-133428"
+    },
     "CVE-2026-151931": {
       "24e08188124a7b2d7482e4d9bcee7c9a6e2faeeb": "[Backport release-26.05] python3Packages.osxphotos: patch CVE-2026-151931 (#604467)",
       "30bc4a63c4737ebf752a105677f453fefd4c28dc": "python3Packages.osxphotos: patch for CVE-2026-151931\n\n(cherry picked from commit 37b240de012616f0bd121625bbb1b23c191e13a9)",
