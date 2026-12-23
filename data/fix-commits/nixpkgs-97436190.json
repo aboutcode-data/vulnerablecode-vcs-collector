@@ -1,6 +1,10 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "GHSA-3RCG-PF7W-GCX9": {
+      "71b5366df1c639f47c732b2d2905218b921df409": "anki{,-bin}: 26.09.4 -> 26.11\n\nSecurity update to mitigate GHSA-3rcg-pf7w-gcx9. Closes #597462.\n\n(cherry picked from commit 1bd807fb6f47219f2e94b6a3388919467b8b93a4)",
+      "1bd807fb6f47219f2e94b6a3388919467b8b93a4": "anki{,-bin}: 26.09.4 -> 26.11\n\nSecurity update to mitigate GHSA-3rcg-pf7w-gcx9. Closes #597462."
+    },
     "CVE-2026-133276": {
       "b2a475513faf28024e72fec73456792972867e53": "[Backport staging-26.11] python3Packages.pydantic: CVE-2026-133276, CVE-2026-133421, CVE-2026-133422, CVE-2026-133424, CVE-2026-133428 (#598511)",
       "6e599f5d5fa88d61dc0585e3b250edae0ad13184": "python3Packages.pydantic: fix CVE-2026-133276"
