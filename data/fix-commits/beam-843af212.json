@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/apache/beam",
   "vulnerabilities": {
+    "CVE-2026-146782": {
+      "0f553d91ecd171872db340303967c43c1fcdf6f7": "Publish CVE-2026-146782 advisory on website and CHANGES.md (#42485)"
+    },
     "CVE-2026-69247": {
       "cc24fdfabafc4b5822e1a5f76a72d034297905b1": "Remove upper bound pin for cryptography. (#40180)\n\nThis pin is dangerous because it prevents future CVE's in a critical library\nfrom being upgraded. For example, installing the latest version of beam right\nnow forces a version of cryptography vulnerable to CVE-2026-69247."
     },

@@ -1,6 +1,64 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-125209": {
+      "a0acc3370e89cb22af12b3911883362d74f9b501": "ffmpeg: mitigation for CVE-2026-125209\n\nUpstream patch to fix dvdsubenc byte alignment issues, which was not yet\nbackported to any versions below ffmpeg 8.\nAs this corner of ffmpeg hasn't been touched in 14 years, it still applies\ncleanly.\n\n(cherry picked from commit 7a2a0e911c1a0e121a609afb0ddd0cbcdfdb4b0a)",
+      "c896464ecc1369a92e6ec55fc78512d1c1036cf3": "ffmpeg: mitigation for CVE-2026-125209 (#592515)",
+      "7a2a0e911c1a0e121a609afb0ddd0cbcdfdb4b0a": "ffmpeg: mitigation for CVE-2026-125209\n\nUpstream patch to fix dvdsubenc byte alignment issues, which was not yet\nbackported to any versions below ffmpeg 8.\nAs this corner of ffmpeg hasn't been touched in 14 years, it still applies\ncleanly."
+    },
+    "CVE-2026-121757": {
+      "7781a0b9fc937c428847232558a2c509208398f7": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837\n\n(cherry picked from commit 3732a4e0fbcde4271e8f0548cd248234af739a2c)",
+      "3732a4e0fbcde4271e8f0548cd248234af739a2c": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837"
+    },
+    "CVE-2026-136270": {
+      "7781a0b9fc937c428847232558a2c509208398f7": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837\n\n(cherry picked from commit 3732a4e0fbcde4271e8f0548cd248234af739a2c)",
+      "3732a4e0fbcde4271e8f0548cd248234af739a2c": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837",
+      "08c9841bdb56982424585e6265b49a1381ba3b50": "nixos/security.wrappers: deny more env vars\n\nTemporary fix for CVE-2026-136270 until an updated glibc containing the\nupstream fix [1] reaches channels.\n\nIncludes workaround for GHSA-vhrm-pp68-rpx3, though this should be\nconsidered a last safety net, not a proper fix.\n\n[1] https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7\n\n(cherry picked from commit b3957d1c055d56b3af120ac55bb4cb6e4c4550af)",
+      "b3957d1c055d56b3af120ac55bb4cb6e4c4550af": "nixos/security.wrappers: deny more env vars\n\nTemporary fix for CVE-2026-136270 until an updated glibc containing the\nupstream fix [1] reaches channels.\n\nIncludes workaround for GHSA-vhrm-pp68-rpx3, though this should be\nconsidered a last safety net, not a proper fix.\n\n[1] https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7"
+    },
+    "CVE-2026-145112": {
+      "7781a0b9fc937c428847232558a2c509208398f7": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837\n\n(cherry picked from commit 3732a4e0fbcde4271e8f0548cd248234af739a2c)",
+      "3732a4e0fbcde4271e8f0548cd248234af739a2c": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837"
+    },
+    "CVE-2026-148716": {
+      "7781a0b9fc937c428847232558a2c509208398f7": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837\n\n(cherry picked from commit 3732a4e0fbcde4271e8f0548cd248234af739a2c)",
+      "3732a4e0fbcde4271e8f0548cd248234af739a2c": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837"
+    },
+    "CVE-2026-146837": {
+      "7781a0b9fc937c428847232558a2c509208398f7": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837\n\n(cherry picked from commit 3732a4e0fbcde4271e8f0548cd248234af739a2c)",
+      "3732a4e0fbcde4271e8f0548cd248234af739a2c": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837"
+    },
+    "CVE-2026-110329": {
+      "5160f6c3a1b931cd8adb69a2040a5c2f2bd2e389": "grafana: 13.0.15 -> 13.0.16\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.0.16\n\nFix CVE-2026-110329, CVE-2026-111019, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621",
+      "d562c12a6a4c8092de06f6d4baf8deeafdbdb7ee": "grafana: 13.3.3 -> 13.3.4\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.3.4\n\nFix CVE-2026-110329, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621"
+    },
+    "CVE-2026-111019": {
+      "5160f6c3a1b931cd8adb69a2040a5c2f2bd2e389": "grafana: 13.0.15 -> 13.0.16\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.0.16\n\nFix CVE-2026-110329, CVE-2026-111019, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621"
+    },
+    "CVE-2026-111023": {
+      "5160f6c3a1b931cd8adb69a2040a5c2f2bd2e389": "grafana: 13.0.15 -> 13.0.16\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.0.16\n\nFix CVE-2026-110329, CVE-2026-111019, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621",
+      "d562c12a6a4c8092de06f6d4baf8deeafdbdb7ee": "grafana: 13.3.3 -> 13.3.4\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.3.4\n\nFix CVE-2026-110329, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621"
+    },
+    "CVE-2026-119063": {
+      "5160f6c3a1b931cd8adb69a2040a5c2f2bd2e389": "grafana: 13.0.15 -> 13.0.16\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.0.16\n\nFix CVE-2026-110329, CVE-2026-111019, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621",
+      "d562c12a6a4c8092de06f6d4baf8deeafdbdb7ee": "grafana: 13.3.3 -> 13.3.4\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.3.4\n\nFix CVE-2026-110329, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621"
+    },
+    "CVE-2026-130388": {
+      "5160f6c3a1b931cd8adb69a2040a5c2f2bd2e389": "grafana: 13.0.15 -> 13.0.16\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.0.16\n\nFix CVE-2026-110329, CVE-2026-111019, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621",
+      "d562c12a6a4c8092de06f6d4baf8deeafdbdb7ee": "grafana: 13.3.3 -> 13.3.4\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.3.4\n\nFix CVE-2026-110329, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621"
+    },
+    "CVE-2026-130389": {
+      "5160f6c3a1b931cd8adb69a2040a5c2f2bd2e389": "grafana: 13.0.15 -> 13.0.16\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.0.16\n\nFix CVE-2026-110329, CVE-2026-111019, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621",
+      "d562c12a6a4c8092de06f6d4baf8deeafdbdb7ee": "grafana: 13.3.3 -> 13.3.4\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.3.4\n\nFix CVE-2026-110329, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621"
+    },
+    "CVE-2026-130404": {
+      "5160f6c3a1b931cd8adb69a2040a5c2f2bd2e389": "grafana: 13.0.15 -> 13.0.16\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.0.16\n\nFix CVE-2026-110329, CVE-2026-111019, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621",
+      "d562c12a6a4c8092de06f6d4baf8deeafdbdb7ee": "grafana: 13.3.3 -> 13.3.4\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.3.4\n\nFix CVE-2026-110329, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621"
+    },
+    "CVE-2026-142621": {
+      "5160f6c3a1b931cd8adb69a2040a5c2f2bd2e389": "grafana: 13.0.15 -> 13.0.16\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.0.16\n\nFix CVE-2026-110329, CVE-2026-111019, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621",
+      "d562c12a6a4c8092de06f6d4baf8deeafdbdb7ee": "grafana: 13.3.3 -> 13.3.4\n\nChangeLog: https://github.com/grafana/grafana/releases/tag/v13.3.4\n\nFix CVE-2026-110329, CVE-2026-111023, CVE-2026-119063,\n    CVE-2026-130388, CVE-2026-130389, CVE-2026-130404, CVE-2026-142621"
+    },
     "GHSA-3RCG-PF7W-GCX9": {
       "71b5366df1c639f47c732b2d2905218b921df409": "anki{,-bin}: 26.09.4 -> 26.11\n\nSecurity update to mitigate GHSA-3rcg-pf7w-gcx9. Closes #597462.\n\n(cherry picked from commit 1bd807fb6f47219f2e94b6a3388919467b8b93a4)",
       "1bd807fb6f47219f2e94b6a3388919467b8b93a4": "anki{,-bin}: 26.09.4 -> 26.11\n\nSecurity update to mitigate GHSA-3rcg-pf7w-gcx9. Closes #597462."
@@ -1133,10 +1191,6 @@
       "d6382c476c3dc20ef0578f2da164202c507b263a": "python314: 3.14.10 -> 3.14.11\n\nhttps://docs.python.org/release/3.14.11/whatsnew/changelog.html\n\nFixes:\nCVE-2026-107784, CVE-2026-113351, CVE-2026-115506, CVE-2026-115559,\nCVE-2026-115791, CVE-2026-116566, CVE-2026-117610, CVE-2026-118370,\nCVE-2026-119170, CVE-2026-124249, CVE-2026-124317, CVE-2026-124851,\nCVE-2026-128241, CVE-2026-134703, CVE-2026-16052",
       "05c4409a16a31c807ff32e3c17b09a724ffc7c7f": "python315: 3.15.2 -> 3.15.3\n\nhttps://docs.python.org/release/3.15.3/whatsnew/changelog.html\n\nFixes:\nCVE-2026-107784, CVE-2026-113351, CVE-2026-115506, CVE-2026-115559,\nCVE-2026-115791, CVE-2026-116566, CVE-2026-117610, CVE-2026-118370,\nCVE-2026-124249, CVE-2026-124317, CVE-2026-124851, CVE-2026-128241,\nCVE-2026-134703, CVE-2026-16052"
     },
-    "CVE-2026-136270": {
-      "08c9841bdb56982424585e6265b49a1381ba3b50": "nixos/security.wrappers: deny more env vars\n\nTemporary fix for CVE-2026-136270 until an updated glibc containing the\nupstream fix [1] reaches channels.\n\nIncludes workaround for GHSA-vhrm-pp68-rpx3, though this should be\nconsidered a last safety net, not a proper fix.\n\n[1] https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7\n\n(cherry picked from commit b3957d1c055d56b3af120ac55bb4cb6e4c4550af)",
-      "b3957d1c055d56b3af120ac55bb4cb6e4c4550af": "nixos/security.wrappers: deny more env vars\n\nTemporary fix for CVE-2026-136270 until an updated glibc containing the\nupstream fix [1] reaches channels.\n\nIncludes workaround for GHSA-vhrm-pp68-rpx3, though this should be\nconsidered a last safety net, not a proper fix.\n\n[1] https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7"
-    },
     "GHSA-VHRM-PP68-RPX3": {
       "08c9841bdb56982424585e6265b49a1381ba3b50": "nixos/security.wrappers: deny more env vars\n\nTemporary fix for CVE-2026-136270 until an updated glibc containing the\nupstream fix [1] reaches channels.\n\nIncludes workaround for GHSA-vhrm-pp68-rpx3, though this should be\nconsidered a last safety net, not a proper fix.\n\n[1] https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7\n\n(cherry picked from commit b3957d1c055d56b3af120ac55bb4cb6e4c4550af)",
       "b3957d1c055d56b3af120ac55bb4cb6e4c4550af": "nixos/security.wrappers: deny more env vars\n\nTemporary fix for CVE-2026-136270 until an updated glibc containing the\nupstream fix [1] reaches channels.\n\nIncludes workaround for GHSA-vhrm-pp68-rpx3, though this should be\nconsidered a last safety net, not a proper fix.\n\n[1] https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7"
@@ -2121,10 +2175,6 @@
       "99166d29ea027ff6089eb3188327726c30bd24bb": "openresty: 1.31.8.1 -> 1.31.9.1\n\nChangelog: https://openresty.org/en/changelog-1031009.html\n\nFixes: CVE-2026-123007\nFixes: CVE-2026-123633\nFixes: CVE-2026-121810\nFixes: CVE-2026-123634\nFixes: CVE-2026-113425\nFixes: CVE-2026-125283\nFixes: CVE-2026-118899\nFixes: CVE-2026-120967\nFixes: CVE-2026-120993\nFixes: CVE-2026-123640\n(cherry picked from commit f3e18b59278b4948f31557bcb15fedc78edc6cb1)",
       "a19da2ecfa84d0d264b9ccec1e04f4cdc3aa10c9": "openresty: 1.31.8.1 -> 1.31.9.1\n\nChangelog: https://openresty.org/en/changelog-1031009.html\n\nFixes: CVE-2026-123007\nFixes: CVE-2026-123633\nFixes: CVE-2026-121810\nFixes: CVE-2026-123634\nFixes: CVE-2026-113425\nFixes: CVE-2026-125283\nFixes: CVE-2026-118899\nFixes: CVE-2026-120967\nFixes: CVE-2026-120993\nFixes: CVE-2026-123640\n(cherry picked from commit f3e18b59278b4948f31557bcb15fedc78edc6cb1)",
       "f3e18b59278b4948f31557bcb15fedc78edc6cb1": "openresty: 1.31.8.1 -> 1.31.9.1\n\nChangelog: https://openresty.org/en/changelog-1031009.html\n\nFixes: CVE-2026-123007\nFixes: CVE-2026-123633\nFixes: CVE-2026-121810\nFixes: CVE-2026-123634\nFixes: CVE-2026-113425\nFixes: CVE-2026-125283\nFixes: CVE-2026-118899\nFixes: CVE-2026-120967\nFixes: CVE-2026-120993\nFixes: CVE-2026-123640"
-    },
-    "CVE-2026-125209": {
-      "c896464ecc1369a92e6ec55fc78512d1c1036cf3": "ffmpeg: mitigation for CVE-2026-125209 (#592515)",
-      "7a2a0e911c1a0e121a609afb0ddd0cbcdfdb4b0a": "ffmpeg: mitigation for CVE-2026-125209\n\nUpstream patch to fix dvdsubenc byte alignment issues, which was not yet\nbackported to any versions below ffmpeg 8.\nAs this corner of ffmpeg hasn't been touched in 14 years, it still applies\ncleanly."
     },
     "CVE-2026-134401": {
       "10e1436b6a0ce971d6d42becc172d79cc571e8bf": "ungoogled-chromium: 158.0.8127.36-1 -> 158.0.8127.88-1\n\nhttps://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html\n\nThis update includes 1 security fixes.\n\nCVEs:\nCVE-2026-134401\n\n(cherry picked from commit c0222128f8bf4f9e01ad3fd9890b936764735ac6)",

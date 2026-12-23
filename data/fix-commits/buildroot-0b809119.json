@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/buildroot/buildroot",
   "vulnerabilities": {
+    "GHSA-MXHP-28F4-498R": {
+      "cf4cc5911caa3fe2ae3fa5353173450831fd99c0": "package/tvheadend: security bump version to git 8174d3c0bf\n\nFixes a stack buffer overflow in the RTSP client of the IPTV input. A\nmalicious server could trigger it with a long transport token in its\nanswer to DESCRIBE (GHSA-mxhp-28f4-498r):\n\nhttps://github.com/tvheadend/tvheadend/commit/1d8e8b9092776795221f4f5e6cac024c15129678\n\nSigned-off-by: Josef Schlehofer <pepe.schlehofer@gmail.com>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
+    },
     "CVE-2026-105460": {
       "ea505a0322263cd73ac78399d2b71ac304caebc2": "package/bluez5_utils{, -headers}: security bump to version 5.88\n\nNotable changes in 5.88:\n- Remove deprecated gatttool utility [1]\n- Add Channel Sounding (CS) support to bluetoothctl\n- Fix out-of-bounds read in btmon (CVE-2026-105460) [2]\n- Line-buffer stdout in mpris-proxy\n- Expose LE connection parameters and stabilize bearer interfaces\n\nChangeLog:\nhttps://git.kernel.org/pub/scm/bluetooth/bluez.git/tree/ChangeLog?h=5.88\n\nFixes:\n- https://nvd.nist.gov/vuln/detail/cve-2026-105460\n\n[1] https://git.kernel.org/pub/scm/bluetooth/bluez.git/commit/?id=a7da60ed45e9b7aea429f1472588c9070ebecdf7\n[2] https://git.kernel.org/pub/scm/bluetooth/bluez.git/commit/?id=6475b75e7e0e4f62b032e743df11a6f76836d564\n\nSigned-off-by: Marcin Bis <marcin@bis.org.pl>\n[Julien:\n - mark commit as \"security\" bump and add link to upstream commits\n - fix typo in Config.in.legacy (gattool -> gatttool)\n]\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
     },
