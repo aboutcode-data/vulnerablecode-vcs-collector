@@ -2,9 +2,31 @@
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
     "CVE-2026-125209": {
+      "834c3ac7ad612627e6e900c8de9d1d89bbc25bcb": "[Backport release-26.11] ffmpeg: mitigation for CVE-2026-125209 (#606607)",
+      "430ee98cd3247122431fc03cfe67b3831b929bfe": "ffmpeg: mitigation for CVE-2026-125209\n\nUpstream patch to fix dvdsubenc byte alignment issues, which was not yet\nbackported to any versions below ffmpeg 8.\nAs this corner of ffmpeg hasn't been touched in 14 years, it still applies\ncleanly.\n\n(cherry picked from commit 7a2a0e911c1a0e121a609afb0ddd0cbcdfdb4b0a)",
       "a0acc3370e89cb22af12b3911883362d74f9b501": "ffmpeg: mitigation for CVE-2026-125209\n\nUpstream patch to fix dvdsubenc byte alignment issues, which was not yet\nbackported to any versions below ffmpeg 8.\nAs this corner of ffmpeg hasn't been touched in 14 years, it still applies\ncleanly.\n\n(cherry picked from commit 7a2a0e911c1a0e121a609afb0ddd0cbcdfdb4b0a)",
       "c896464ecc1369a92e6ec55fc78512d1c1036cf3": "ffmpeg: mitigation for CVE-2026-125209 (#592515)",
       "7a2a0e911c1a0e121a609afb0ddd0cbcdfdb4b0a": "ffmpeg: mitigation for CVE-2026-125209\n\nUpstream patch to fix dvdsubenc byte alignment issues, which was not yet\nbackported to any versions below ffmpeg 8.\nAs this corner of ffmpeg hasn't been touched in 14 years, it still applies\ncleanly."
+    },
+    "GHSA-RPWC-QFXM-7H2V": {
+      "f9013ddaa3fdf994b6b058689b4ce9e6d20775cd": "[release-26.11] sabnzbd: fix GHSA-rpwc-qfxm-7h2v, GHSA-73q2-vw82-jr46, GHSA-m524-v3qr-wf4r, GHSA-727m-c877-c8gf, GHSA-c5x2-896f-g5g8 (#605713)",
+      "1b6c2f3fd0ca1bc6f3e4b22075eaf42dfd779f0d": "sabnzbd: fix GHSA-rpwc-qfxm-7h2v\n\nNot-cherry-picked-because: sabnzbd 5.2.0 cannot be backported.\n\nAssisted-by: Codex, GPT-6.3-Astra medium"
+    },
+    "GHSA-73Q2-VW82-JR46": {
+      "f9013ddaa3fdf994b6b058689b4ce9e6d20775cd": "[release-26.11] sabnzbd: fix GHSA-rpwc-qfxm-7h2v, GHSA-73q2-vw82-jr46, GHSA-m524-v3qr-wf4r, GHSA-727m-c877-c8gf, GHSA-c5x2-896f-g5g8 (#605713)",
+      "d8fd4f907c4940dbf1d2965777db7628d8b2aeb0": "sabnzbd: fix GHSA-73q2-vw82-jr46\n\nNot-cherry-picked-because: sabnzbd 5.2.0 cannot be backported.\n\nAssisted-by: Codex, GPT-6.3-Astra medium"
+    },
+    "GHSA-M524-V3QR-WF4R": {
+      "f9013ddaa3fdf994b6b058689b4ce9e6d20775cd": "[release-26.11] sabnzbd: fix GHSA-rpwc-qfxm-7h2v, GHSA-73q2-vw82-jr46, GHSA-m524-v3qr-wf4r, GHSA-727m-c877-c8gf, GHSA-c5x2-896f-g5g8 (#605713)",
+      "cc0bbf79a955b0c81b5711eaee05fd64e88e7e02": "sabnzbd: fix GHSA-m524-v3qr-wf4r\n\nSwitch to 7zz because it correctly handles -spd used in the fix.\n\nNot-cherry-picked-because: sabnzbd 5.2.0 cannot be backported.\n\nAssisted-by: Codex, GPT-6.3-Astra medium"
+    },
+    "GHSA-727M-C877-C8GF": {
+      "f9013ddaa3fdf994b6b058689b4ce9e6d20775cd": "[release-26.11] sabnzbd: fix GHSA-rpwc-qfxm-7h2v, GHSA-73q2-vw82-jr46, GHSA-m524-v3qr-wf4r, GHSA-727m-c877-c8gf, GHSA-c5x2-896f-g5g8 (#605713)",
+      "90db7cfd802c3ea04951aa6bac4ca9df674546f7": "sabnzbd: fix GHSA-727m-c877-c8gf\n\nNot-cherry-picked-because: sabnzbd 5.2.0 cannot be backported.\n\nAssisted-by: Codex, GPT-6.3-Astra medium"
+    },
+    "GHSA-C5X2-896F-G5G8": {
+      "f9013ddaa3fdf994b6b058689b4ce9e6d20775cd": "[release-26.11] sabnzbd: fix GHSA-rpwc-qfxm-7h2v, GHSA-73q2-vw82-jr46, GHSA-m524-v3qr-wf4r, GHSA-727m-c877-c8gf, GHSA-c5x2-896f-g5g8 (#605713)",
+      "315a41f83caddafbfb1c8883146a93f2761d938e": "sabnzbd: fix GHSA-c5x2-896f-g5g8\n\nNot-cherry-picked-because: sabnzbd 5.2.0 cannot be backported.\n\nAssisted-by: Codex, GPT-6.3-Astra medium"
     },
     "CVE-2026-121757": {
       "7781a0b9fc937c428847232558a2c509208398f7": "glibc: 2.44-94 -> 2.44-109\n\nFix CVE-2026-121757, CVE-2026-136270, CVE-2026-145112, CVE-2026-148716,\n    CVE-2026-146837\n\n(cherry picked from commit 3732a4e0fbcde4271e8f0548cd248234af739a2c)",

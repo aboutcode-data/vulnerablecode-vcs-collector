@@ -1,6 +1,27 @@
 {
   "vcs_url": "https://gitweb.gentoo.org/repo/gentoo.git",
   "vulnerabilities": {
+    "CVE-2026-118598": {
+      "547e30d40f0e3f748d3c052a848337a9289c2ae2": "www-client/epiphany: add 51.3, fix CVEs\n\nFixes: CVE-2026-118598 CVE-2026-115683 CVE-2026-118599 CVE-2026-94291\n       CVE-2026-18487  CVE-2026-77679 CVE-2026-77682\n\nBug: https://bugs.gentoo.org/986622\nSigned-off-by: M. Muddassar Sarfraz <zyx@envs.net>\nPart-of: https://codeberg.org/gentoo/gentoo/pulls/2430\nMerges: https://codeberg.org/gentoo/gentoo/pulls/2430\nSigned-off-by: Pacho Ramos <pacho@gentoo.org>"
+    },
+    "CVE-2026-115683": {
+      "547e30d40f0e3f748d3c052a848337a9289c2ae2": "www-client/epiphany: add 51.3, fix CVEs\n\nFixes: CVE-2026-118598 CVE-2026-115683 CVE-2026-118599 CVE-2026-94291\n       CVE-2026-18487  CVE-2026-77679 CVE-2026-77682\n\nBug: https://bugs.gentoo.org/986622\nSigned-off-by: M. Muddassar Sarfraz <zyx@envs.net>\nPart-of: https://codeberg.org/gentoo/gentoo/pulls/2430\nMerges: https://codeberg.org/gentoo/gentoo/pulls/2430\nSigned-off-by: Pacho Ramos <pacho@gentoo.org>"
+    },
+    "CVE-2026-118599": {
+      "547e30d40f0e3f748d3c052a848337a9289c2ae2": "www-client/epiphany: add 51.3, fix CVEs\n\nFixes: CVE-2026-118598 CVE-2026-115683 CVE-2026-118599 CVE-2026-94291\n       CVE-2026-18487  CVE-2026-77679 CVE-2026-77682\n\nBug: https://bugs.gentoo.org/986622\nSigned-off-by: M. Muddassar Sarfraz <zyx@envs.net>\nPart-of: https://codeberg.org/gentoo/gentoo/pulls/2430\nMerges: https://codeberg.org/gentoo/gentoo/pulls/2430\nSigned-off-by: Pacho Ramos <pacho@gentoo.org>"
+    },
+    "CVE-2026-94291": {
+      "547e30d40f0e3f748d3c052a848337a9289c2ae2": "www-client/epiphany: add 51.3, fix CVEs\n\nFixes: CVE-2026-118598 CVE-2026-115683 CVE-2026-118599 CVE-2026-94291\n       CVE-2026-18487  CVE-2026-77679 CVE-2026-77682\n\nBug: https://bugs.gentoo.org/986622\nSigned-off-by: M. Muddassar Sarfraz <zyx@envs.net>\nPart-of: https://codeberg.org/gentoo/gentoo/pulls/2430\nMerges: https://codeberg.org/gentoo/gentoo/pulls/2430\nSigned-off-by: Pacho Ramos <pacho@gentoo.org>"
+    },
+    "CVE-2026-18487": {
+      "547e30d40f0e3f748d3c052a848337a9289c2ae2": "www-client/epiphany: add 51.3, fix CVEs\n\nFixes: CVE-2026-118598 CVE-2026-115683 CVE-2026-118599 CVE-2026-94291\n       CVE-2026-18487  CVE-2026-77679 CVE-2026-77682\n\nBug: https://bugs.gentoo.org/986622\nSigned-off-by: M. Muddassar Sarfraz <zyx@envs.net>\nPart-of: https://codeberg.org/gentoo/gentoo/pulls/2430\nMerges: https://codeberg.org/gentoo/gentoo/pulls/2430\nSigned-off-by: Pacho Ramos <pacho@gentoo.org>"
+    },
+    "CVE-2026-77679": {
+      "547e30d40f0e3f748d3c052a848337a9289c2ae2": "www-client/epiphany: add 51.3, fix CVEs\n\nFixes: CVE-2026-118598 CVE-2026-115683 CVE-2026-118599 CVE-2026-94291\n       CVE-2026-18487  CVE-2026-77679 CVE-2026-77682\n\nBug: https://bugs.gentoo.org/986622\nSigned-off-by: M. Muddassar Sarfraz <zyx@envs.net>\nPart-of: https://codeberg.org/gentoo/gentoo/pulls/2430\nMerges: https://codeberg.org/gentoo/gentoo/pulls/2430\nSigned-off-by: Pacho Ramos <pacho@gentoo.org>"
+    },
+    "CVE-2026-77682": {
+      "547e30d40f0e3f748d3c052a848337a9289c2ae2": "www-client/epiphany: add 51.3, fix CVEs\n\nFixes: CVE-2026-118598 CVE-2026-115683 CVE-2026-118599 CVE-2026-94291\n       CVE-2026-18487  CVE-2026-77679 CVE-2026-77682\n\nBug: https://bugs.gentoo.org/986622\nSigned-off-by: M. Muddassar Sarfraz <zyx@envs.net>\nPart-of: https://codeberg.org/gentoo/gentoo/pulls/2430\nMerges: https://codeberg.org/gentoo/gentoo/pulls/2430\nSigned-off-by: Pacho Ramos <pacho@gentoo.org>"
+    },
     "CVE-2026-143945": {
       "da08fdea85bc4368f335ea9fd46440328782e3fb": "net-libs/nodejs: add 26.15.1\n\nFixes: CVE-2026-143945 - (Critical)\nSee: https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\n\nSigned-off-by: Mike Pagano <mpagano@gentoo.org>"
     },
