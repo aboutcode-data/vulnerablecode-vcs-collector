@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-155328": {
+      "8d121055bcc791f9713bc25d489cc711416c7458": "python3Packages.fastapi: 0.162.0 -> 0.168.4\n\nFixes CVE-2026-155328."
+    },
     "CVE-2026-125209": {
       "834c3ac7ad612627e6e900c8de9d1d89bbc25bcb": "[Backport release-26.11] ffmpeg: mitigation for CVE-2026-125209 (#606607)",
       "430ee98cd3247122431fc03cfe67b3831b929bfe": "ffmpeg: mitigation for CVE-2026-125209\n\nUpstream patch to fix dvdsubenc byte alignment issues, which was not yet\nbackported to any versions below ffmpeg 8.\nAs this corner of ffmpeg hasn't been touched in 14 years, it still applies\ncleanly.\n\n(cherry picked from commit 7a2a0e911c1a0e121a609afb0ddd0cbcdfdb4b0a)",
