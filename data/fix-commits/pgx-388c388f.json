@@ -1,6 +1,15 @@
 {
   "vcs_url": "https://github.com/jackc/pgx",
   "vulnerabilities": {
+    "GHSA-W722-7WVF-5WHX": {
+      "a36ab5c8e14b78c4b63a4c43a560de7733415504": "pgconn: verify the host name for verify-ca without a root certificate\n\nWith sslmode=verify-ca and no root certificate (sslrootcert,\nPGSSLROOTCERT, the default root.crt file, or TLSConfig.RootCAs),\nParseConfig verified the server certificate against the system roots\nwithout checking the host name. Any certificate from a publicly trusted\nCA was accepted for any host, so an attacker on the network path could\nimpersonate the server and capture the password.\n\nWhen no roots are configured, verify-ca now also verifies the host name,\nthe same as verify-full and sslrootcert=system. The check is made during\nthe handshake because TLSConfig.RootCAs may be assigned after\nParseConfig. verify-ca with configured roots still ignores the host\nname.\n\nConnections that relied on the system roots with a host that does not\nmatch the server certificate now fail.\n\nGHSA-w722-7wvf-5whx\n\nCo-Authored-By: Claude Mythos 5.2 <noreply@anthropic.com>"
+    },
+    "GHSA-XJ8M-WHMX-JXHC": {
+      "910406649eb4d7540cd674b100e1e835523492ca": "Add regression tests for GHSA-xj8m-whmx-jxhc\n\nThe simple protocol sanitizer did not consume unquoted identifiers, so it\ncould disagree with PostgreSQL about where a string literal starts:\n\n- $$ or $tag$ at the end of an identifier was taken as the opening of a\n  dollar-quoted string.\n- An identifier ending in e directly before a quote, such as the type name\n  in name'a\\', was taken as the start of an E'' escape string.\n\nEither way a later string literal was scanned as raw SQL, and a $1 inside\nit was replaced with an argument whose content could close the literal.\n\nThe sanitizer has consumed identifiers as a single token since c4882e2f.\nThese tests cover the injection shapes directly. They fail on v5.13.0.\n\nhttps://github.com/jackc/pgx/security/advisories/GHSA-xj8m-whmx-jxhc\n\nCo-Authored-By: Claude Mythos 5.2 <noreply@anthropic.com>"
+    },
+    "GHSA-6H54-XP68-7VC5": {
+      "e0cf392f65dc06b0a47d9cf0a219c3cac7b2c16c": "Reject CopyFrom fields larger than PostgreSQL accepts\n\nencodeCopyValue wrote each binary COPY field length as int32(len) with no\nrange check. A field of 2^32+n bytes was framed with length n, and\nPostgreSQL then parsed the rest of the value as further COPY tuples. The\npgproto3 message size limit does not apply because CopyFrom streams the\ndata in 64 KiB CopyData messages.\n\nFields larger than 0x3ffffffe bytes, the most PostgreSQL accepts in a\nbinary COPY field, now return an error.\n\nGHSA-6h54-xp68-7vc5\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
     "GHSA-W9RP-VFRH-Q8VV": {
       "e2bb01086bad419db40fb253992060c8b82a6146": "Fix Rows.Values panic on mismatched field counts\n\nReject DataRow value counts that differ from RowDescription, matching Scan error handling. Add mock-server regression coverage for missing and extra values.\n\nSecurity advisory: https://github.com/jackc/pgx/security/advisories/GHSA-w9rp-vfrh-q8vv"
     },
