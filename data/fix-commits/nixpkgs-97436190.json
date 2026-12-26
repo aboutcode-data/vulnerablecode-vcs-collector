@@ -1,6 +1,11 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-151564": {
+      "8edd0ba06f24a3dd3201b62eaef67412a58c7769": "rapidjson: backport fix for CVE-2026-151564\n\n(cherry picked from commit e88496ef0e263f4fb932786694a15cae4c619749)",
+      "d2c2109b97bcbec90bdfc4a7bbc3e7d14d549147": "rapidjson: backport fix for CVE-2026-151564 (#604580)",
+      "e88496ef0e263f4fb932786694a15cae4c619749": "rapidjson: backport fix for CVE-2026-151564"
+    },
     "GHSA-XJQV-PJJV-Q6XG": {
       "96440e5cf3b30dd14f076afee71baa17e2c80ce3": "sabnzbd: fix GHSA-xjqv-pjjv-q6xg (#606592)",
       "b561df24835c0cb1838e39746fb88f870c4426b1": "sabnzbd: fix GHSA-xjqv-pjjv-q6xg"
