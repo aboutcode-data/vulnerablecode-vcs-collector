@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/apache/james-project",
   "vulnerabilities": {
+    "CVE-2025-67721": {
+      "cfea0af05b20b1cdd3335d4c737f6fc0c1ecad9f": "[BUILD] Upgrade aircompressor to 2.0.3 (CVE-2025-67721) (#3648)"
+    },
     "CVE-2026-55851": {
       "16671d1c3d1ca9dfec85c488a6993c311eef05cb": "[FIX] PROXY protocol: bound the bytes buffered while waiting for the header\n\nHAProxyMessageDecoder reads the PROXY v2 version byte as a signed byte:\n0xFF becomes -1, its 'need more data' value, so the decoder buffers\neverything the client sends until direct memory runs out\n(CVE-2026-55851). Any client reaching a SMTP/LMTP/POP3/IMAP/ManageSieve\nport with proxyRequired enabled could crash James before authenticating.\n\nRather than bumping Netty, wrap the decoder: once more bytes than the\nlongest legal header (16 + 65535 bytes) are buffered without a header\nbeing decoded, the connection is closed.\n\n(cherry picked from commit 0a2a3a928ef164a1aa5ecf54500080d0c2e29e01)",
       "0a2a3a928ef164a1aa5ecf54500080d0c2e29e01": "[FIX] PROXY protocol: bound the bytes buffered while waiting for the header\n\nHAProxyMessageDecoder reads the PROXY v2 version byte as a signed byte:\n0xFF becomes -1, its 'need more data' value, so the decoder buffers\neverything the client sends until direct memory runs out\n(CVE-2026-55851). Any client reaching a SMTP/LMTP/POP3/IMAP/ManageSieve\nport with proxyRequired enabled could crash James before authenticating.\n\nRather than bumping Netty, wrap the decoder: once more bytes than the\nlongest legal header (16 + 65535 bytes) are buffered without a header\nbeing decoded, the connection is closed."
