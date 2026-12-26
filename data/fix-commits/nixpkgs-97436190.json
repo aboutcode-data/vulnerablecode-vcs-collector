@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-158232": {
+      "c981011db7fb9a58427ecf8473e35fec95a0aa7c": "[26.11] dawarich: add patch for CVE-2026-158232 (#606533)",
+      "9da330f217cb1291541f088759dfe8b1d2a4b8ea": "[26.05] dawarich: add patch for CVE-2026-158232 (#606536)",
+      "da1d4f9fe63bfa9a33a95a4bf1442abf221a2b0d": "[26.11] dawarich: add patch for CVE-2026-158232\n\nNot-cherry-picked-because: master has newer version",
+      "0772bfe48c71682d88719734f4e4c16d5c736b87": "[26.05] dawarich: add patch for CVE-2026-158232\n\nNot-cherry-picked-because: master has newer version"
+    },
     "CVE-2026-151564": {
       "8edd0ba06f24a3dd3201b62eaef67412a58c7769": "rapidjson: backport fix for CVE-2026-151564\n\n(cherry picked from commit e88496ef0e263f4fb932786694a15cae4c619749)",
       "d2c2109b97bcbec90bdfc4a7bbc3e7d14d549147": "rapidjson: backport fix for CVE-2026-151564 (#604580)",
