@@ -1,6 +1,21 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-142181": {
+      "3890410122734bb46c6690b9c4c249a3884e74f0": "dgraph: 25.5.1 -> 25.5.2\n\nFixes CVE-2026-142181",
+      "44ea35df40d7c1c9a8729f5b023d5efac005272b": "[Backport release-26.11] dgraph: add known vulnerability CVE-2026-142181 (#600893)",
+      "b6321456520d8299ec24d21cd10dec6ec432d2ec": "dgraph: mark as insecure per CVE-2026-142181\n\n(cherry picked from commit 30de79ff4e4a0dca557b5e79b147a9e286463697)",
+      "d3d414c658007b98bfd996345dfa3f7b0ce8f916": "dgraph: add known vulnerability CVE-2026-142181 (#600027)",
+      "30de79ff4e4a0dca557b5e79b147a9e286463697": "dgraph: mark as insecure per CVE-2026-142181"
+    },
+    "CVE-2026-149223": {
+      "bac01d3508a1675e5962a6b5d05312901173af82": "[Backport release-26.05] cloud-hypervisor: fix GHSA-v7p5-939x-236r (CVE-2026-149223) (#605351)"
+    },
+    "GHSA-V7P5-939X-236R": {
+      "bac01d3508a1675e5962a6b5d05312901173af82": "[Backport release-26.05] cloud-hypervisor: fix GHSA-v7p5-939x-236r (CVE-2026-149223) (#605351)",
+      "e34a5b53ff22a608dadc1285cbce39ea4dc7f5a4": "[release-26.05] cloud-hypervisor: backport fix for GHSA-v7p5-939x-236r\n\nBackports the minimal fix from upstream commit 5b8ecd4eeb30369015955604fbf2f1959b83a2d0 on top of 53.1 and removes knownVulnerabilities.\nNot-cherry-picked-because: upstream fix is applied as a minimal patch on 53.1 to avoid the breaking version bump to 55.0 on release-26.05.",
+      "50d765abe85d799ec04d4631a604bcad973cedef": "cloud-hypervisor: add knownVulnerabilities\n\nhttps://github.com/cloud-hypervisor/cloud-hypervisor/security/advisories/GHSA-v7p5-939x-236r"
+    },
     "CVE-2026-158232": {
       "c981011db7fb9a58427ecf8473e35fec95a0aa7c": "[26.11] dawarich: add patch for CVE-2026-158232 (#606533)",
       "9da330f217cb1291541f088759dfe8b1d2a4b8ea": "[26.05] dawarich: add patch for CVE-2026-158232 (#606536)",
@@ -784,9 +799,6 @@
       "9ee3404d9cbfcfd6be41c05cd93ec143e562c358": "json-glib: fix CVE-2026-120194 (#601065)",
       "d7dd6632bb139c5af24a728b255e93253f629fad": "json-glib: fix CVE-2026-120194\n\nCVE-2026-120194\nhttps://github.com/NixOS/nixpkgs/issues/581718\nhttps://gitlab.gnome.org/GNOME/json-glib/-/issues/96"
     },
-    "GHSA-V7P5-939X-236R": {
-      "50d765abe85d799ec04d4631a604bcad973cedef": "cloud-hypervisor: add knownVulnerabilities\n\nhttps://github.com/cloud-hypervisor/cloud-hypervisor/security/advisories/GHSA-v7p5-939x-236r"
-    },
     "CVE-2026-135167": {
       "d57083eab0a87fc935264d367f47e34998fe9d1d": "[Backport staging-26.11] libraw: add patch for CVE-2026-135167 (#601354)",
       "71f4f873e3c65a064c1f50e39392101fac49c605": "libraw: add patch for CVE-2026-135167\n\n(cherry picked from commit 585dfeded17d0b615cd6a51205f2bcfb46d1d219)",
@@ -982,12 +994,6 @@
       "9b41213c1650aad1094c3a80f0ecdd561390a0ca": "python3Packages.flask-security: 5.8.2 -> 5.8.5\n\n5.9.x introduce breaking changes\nthis release fixes the following security bugs:\n\nGHSA-9cff-vx96-fwpv\nGHSA-xmfm-chhh-ch9j\nGHSA-ccgp-pv8r-95wm\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit a0d2d365f86a1d7a6e88a3e34efa877202644057)",
       "0ba2440d5fafe9963f794368cd0cd9e9db20fbad": "python3Packages.flask-security: 5.8.2 -> 5.8.5\n\n5.9.x introduce breaking changes\nthis release fixes the following security bugs:\n\nGHSA-9cff-vx96-fwpv\nGHSA-xmfm-chhh-ch9j\nGHSA-ccgp-pv8r-95wm\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>\n(cherry picked from commit a0d2d365f86a1d7a6e88a3e34efa877202644057)",
       "a0d2d365f86a1d7a6e88a3e34efa877202644057": "python3Packages.flask-security: 5.8.2 -> 5.8.5\n\n5.9.x introduce breaking changes\nthis release fixes the following security bugs:\n\nGHSA-9cff-vx96-fwpv\nGHSA-xmfm-chhh-ch9j\nGHSA-ccgp-pv8r-95wm\n\nSigned-off-by: Florian Brandes <florian.brandes@posteo.de>"
-    },
-    "CVE-2026-142181": {
-      "44ea35df40d7c1c9a8729f5b023d5efac005272b": "[Backport release-26.11] dgraph: add known vulnerability CVE-2026-142181 (#600893)",
-      "b6321456520d8299ec24d21cd10dec6ec432d2ec": "dgraph: mark as insecure per CVE-2026-142181\n\n(cherry picked from commit 30de79ff4e4a0dca557b5e79b147a9e286463697)",
-      "d3d414c658007b98bfd996345dfa3f7b0ce8f916": "dgraph: add known vulnerability CVE-2026-142181 (#600027)",
-      "30de79ff4e4a0dca557b5e79b147a9e286463697": "dgraph: mark as insecure per CVE-2026-142181"
     },
     "CVE-2026-148587": {
       "6b177fcf632207917a82d8ed39c7817bf83dd5c2": "pretix: 2026.10.0 -> 2026.10.1\n\nhttps://pretix.eu/about/en/blog/20261210-release-2026-10-1/\n\nFixes:\nCVE-2026-148587, CVE-2026-148588, CVE-2026-148669, CVE-2026-148586,\nCVE-2026-131172, CVE-2026-148668, CVE-2026-148589, CVE-2026-148590,\nCVE-2026-131165\n\n(cherry picked from commit 6aa9bd6c7b2e0a881bb45c7802b697c428966c55)",
