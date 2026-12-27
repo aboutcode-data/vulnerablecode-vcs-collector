@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/imagemagick/imagemagick",
   "vulnerabilities": {
+    "GHSA-8FMF-5R2G-42PC": {
+      "15a6a745e09bb4549ee00d81e88da145f7285cfe": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-8fmf-5r2g-42pc"
+    },
+    "GHSA-XXR4-66CF-58W2": {
+      "33610558bf670b04ddf4847056d9cdee840c3b15": "Fix out-of-bounds DICOM colormap index (GHSA-xxr4-66cf-58w2)"
+    },
     "GHSA-444Q-5MGV-7GM9": {
       "d8c3dee09ba4797d7b8b4b23c4ec419b6feb2177": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-444q-5mgv-7gm9"
     },
