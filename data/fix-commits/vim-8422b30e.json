@@ -1,6 +1,18 @@
 {
   "vcs_url": "https://github.com/vim/vim",
   "vulnerabilities": {
+    "CVE-2026-160641": {
+      "e1995bc9a77f25873afb48c9ae72c4540f7d1efd": "patch 9.2.1611: [security]: runtime(vimgoto): code execution on gf\n\nProblem:  [security]: runtime(vimgoto): vimgoto#Find() passes the import\n          path on an :import or py3 import line to globpath() without\n          escaping it, so a backtick in the path is run as a shell\n          command (@Pythame).\nSolution: escape backticks in the path before globpath()\n\nGithub Security Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-5q3g-mrj2-w34q\n\nCVE-2026-160641\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
+    },
+    "GHSA-5Q3G-MRJ2-W34Q": {
+      "e1995bc9a77f25873afb48c9ae72c4540f7d1efd": "patch 9.2.1611: [security]: runtime(vimgoto): code execution on gf\n\nProblem:  [security]: runtime(vimgoto): vimgoto#Find() passes the import\n          path on an :import or py3 import line to globpath() without\n          escaping it, so a backtick in the path is run as a shell\n          command (@Pythame).\nSolution: escape backticks in the path before globpath()\n\nGithub Security Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-5q3g-mrj2-w34q\n\nCVE-2026-160641\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
+    },
+    "CVE-2026-160593": {
+      "0f1ea0ebb826e2587d3d47818976bab9db58e6b8": "patch 9.2.1610: [security]: runtime(netrw): command injection possible\n\nProblem:  Several netrw paths build a command from a file name without\n          escaping it, so a crafted name runs a shell command when the\n          user opens, copies or acts on the file:\nSolution: add s:NetrwSafeRemoteName() and refuse names that cannot be\n          placed safely into the ftp/sftp/dav client script; insert the\n          escaped ssh and mx/mX values literally with the '\\=' form; and\n          wrap the :Rexplore name in fnameescape().\n\nGithub Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-fp5m-83jm-j4j8\n\nCVE-2026-160593\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
+    },
+    "GHSA-FP5M-83JM-J4J8": {
+      "0f1ea0ebb826e2587d3d47818976bab9db58e6b8": "patch 9.2.1610: [security]: runtime(netrw): command injection possible\n\nProblem:  Several netrw paths build a command from a file name without\n          escaping it, so a crafted name runs a shell command when the\n          user opens, copies or acts on the file:\nSolution: add s:NetrwSafeRemoteName() and refuse names that cannot be\n          placed safely into the ftp/sftp/dav client script; insert the\n          escaped ssh and mx/mX values literally with the '\\=' form; and\n          wrap the :Rexplore name in fnameescape().\n\nGithub Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-fp5m-83jm-j4j8\n\nCVE-2026-160593\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
+    },
     "CVE-2026-160592": {
       "9d295590fa0677c5c3956c04d15c7033dd470079": "patch 9.2.1609: [security]: backticks in directory names are passed to shell\n\nProblem:  [security]: vim_findfile() expands backticks in directory\n          names, so opening or navigating to a file below a directory\n          whose name contains a backtick runs a shell command\n          (raster0x2a).\nSolution: do not expand a path that contains a backtick, matching the\n          check :find completion already uses.\n\nGithub Advisory:\nhttps://github.com/vim/vim/security/advisories/GHSA-jjw7-3x6c-rj82\n\nCVE-2026-160592\n\nAssisted-by: Claude\nSigned-off-by: Christian Brabandt <cb@256bit.org>"
     },

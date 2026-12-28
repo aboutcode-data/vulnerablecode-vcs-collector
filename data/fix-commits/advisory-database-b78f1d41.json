@@ -1,6 +1,20 @@
 {
   "vcs_url": "https://github.com/github/advisory-database",
   "vulnerabilities": {
+    "GHSA-J78M-9G88-C867": {
+      "a7419ef1152ca41770787b1a73ff2a2dd86a061d": "Improve GHSA-j78m-9g88-c867",
+      "f714c38d7840969e6e6f9e37ca1c0fe89b8ff175": "Improve GHSA-j78m-9g88-c867",
+      "55234d43d26e3e786e7d744e007794c0533564bd": "Publish Advisories\n\nGHSA-5gjx-96wq-c8r2\nGHSA-28vh-mg6p-gxg7\nGHSA-96vf-qc2m-7q49\nGHSA-f478-cwfc-jqh3\nGHSA-fhmg-q5fc-2m8v\nGHSA-j78m-9g88-c867\nGHSA-28vh-mg6p-gxg7\nGHSA-96vf-qc2m-7q49\nGHSA-f478-cwfc-jqh3\nGHSA-fhmg-q5fc-2m8v"
+    },
+    "GHSA-5G94-VM6J-R7VG": {
+      "276bf11ca6f2751cfafc9f3be5c3c3948ea7f889": "Publish GHSA-5g94-vm6j-r7vg"
+    },
+    "GHSA-QWQM-8HWM-78PR": {
+      "e4a1c5ff72ad0956265e396aa9867059dfe28de3": "Publish GHSA-qwqm-8hwm-78pr"
+    },
+    "GHSA-85WF-4M5J-63FX": {
+      "21e4c7e08790b17893e167c8849b3f977cdebff2": "Publish GHSA-85wf-4m5j-63fx"
+    },
     "GHSA-2XV9-GHH9-XC69": {
       "b3916e854b14b773143677abdadf7a484e2cea69": "Improve GHSA-2xv9-ghh9-xc69",
       "266643afaee041de505f72634d950087c7dbb004": "Publish Advisories\n\nGHSA-2xv9-ghh9-xc69\nGHSA-p9wx-2529-fp83"
@@ -824,10 +838,6 @@
     "GHSA-9FX4-7CMJ-47VG": {
       "9abea88cea609d854d31c4c5addda0001e1a49f4": "Improve GHSA-9fx4-7cmj-47vg",
       "48265b6e6a94ba7f7c54bb1e2c00421cbc3fc7a9": "Publish Advisories\n\nGHSA-9fx4-7cmj-47vg\nGHSA-hhm7-qrv5-h4r6\nGHSA-jmv8-8j9j-rcpc"
-    },
-    "GHSA-J78M-9G88-C867": {
-      "f714c38d7840969e6e6f9e37ca1c0fe89b8ff175": "Improve GHSA-j78m-9g88-c867",
-      "55234d43d26e3e786e7d744e007794c0533564bd": "Publish Advisories\n\nGHSA-5gjx-96wq-c8r2\nGHSA-28vh-mg6p-gxg7\nGHSA-96vf-qc2m-7q49\nGHSA-f478-cwfc-jqh3\nGHSA-fhmg-q5fc-2m8v\nGHSA-j78m-9g88-c867\nGHSA-28vh-mg6p-gxg7\nGHSA-96vf-qc2m-7q49\nGHSA-f478-cwfc-jqh3\nGHSA-fhmg-q5fc-2m8v"
     },
     "GHSA-44M6-59G6-J7RC": {
       "a38cbe668f621b3deca6c6489341779a51b55372": "Publish Advisories\n\nGHSA-44m6-59g6-j7rc\nGHSA-52xf-c4hx-3766\nGHSA-79f8-4x29-w9x2\nGHSA-7p7r-w9hq-6pm6\nGHSA-px9w-m47h-cp6m\nGHSA-q62h-qxx3-52jq\nGHSA-q7cp-27qh-25xm"

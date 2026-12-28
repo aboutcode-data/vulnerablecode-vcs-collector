@@ -1,6 +1,29 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-109347": {
+      "1964b99df5b962bbf9e736a0e10e229ebc5997cb": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p\n\n(cherry picked from commit 8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f)",
+      "8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p"
+    },
+    "CVE-2026-145605": {
+      "1964b99df5b962bbf9e736a0e10e229ebc5997cb": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p\n\n(cherry picked from commit 8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f)",
+      "8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p"
+    },
+    "CVE-2026-100697": {
+      "1964b99df5b962bbf9e736a0e10e229ebc5997cb": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p\n\n(cherry picked from commit 8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f)",
+      "8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p"
+    },
+    "GHSA-G58Q-JVWR-X3PG": {
+      "1964b99df5b962bbf9e736a0e10e229ebc5997cb": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p\n\n(cherry picked from commit 8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f)",
+      "8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p"
+    },
+    "GHSA-PPCF-545X-Q33P": {
+      "1964b99df5b962bbf9e736a0e10e229ebc5997cb": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p\n\n(cherry picked from commit 8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f)",
+      "8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p"
+    },
+    "GHSA-HC9R-CFGP-8FG8": {
+      "c9ae88d53d246677606e679ea593eb30c8cae3ed": "pocket-id: 3.4.0 -> 3.5.0\n\nNumerous bug/security fixes, 1 advisory resolved [1, GHSA-hc9r-cfgp-8fg8]\n\n* changelog: https://github.com/pocket-id/pocket-id/releases/tag/v3.5.0\n* diff: https://github.com/pocket-id/pocket-id/compare/v3.4.0...v3.5.0\n\nRelated to:\n  [1] https://github.com/pocket-id/pocket-id/security/advisories/GHSA-hc9r-cfgp-8fg8"
+    },
     "CVE-2026-142181": {
       "3890410122734bb46c6690b9c4c249a3884e74f0": "dgraph: 25.5.1 -> 25.5.2\n\nFixes CVE-2026-142181",
       "44ea35df40d7c1c9a8729f5b023d5efac005272b": "[Backport release-26.11] dgraph: add known vulnerability CVE-2026-142181 (#600893)",
