@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://github.com/cakephp/cakephp",
   "vulnerabilities": {
+    "CVE-2022-31109": {
+      "5b518fdf0d6edbb8959f23d854552a322b56fbe8": "4.x fix build (#20049)\n\n* Update override for maria db\n* Allow more laminas versions so that 2.26+ can be used in 8.4 builds.\n* Add laminas advisories to allow list\n\nThere are no patched versions for 2.x, but we can't upgrade to 3.x\nbecause of breaking changes.\n\n* Use an explicit utf8mb4 collation in the MySQL schema test\n\nThe utf8 alias can resolve to utf8mb3 or utf8mb4 depending on the server configuration. Specify the same collation for the table and both expected columns so the test works with either default.\n\n* Add the missing trailing comma in CookieCollectionTest\n* Keep the existing Diactoros minimum for 4.x\n\nThe ^2.2.2 constraint already permits 2.26.0. Keep the existing lower bound for applications and the prefer-lowest build.\n\n* Keep Diactoros advisories visible in Composer audits\n\nLimit the exceptions to dependency resolution for Diactoros 2.x and PHP 7.4. The prefer-lowest job already disables security blocking, so older versions affected by CVE-2022-31109 can stay blocked elsewhere.\n\n---------\n\nCo-authored-by: Jasper Smet <josbeir@gmail.com>"
+    },
     "CVE-2026-58055": {
       "7c623bed2a93ca12654e1d908a803b48ca431f91": "Patch Alpine packages and copy composer in PHP images (#19678)\n\nPatch Alpine packages and copy composer in images\n\nThe upstream php:*-fpm-alpine images lag behind Alpine security\nfixes between rebuilds. Running apk upgrade during the weekly build\npicks up those fixes; it clears CVE-2026-58055 (nghttp2) and\nCVE-2026-85091 (zlib) from the current images.\n\nCopy composer from the official composer:2 image instead of piping\nthe installer into php, which skipped its signature check."
     },

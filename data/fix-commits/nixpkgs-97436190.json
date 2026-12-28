@@ -1,6 +1,22 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-111182": {
+      "8d5b7a9b0820a462d2e2759fb79a6e4b2bb69fd8": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0\n(cherry picked from commit cc7933963759da92ec66dba9dcdbd754f0fca20c)",
+      "cc7933963759da92ec66dba9dcdbd754f0fca20c": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0"
+    },
+    "CVE-2026-111186": {
+      "8d5b7a9b0820a462d2e2759fb79a6e4b2bb69fd8": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0\n(cherry picked from commit cc7933963759da92ec66dba9dcdbd754f0fca20c)",
+      "cc7933963759da92ec66dba9dcdbd754f0fca20c": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0"
+    },
+    "CVE-2026-111189": {
+      "8d5b7a9b0820a462d2e2759fb79a6e4b2bb69fd8": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0\n(cherry picked from commit cc7933963759da92ec66dba9dcdbd754f0fca20c)",
+      "cc7933963759da92ec66dba9dcdbd754f0fca20c": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0"
+    },
+    "CVE-2026-120506": {
+      "8d5b7a9b0820a462d2e2759fb79a6e4b2bb69fd8": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0\n(cherry picked from commit cc7933963759da92ec66dba9dcdbd754f0fca20c)",
+      "cc7933963759da92ec66dba9dcdbd754f0fca20c": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0"
+    },
     "CVE-2026-109347": {
       "1964b99df5b962bbf9e736a0e10e229ebc5997cb": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p\n\n(cherry picked from commit 8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f)",
       "8c5e6a22a99ab2a1a1c14eb4f7ebbc8d49f73c6f": "adminer: 6.3.1 \u2192 6.3.4\n\nhttps://github.com/vrana/adminer/releases/tag/v6.3.2\nhttps://github.com/vrana/adminer/releases/tag/v6.3.3\nhttps://github.com/vrana/adminer/releases/tag/v6.3.4\n\nCVE-2026-109347\nCVE-2026-145605\nCVE-2026-100697\nGHSA-g58q-jvwr-x3pg\nGHSA-ppcf-545x-q33p"
