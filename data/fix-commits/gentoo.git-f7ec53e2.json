@@ -1,6 +1,9 @@
 {
   "vcs_url": "https://gitweb.gentoo.org/repo/gentoo.git",
   "vulnerabilities": {
+    "CVE-2026-1246": {
+      "eb35eac2f93798e85f676bfb3d8d0cdd3507c0f4": "dev-qt/qtbase: backport fixes for CVE-2026-1246{32,50}\n\nPatches excludes new tests given they'd need rebasing, the upstream\nprovided patches are based on in-development 6.12.2 rather than 6.12.1.\n\nBug: https://bugs.gentoo.org/989539\nBug: https://bugs.gentoo.org/989542\nSigned-off-by: Ionen Wolkens <ionen@gentoo.org>"
+    },
     "CVE-2026-157519": {
       "d8743ef2118109b39baf64bd949a374a25393fd4": "sys-kernel/gentoo-sources: security stabilization for CVE-2026-157519\n\nSigned-off-by: Mike Pagano <mpagano@gentoo.org>",
       "8da8a00802a7de846c33242ae0851801c001cc80": "sys-kernel/gentoo-sources: security stabilization for CVE-2026-157519\n\nSigned-off-by: Mike Pagano <mpagano@gentoo.org>"
