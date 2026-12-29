@@ -2,6 +2,7 @@
   "vcs_url": "https://github.com/c-ares/c-ares",
   "vulnerabilities": {
     "CVE-2021-3672": {
+      "0e41cb1455862b18dce181913e048049a490f52f": "legacy: validate hostnames in MX, SRV and NAPTR replies (#1667)\n\nThe legacy MX, SRV and NAPTR reply parsers now validate the MX exchange, SRV target and NAPTR replacement with ares_is_hostname() and return ARES_EBADRESP for names with characters outside the hostname set, extending the CVE-2021-3672 checks; root targets are still accepted.\n\nSigned-off-by: h1-mrz <mohaseenhackerone@gmail.com>",
       "93b887111c98b5ced5a06aa44465428eddf8b1b9": "legacy: validate the SOA primary server hostname (#1669)\n\nares_parse_soa_reply() now validates the SOA primary name server (MNAME, returned as nsname) with ares_is_hostname() and returns ARES_EBADRESP when it contains characters outside the hostname set, extending the CVE-2021-3672 checks; the hostmaster mailbox is not affected.\n\nSigned-off-by: h1-mrz <mohaseenhackerone@gmail.com>"
     },
     "GHSA-PJ7P-V3CW-HQ66": {
