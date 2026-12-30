@@ -1,6 +1,46 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "CVE-2026-152705": {
+      "420bf6f153621702f1ec7f0e12c6289c92bf3887": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686\n\n(cherry picked from commit 416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b)",
+      "416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686"
+    },
+    "CVE-2026-152703": {
+      "420bf6f153621702f1ec7f0e12c6289c92bf3887": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686\n\n(cherry picked from commit 416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b)",
+      "416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686"
+    },
+    "CVE-2026-152688": {
+      "420bf6f153621702f1ec7f0e12c6289c92bf3887": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686\n\n(cherry picked from commit 416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b)",
+      "416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686"
+    },
+    "CVE-2026-152704": {
+      "420bf6f153621702f1ec7f0e12c6289c92bf3887": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686\n\n(cherry picked from commit 416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b)",
+      "416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686"
+    },
+    "CVE-2026-152686": {
+      "420bf6f153621702f1ec7f0e12c6289c92bf3887": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686\n\n(cherry picked from commit 416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b)",
+      "416bdb9a6ee8c3d743ccdbcff64ba74a69751d3b": "pycharm: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152705\n- CVE-2026-152703\n- CVE-2026-152688\n- CVE-2026-152704\n- CVE-2026-152686"
+    },
+    "CVE-2026-152680": {
+      "d536f073745aaeb72f743f36490f762232423195": "intellij-idea: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152680\n- CVE-2026-152683\n\n(cherry picked from commit 3e46c99cd4b08868d30d00a9cc312c835651d785)",
+      "3e46c99cd4b08868d30d00a9cc312c835651d785": "intellij-idea: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152680\n- CVE-2026-152683"
+    },
+    "CVE-2026-152683": {
+      "d536f073745aaeb72f743f36490f762232423195": "intellij-idea: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152680\n- CVE-2026-152683\n\n(cherry picked from commit 3e46c99cd4b08868d30d00a9cc312c835651d785)",
+      "3e46c99cd4b08868d30d00a9cc312c835651d785": "intellij-idea: 2026.3.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-152680\n- CVE-2026-152683"
+    },
+    "CVE-2026-154229": {
+      "492a4ffea9c1a7e5e6d8ed08d228a26121a53732": "datagrip: 2026.3.0.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-154229\n- CVE-2026-152687\n- CVE-2026-152702\n\n(cherry picked from commit c88c23cc8e0bb5c9a1e4044cf765a439fea774f6)",
+      "c88c23cc8e0bb5c9a1e4044cf765a439fea774f6": "datagrip: 2026.3.0.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-154229\n- CVE-2026-152687\n- CVE-2026-152702"
+    },
+    "CVE-2026-152687": {
+      "492a4ffea9c1a7e5e6d8ed08d228a26121a53732": "datagrip: 2026.3.0.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-154229\n- CVE-2026-152687\n- CVE-2026-152702\n\n(cherry picked from commit c88c23cc8e0bb5c9a1e4044cf765a439fea774f6)",
+      "c88c23cc8e0bb5c9a1e4044cf765a439fea774f6": "datagrip: 2026.3.0.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-154229\n- CVE-2026-152687\n- CVE-2026-152702"
+    },
+    "CVE-2026-152702": {
+      "492a4ffea9c1a7e5e6d8ed08d228a26121a53732": "datagrip: 2026.3.0.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-154229\n- CVE-2026-152687\n- CVE-2026-152702\n\n(cherry picked from commit c88c23cc8e0bb5c9a1e4044cf765a439fea774f6)",
+      "c88c23cc8e0bb5c9a1e4044cf765a439fea774f6": "datagrip: 2026.3.0.1 -> 2026.3.2\n\nAddresses the following CVEs:\n\n- CVE-2026-154229\n- CVE-2026-152687\n- CVE-2026-152702"
+    },
     "CVE-2026-111182": {
       "8d5b7a9b0820a462d2e2759fb79a6e4b2bb69fd8": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0\n(cherry picked from commit cc7933963759da92ec66dba9dcdbd754f0fca20c)",
       "cc7933963759da92ec66dba9dcdbd754f0fca20c": "overturemaps: 2.1.1 -> 2.2.0\n\nv2.1.2 replaced orjson with msgspec due to orjson CVEs: CVE-2026-111182,\nCVE-2026-111186, CVE-2026-111189, CVE-2026-120506.\n\nChangelog: https://github.com/OvertureMaps/overturemaps-py/compare/v2.1.1...v2.2.0"
