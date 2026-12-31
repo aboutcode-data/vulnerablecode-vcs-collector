@@ -1,6 +1,18 @@
 {
   "vcs_url": "https://github.com/weechat/weechat",
   "vulnerabilities": {
+    "GHSA-QF4G-VQ89-7WP3": {
+      "316248667829cde67c6007eb25402360d8180132": "relay/weechat: refuse infos executing source code (GHSA-qf4g-vq89-7wp3)\n\nInfos \"xxx_eval\" added by scripting plugins were not restricted by option\nrelay.network.commands.",
+      "b3ca82c8f899022bc844bc85162edbcf5ab9f001": "relay/weechat: refuse infos executing source code (GHSA-qf4g-vq89-7wp3)\n\nInfos \"xxx_eval\" added by scripting plugins were not restricted by option\nrelay.network.commands."
+    },
+    "GHSA-6WCR-Q9W8-2GF4": {
+      "37db19bb9eb7bb725f76a0381613380921d12740": "relay/api: fix code execution by a remote with completion (GHSA-6wcr-q9w8-2gf4)\n\nThe buffer local variable \"completion_default_template\" is evaluated by core\nwhen a completion is made: it is now ignored when received from a remote.",
+      "5fa908668af687e84021eb78e548de123cca5d80": "relay/api: fix code execution by a remote with completion (GHSA-6wcr-q9w8-2gf4)\n\nThe buffer local variable \"completion_default_template\" is evaluated by core\nwhen a completion is made: it is now ignored when received from a remote."
+    },
+    "GHSA-2QHQ-2H4F-9H8F": {
+      "c8bd0282d946c4e3c48ed6008c5381d88bf075d2": "relay/irc: fix command injection in PRIVMSG (GHSA-2qhq-2h4f-9h8f)\n\nThe channel received from the client was added in the signal \"irc_input_send\"\nwithout check of semicolons, which are the delimiters of fields, and the\nbeginning of the signal was truncated to 1023 bytes.\n\nWith a crafted channel name, the option \"user_message\" was removed, and the text\nof the message was executed as a WeeChat command.\n\nNow the signal is not truncated anymore, and a channel with a semicolon is\nrefused with the numeric 401 (ERR_NOSUCHNICK).",
+      "59774fd70fc8f9878b61ec414938c5e60ee80979": "relay/irc: fix command injection in PRIVMSG (GHSA-2qhq-2h4f-9h8f)\n\nThe channel received from the client was added in the signal \"irc_input_send\"\nwithout check of semicolons, which are the delimiters of fields, and the\nbeginning of the signal was truncated to 1023 bytes.\n\nWith a crafted channel name, the option \"user_message\" was removed, and the text\nof the message was executed as a WeeChat command.\n\nNow the signal is not truncated anymore, and a channel with a semicolon is\nrefused with the numeric 401 (ERR_NOSUCHNICK)."
+    },
     "GHSA-H394-85X4-68C7": {
       "9aa7dbc5b5e4ef34960249e228288dcf04ede540": "relay: limit size of HTTP headers received from a client (GHSA-h394-85x4-68c7)\n\nThe limit on the partial message only applied to data without end-of-line,\nso a client could send an unlimited number of header lines, which were all\nkept in the raw request, even before authentication.\n\nNow the client is disconnected with error 431 when the method and headers\nexceed 64 KiB.",
       "bbbb8e1bc7f5c986b6488980ea66d5773faa0cd7": "core: fix integer overflow in dynamic strings (GHSA-h394-85x4-68c7)\n\nThe size of dynamic strings is stored on 32 bits, so when concatenating\na string to a dynamic string of almost 4 GiB, the new size wrapped around,\nthe reallocation was skipped and the data was written past the end of the\nallocated buffer.\n\nNow the functions string_dyn_copy and string_dyn_concat return an error if\nthe new size exceeds the max size, and the allocated size is capped when the\nstring is extended.",

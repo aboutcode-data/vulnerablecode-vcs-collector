@@ -204,6 +204,15 @@
       "e34a5b53ff22a608dadc1285cbce39ea4dc7f5a4": "[release-26.05] cloud-hypervisor: backport fix for GHSA-v7p5-939x-236r\n\nBackports the minimal fix from upstream commit 5b8ecd4eeb30369015955604fbf2f1959b83a2d0 on top of 53.1 and removes knownVulnerabilities.\nNot-cherry-picked-because: upstream fix is applied as a minimal patch on 53.1 to avoid the breaking version bump to 55.0 on release-26.05.",
       "50d765abe85d799ec04d4631a604bcad973cedef": "cloud-hypervisor: add knownVulnerabilities\n\nhttps://github.com/cloud-hypervisor/cloud-hypervisor/security/advisories/GHSA-v7p5-939x-236r"
     },
+    "GHSA-4FQ9-8R29-R9CP": {
+      "ad45da2a3ca381362faec1bc55aa4998341068c7": "dux-shell: patch security fixes from 2.2.0\n\nBackport fixes for GHSA-4fq9-8r29-r9cp, GHSA-wwpw-hhm8-gx5q and GHSA-h62f-9474-xc9q from the advisories and upstream commits.\n\n2.2.0 also adds the new dux-qt-runtime dependency, not present in release-26.11, so apply the fixes on 2.1.2 instead."
+    },
+    "GHSA-WWPW-HHM8-GX5Q": {
+      "ad45da2a3ca381362faec1bc55aa4998341068c7": "dux-shell: patch security fixes from 2.2.0\n\nBackport fixes for GHSA-4fq9-8r29-r9cp, GHSA-wwpw-hhm8-gx5q and GHSA-h62f-9474-xc9q from the advisories and upstream commits.\n\n2.2.0 also adds the new dux-qt-runtime dependency, not present in release-26.11, so apply the fixes on 2.1.2 instead."
+    },
+    "GHSA-H62F-9474-XC9Q": {
+      "ad45da2a3ca381362faec1bc55aa4998341068c7": "dux-shell: patch security fixes from 2.2.0\n\nBackport fixes for GHSA-4fq9-8r29-r9cp, GHSA-wwpw-hhm8-gx5q and GHSA-h62f-9474-xc9q from the advisories and upstream commits.\n\n2.2.0 also adds the new dux-qt-runtime dependency, not present in release-26.11, so apply the fixes on 2.1.2 instead."
+    },
     "CVE-2026-158232": {
       "c981011db7fb9a58427ecf8473e35fec95a0aa7c": "[26.11] dawarich: add patch for CVE-2026-158232 (#606533)",
       "9da330f217cb1291541f088759dfe8b1d2a4b8ea": "[26.05] dawarich: add patch for CVE-2026-158232 (#606536)",
