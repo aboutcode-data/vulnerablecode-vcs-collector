@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/buildroot/buildroot",
   "vulnerabilities": {
+    "CVE-2026-155834": {
+      "5f247160c092b4e92a508f1dc3bf2ddfce1961e5": "package/rsync: security bump to version 3.5.3\n\nhttps://download.samba.org/pub/rsync/NEWS#3.5.3\n\nFixes CVE-2026-155834 & CVE-2026-155835.\n\nRemoved patch which is included in this release:\nhttps://github.com/RsyncProject/rsync/commit/fe924da54a25303700accd55fefa5b4278cc97eb\n\nSigned-off-by: Bernd Kuhls <bernd@kuhls.net>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
+    },
+    "CVE-2026-155835": {
+      "5f247160c092b4e92a508f1dc3bf2ddfce1961e5": "package/rsync: security bump to version 3.5.3\n\nhttps://download.samba.org/pub/rsync/NEWS#3.5.3\n\nFixes CVE-2026-155834 & CVE-2026-155835.\n\nRemoved patch which is included in this release:\nhttps://github.com/RsyncProject/rsync/commit/fe924da54a25303700accd55fefa5b4278cc97eb\n\nSigned-off-by: Bernd Kuhls <bernd@kuhls.net>\nSigned-off-by: Julien Olivain <ju.o@free.fr>"
+    },
     "CVE-2026-146756": {
       "7d100bf8a415867ba7a4c64e02b70b542436c97c": "package/ser2net: security bump to version 4.6.11\n\nhttps://github.com/cminyard/ser2net/releases/tag/v4.6.9\nhttps://github.com/cminyard/ser2net/releases/tag/v4.6.10\nhttps://github.com/cminyard/ser2net/releases/tag/v4.6.11\n\nThese releases fix CVE-2026-146756 (GHSA-mc87-h323-gqh5) and\nGHSA-5f5v-7fm8-hc26.\n\nDrop the patch, which is included upstream, and autoreconf, which was\nonly needed for it.\n\nAssisted-by: Claude:claude-opus-5-5\nSigned-off-by: Yegor Yefremov <yegorslists@googlemail.com>\nSigned-off-by: Thomas Petazzoni <thomas.petazzoni@bootlin.com>"
     },

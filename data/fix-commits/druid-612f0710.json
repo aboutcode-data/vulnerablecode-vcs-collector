@@ -1,6 +1,10 @@
 {
   "vcs_url": "https://github.com/apache/druid",
   "vulnerabilities": {
+    "CVE-2026-122096": {
+      "d3145f0239cc8464ff9fa2e29953a446a8bbf22f": "build: temporarily suppress CVE-2026-122096 for DataSketches 6.0.0 (#21372)\n\nTemporarily suppress CVE-2026-122096 for org.apache.datasketches:datasketches-java:6.0.0 in OWASP Dependency-Check. The rule expires on April 30, 2027.\n\nDruid supports prebuilt sketches, and deserializing untrusted sketches with the affected library can exhaust resources. Remove the rule when Druid ships DataSketches 9.1.0 or higher. The upgrade is tracked in https://github.com/apache/druid/issues/21147. It's possible to also potentially just add similar validations of sketch sizes in our fork if the upgrade is delayed.\n\n(cherry picked from commit 7af6fe297e4abdfa86f1649e0e19aee3bb426166)",
+      "7af6fe297e4abdfa86f1649e0e19aee3bb426166": "build: temporarily suppress CVE-2026-122096 for DataSketches 6.0.0 (#21372)\n\nTemporarily suppress CVE-2026-122096 for org.apache.datasketches:datasketches-java:6.0.0 in OWASP Dependency-Check. The rule expires on April 30, 2027.\n\nDruid supports prebuilt sketches, and deserializing untrusted sketches with the affected library can exhaust resources. Remove the rule when Druid ships DataSketches 9.1.0 or higher. The upgrade is tracked in https://github.com/apache/druid/issues/21147. It's possible to also potentially just add similar validations of sketch sizes in our fork if the upgrade is delayed."
+    },
     "CVE-2026-142546": {
       "67e6012bc83be021726b26acffc7b494745b5e35": "Bump Jackson 3 to 3.3.1 (#21319)\n\nManage tools.jackson through one root property and the Jackson 3 BOM, so\ndruid-kubernetes-overlord-extensions, embedded-tests and benchmarks all\nresolve 3.3.1. This picks up the fixes for CVE-2026-142546 and\nCVE-2026-142547. The separate jackson-databind pin in benchmarks is no\nlonger needed.\n\njackson-core 3.3.1 replaced its Schubfach code with jsoniter-scala and\nxjb code, so the license file and notice change with it."
     },

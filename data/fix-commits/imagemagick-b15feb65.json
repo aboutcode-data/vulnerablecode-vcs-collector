@@ -1,6 +1,14 @@
 {
   "vcs_url": "https://github.com/imagemagick/imagemagick",
   "vulnerabilities": {
+    "GHSA-C8VX-6WW7-HR95": {
+      "c602c7c35a22d97ee4ed90d7a1c515d73bd80c2e": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-c8vx-6ww7-hr95"
+    },
+    "GHSA-77RC-RJHH-GW56": {
+      "fd5694cd0238ff6e14b254dc4b282ae706022246": "Reject virtual pixel reads from pinged image streams (GHSA-77rc-rjhh-gw56)",
+      "98db144f335cb2fba427dfec43bc75bc1936b4bc": "Skip image signature generation during ping identification (GHSA-77rc-rjhh-gw56)",
+      "32c6df90a5b5173d52d7a14cdc0a460d5d2a0d5c": "Respect image ping state during verbose identification (GHSA-77rc-rjhh-gw56)"
+    },
     "GHSA-7X88-FH4W-5X8X": {
       "4db5e030b6bed34ccc6705455a33d1ad4a0e35bf": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-7x88-fh4w-5x8x"
     },
