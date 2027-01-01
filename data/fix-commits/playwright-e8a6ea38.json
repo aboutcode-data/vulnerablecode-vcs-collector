@@ -1,6 +1,21 @@
 {
   "vcs_url": "https://github.com/microsoft/playwright",
   "vulnerabilities": {
+    "GHSA-69RP-MMXG-F33G": {
+      "94a8ee59923a41412f0b1b7a435811081a4283dd": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| @isaacs/nonrecursive-glob-match | 1.1.0 | 1.1.11 | 2026-12-25 | 4,071,377 | moderate: GHSA-69rp-mmxg-f33g |\n\nNot rolled:\n- minimatch 11.0.10 (moderate, GHSA-p9q2-3w37-w9wr, GHSA-49wm-jrhm-7jr8, GHSA-2mvf-44v5-7m6v, GHSA-69rp-mmxg-f33g, GHSA-x3pc-7mcg-p4r2): fixed versions are newer than 7 days (11.0.25 on 2026-12-25)"
+    },
+    "GHSA-P9Q2-3W37-W9WR": {
+      "94a8ee59923a41412f0b1b7a435811081a4283dd": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| @isaacs/nonrecursive-glob-match | 1.1.0 | 1.1.11 | 2026-12-25 | 4,071,377 | moderate: GHSA-69rp-mmxg-f33g |\n\nNot rolled:\n- minimatch 11.0.10 (moderate, GHSA-p9q2-3w37-w9wr, GHSA-49wm-jrhm-7jr8, GHSA-2mvf-44v5-7m6v, GHSA-69rp-mmxg-f33g, GHSA-x3pc-7mcg-p4r2): fixed versions are newer than 7 days (11.0.25 on 2026-12-25)"
+    },
+    "GHSA-49WM-JRHM-7JR8": {
+      "94a8ee59923a41412f0b1b7a435811081a4283dd": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| @isaacs/nonrecursive-glob-match | 1.1.0 | 1.1.11 | 2026-12-25 | 4,071,377 | moderate: GHSA-69rp-mmxg-f33g |\n\nNot rolled:\n- minimatch 11.0.10 (moderate, GHSA-p9q2-3w37-w9wr, GHSA-49wm-jrhm-7jr8, GHSA-2mvf-44v5-7m6v, GHSA-69rp-mmxg-f33g, GHSA-x3pc-7mcg-p4r2): fixed versions are newer than 7 days (11.0.25 on 2026-12-25)"
+    },
+    "GHSA-2MVF-44V5-7M6V": {
+      "94a8ee59923a41412f0b1b7a435811081a4283dd": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| @isaacs/nonrecursive-glob-match | 1.1.0 | 1.1.11 | 2026-12-25 | 4,071,377 | moderate: GHSA-69rp-mmxg-f33g |\n\nNot rolled:\n- minimatch 11.0.10 (moderate, GHSA-p9q2-3w37-w9wr, GHSA-49wm-jrhm-7jr8, GHSA-2mvf-44v5-7m6v, GHSA-69rp-mmxg-f33g, GHSA-x3pc-7mcg-p4r2): fixed versions are newer than 7 days (11.0.25 on 2026-12-25)"
+    },
+    "GHSA-X3PC-7MCG-P4R2": {
+      "94a8ee59923a41412f0b1b7a435811081a4283dd": "chore(deps): bump dependencies with advisories\n\n| Package | Old | New | Published | Downloads, last 7 days | Reason |\n|---|---|---|---|---|---|\n| @isaacs/nonrecursive-glob-match | 1.1.0 | 1.1.11 | 2026-12-25 | 4,071,377 | moderate: GHSA-69rp-mmxg-f33g |\n\nNot rolled:\n- minimatch 11.0.10 (moderate, GHSA-p9q2-3w37-w9wr, GHSA-49wm-jrhm-7jr8, GHSA-2mvf-44v5-7m6v, GHSA-69rp-mmxg-f33g, GHSA-x3pc-7mcg-p4r2): fixed versions are newer than 7 days (11.0.25 on 2026-12-25)"
+    },
     "GHSA-64VR-G452-QVP3": {
       "623b2e6bc85497aceb861a89a1cdbde898685b3b": "chore: bump vite  dependency 5.0.13->5.4.6 (#32672)\n\nFixes the following:\r\n\r\n```\r\nnpm audit report\r\n\r\nvite  5.0.0 - 5.2.13\r\nSeverity: moderate\r\nVite DOM Clobbering gadget found in vite bundled scripts that leads to XSS - https://github.com/advisories/GHSA-64vr-g452-qvp3\r\n```"
     }
