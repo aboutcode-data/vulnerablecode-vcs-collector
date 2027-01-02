@@ -1,6 +1,25 @@
 {
   "vcs_url": "https://github.com/github/advisory-database",
   "vulnerabilities": {
+    "GHSA-GJJC-PCWP-C74M": {
+      "dcaf00b9d32ea404c4a593e1bf0f4ca1c293625b": "Improve GHSA-gjjc-pcwp-c74m",
+      "88a97b138fa228697353f9270ce2c0a4b06c17ac": "Publish Advisories\n\nGHSA-22m3-c7vp-49fj\nGHSA-37j7-56xc-c468\nGHSA-3c22-5j5m-4jq7\nGHSA-c36c-7pc2-f2ph\nGHSA-fcrh-fqxh-6fx6\nGHSA-gjjc-pcwp-c74m\nGHSA-hcff-qv74-7hr4\nGHSA-m272-9rp6-32mc\nGHSA-m2hx-wjxc-9fp4\nGHSA-q658-hfpg-35qc\nGHSA-v33r-r6h2-8wr7"
+    },
+    "GHSA-6WHJ-7QMG-86QJ": {
+      "531e52191a5e722e016190c0dc32b80062d7f6fd": "Improve GHSA-6whj-7qmg-86qj",
+      "6f2e1293f759ddf8cedaf06bf2f98d1c78372b5f": "Publish Advisories\n\nGHSA-62rc-f4v9-h543\nGHSA-6whj-7qmg-86qj\nGHSA-g6w2-q45f-xrp4\nGHSA-rjrp-m2jw-pv9c",
+      "58e8478954774607d3181aafe0325d7addf0d7a3": "Publish GHSA-6whj-7qmg-86qj"
+    },
+    "GHSA-4R4R-4JP4-WWF9": {
+      "24cd9427d01961bfbbe3f54b2b64e5ce20aebb2b": "Improve GHSA-4r4r-4jp4-wwf9",
+      "08395ca91d42e9828a1148d05ac2dfc01843a8e7": "Publish GHSA-4r4r-4jp4-wwf9"
+    },
+    "GHSA-FCVR-HR84-PV85": {
+      "74ba82fa438c3ea430e4d9afc86f8b033e66a600": "Publish GHSA-fcvr-hr84-pv85"
+    },
+    "GHSA-47Q9-M4WW-924M": {
+      "28a8f7305dc782a389f09b4046dffee03ce48a55": "Improve GHSA-47q9-m4ww-924m"
+    },
     "GHSA-JGM9-XPCW-HQH9": {
       "270d9076ebbf15b0189cb75c00ac4f00738f7bdc": "Publish Advisories\n\nGHSA-jgm9-xpcw-hqh9\nGHSA-5r97-qph9-x9fw\nGHSA-977x-77vp-3pcr\nGHSA-9pgp-95qw-c3fj\nGHSA-fjh7-32rq-2rq6\nGHSA-fpv2-2grm-4x8m\nGHSA-gj9f-8r3h-86mh\nGHSA-jhc4-j8x5-h3gf\nGHSA-m77g-cv49-m98q\nGHSA-p563-pq56-fvjc\nGHSA-qjgm-chg5-jh2v\nGHSA-qjr3-x5h9-4rrx\nGHSA-wh5r-3rvm-6rpq"
     },
@@ -108,9 +127,6 @@
       "fed38ea9d6b8736a3eaf8322c1cf42736b614f09": "Improve GHSA-4c8g-jvcx-v4hv",
       "6bc63e285c0a79cc94c82503bf7e4166838dea6f": "Publish Advisories\n\nGHSA-4c8g-jvcx-v4hv\nGHSA-7xh3-mhg9-jcw8\nGHSA-83pc-3rw9-qpwj\nGHSA-cpgj-f7g3-2pp2\nGHSA-f59h-q822-g45g\nGHSA-q6m5-f73j-m9mc\nGHSA-qrp7-cvwr-j2c6\nGHSA-v8fw-85r8-5m23\nGHSA-xmwj-c75x-6346",
       "4515317ad3a61328608845a55901c4746d7d4452": "Publish Advisories\n\nGHSA-4c8g-jvcx-v4hv\nGHSA-5r4w-85f3-pw66\nGHSA-83pc-3rw9-qpwj\nGHSA-cpgj-f7g3-2pp2"
-    },
-    "GHSA-47Q9-M4WW-924M": {
-      "7c90b88af27debe60fda30ef72f701dc9dfe5e7d": "Improve GHSA-47q9-m4ww-924m"
     },
     "GHSA-2C5C-CHWR-9HQW": {
       "595c7490e5cb69604d01bbafe511553c157dade5": "Improve GHSA-2c5c-chwr-9hqw",
@@ -75755,9 +75771,6 @@
     "GHSA-FCRH-FQXH-6FX6": {
       "88a97b138fa228697353f9270ce2c0a4b06c17ac": "Publish Advisories\n\nGHSA-22m3-c7vp-49fj\nGHSA-37j7-56xc-c468\nGHSA-3c22-5j5m-4jq7\nGHSA-c36c-7pc2-f2ph\nGHSA-fcrh-fqxh-6fx6\nGHSA-gjjc-pcwp-c74m\nGHSA-hcff-qv74-7hr4\nGHSA-m272-9rp6-32mc\nGHSA-m2hx-wjxc-9fp4\nGHSA-q658-hfpg-35qc\nGHSA-v33r-r6h2-8wr7"
     },
-    "GHSA-GJJC-PCWP-C74M": {
-      "88a97b138fa228697353f9270ce2c0a4b06c17ac": "Publish Advisories\n\nGHSA-22m3-c7vp-49fj\nGHSA-37j7-56xc-c468\nGHSA-3c22-5j5m-4jq7\nGHSA-c36c-7pc2-f2ph\nGHSA-fcrh-fqxh-6fx6\nGHSA-gjjc-pcwp-c74m\nGHSA-hcff-qv74-7hr4\nGHSA-m272-9rp6-32mc\nGHSA-m2hx-wjxc-9fp4\nGHSA-q658-hfpg-35qc\nGHSA-v33r-r6h2-8wr7"
-    },
     "GHSA-HCFF-QV74-7HR4": {
       "88a97b138fa228697353f9270ce2c0a4b06c17ac": "Publish Advisories\n\nGHSA-22m3-c7vp-49fj\nGHSA-37j7-56xc-c468\nGHSA-3c22-5j5m-4jq7\nGHSA-c36c-7pc2-f2ph\nGHSA-fcrh-fqxh-6fx6\nGHSA-gjjc-pcwp-c74m\nGHSA-hcff-qv74-7hr4\nGHSA-m272-9rp6-32mc\nGHSA-m2hx-wjxc-9fp4\nGHSA-q658-hfpg-35qc\nGHSA-v33r-r6h2-8wr7",
       "621d730941b833dff68fb2bde6dd0d7b8705284d": "Publish Advisories\n\nGHSA-7rgv-gqhr-fxg3\nGHSA-hcff-qv74-7hr4\nGHSA-q658-hfpg-35qc\nGHSA-v66j-6wwf-jc57"
@@ -77224,9 +77237,6 @@
     },
     "GHSA-PPWX-5JQ7-PX2W": {
       "950b2d19be7cfeccddcf83a35ff791de94e1ffe6": "Publish GHSA-ppwx-5jq7-px2w"
-    },
-    "GHSA-4R4R-4JP4-WWF9": {
-      "08395ca91d42e9828a1148d05ac2dfc01843a8e7": "Publish GHSA-4r4r-4jp4-wwf9"
     },
     "GHSA-GCXP-XG77-798J": {
       "ea4d0d66934e179a1d039424d3889d7349d48382": "Publish Advisories\n\nGHSA-gcxp-xg77-798j\nGHSA-rfh7-7v27-6p9r",
@@ -82689,10 +82699,6 @@
     "GHSA-VM32-VV63-W422": {
       "67e6e9fb3e4397b088d43557771d3da7e50d60ad": "Publish Advisories\n\nGHSA-4r2x-xpjr-7cvv\nGHSA-4v7v-7v7r-3r5h\nGHSA-95fx-jjr5-f39c\nGHSA-9h8m-3fm2-qjrq\nGHSA-cjw8-79x6-5cj4\nGHSA-mc68-q9jw-2h3v\nGHSA-p8gp-2w28-mhwg\nGHSA-pqxr-3g65-p328\nGHSA-vm32-vv63-w422",
       "e33fcb757d0a8fc070bd501620f1da51d34b66f2": "Publish Advisories\n\nGHSA-95fx-jjr5-f39c\nGHSA-vm32-vv63-w422"
-    },
-    "GHSA-6WHJ-7QMG-86QJ": {
-      "6f2e1293f759ddf8cedaf06bf2f98d1c78372b5f": "Publish Advisories\n\nGHSA-62rc-f4v9-h543\nGHSA-6whj-7qmg-86qj\nGHSA-g6w2-q45f-xrp4\nGHSA-rjrp-m2jw-pv9c",
-      "58e8478954774607d3181aafe0325d7addf0d7a3": "Publish GHSA-6whj-7qmg-86qj"
     },
     "GHSA-G6W2-Q45F-XRP4": {
       "6f2e1293f759ddf8cedaf06bf2f98d1c78372b5f": "Publish Advisories\n\nGHSA-62rc-f4v9-h543\nGHSA-6whj-7qmg-86qj\nGHSA-g6w2-q45f-xrp4\nGHSA-rjrp-m2jw-pv9c",
