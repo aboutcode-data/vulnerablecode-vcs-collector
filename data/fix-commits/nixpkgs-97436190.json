@@ -1,6 +1,12 @@
 {
   "vcs_url": "https://github.com/nixos/nixpkgs",
   "vulnerabilities": {
+    "GHSA-XJQV-PJJV-Q6XG": {
+      "72ef60c6a8d524d2169252e99c9e55b58f459bf2": "[release-26.11] sabnzbd: fix GHSA-xjqv-pjjv-q6xg (#606743)",
+      "96440e5cf3b30dd14f076afee71baa17e2c80ce3": "sabnzbd: fix GHSA-xjqv-pjjv-q6xg (#606592)",
+      "bbf32b4fce70323743b5f64afbed73b83f926df1": "sabnzbd: fix GHSA-xjqv-pjjv-q6xg\n\nThe patch has to be adapted for CherryPy. It also handles html_login\nthat was removed in 5.2.0.\n\nNot-cherry-picked-because: upstream patch doesn't apply cleanly; needs code logic adjustments.",
+      "b561df24835c0cb1838e39746fb88f870c4426b1": "sabnzbd: fix GHSA-xjqv-pjjv-q6xg"
+    },
     "GHSA-CXXF-2HV6-RV66": {
       "d1219a4735a1d44ea942a2a9c97a47693014d586": "nixos/taskserver: prevent taskd user from escalating to root\n\nFixes GHSA-cxxf-2hv6-rv66.\n\n* dataDir is now root-owned with the sticky bit, so taskd can still\n  write there but can no longer rename or replace the root-owned `keys`.\n* `keys` stays under dataDir instead of moving elsewhere, to keep the\n  fix small enough to backport. taskserver-ca migrates the old\n  taskd-owned layout and refuses to start if it finds anything taskd\n  could have planted.\n* nixos-taskserver checks the whole `keys` tree before acting as root,\n  since taskserver-ca is only a soft dependency and the CLI can also be\n  run by hand.\n* Files under `orgs`, which taskd controls, are read and removed as\n  taskd, not as root.\n* Organisation and user names containing `/` are refused, both by the\n  helper and at evaluation. Most of the clients do not properly work\n  with it anyway.\n\n(cherry picked from commit 318b41de7c93d2899d95ac7cc2f3a03ae3252488)",
       "2ea8d49a5bfe419945eb6e1f0fbf7bdc88867ab9": "nixos/taskserver: prevent taskd user from escalating to root\n\nFixes GHSA-cxxf-2hv6-rv66.\n\n* dataDir is now root-owned with the sticky bit, so taskd can still\n  write there but can no longer rename or replace the root-owned `keys`.\n* `keys` stays under dataDir instead of moving elsewhere, to keep the\n  fix small enough to backport. taskserver-ca migrates the old\n  taskd-owned layout and refuses to start if it finds anything taskd\n  could have planted.\n* nixos-taskserver checks the whole `keys` tree before acting as root,\n  since taskserver-ca is only a soft dependency and the CLI can also be\n  run by hand.\n* Files under `orgs`, which taskd controls, are read and removed as\n  taskd, not as root.\n* Organisation and user names containing `/` are refused, both by the\n  helper and at evaluation. Most of the clients do not properly work\n  with it anyway.\n\n(cherry picked from commit 318b41de7c93d2899d95ac7cc2f3a03ae3252488)",
@@ -290,10 +296,6 @@
       "8edd0ba06f24a3dd3201b62eaef67412a58c7769": "rapidjson: backport fix for CVE-2026-151564\n\n(cherry picked from commit e88496ef0e263f4fb932786694a15cae4c619749)",
       "d2c2109b97bcbec90bdfc4a7bbc3e7d14d549147": "rapidjson: backport fix for CVE-2026-151564 (#604580)",
       "e88496ef0e263f4fb932786694a15cae4c619749": "rapidjson: backport fix for CVE-2026-151564"
-    },
-    "GHSA-XJQV-PJJV-Q6XG": {
-      "96440e5cf3b30dd14f076afee71baa17e2c80ce3": "sabnzbd: fix GHSA-xjqv-pjjv-q6xg (#606592)",
-      "b561df24835c0cb1838e39746fb88f870c4426b1": "sabnzbd: fix GHSA-xjqv-pjjv-q6xg"
     },
     "CVE-2026-155328": {
       "8d121055bcc791f9713bc25d489cc711416c7458": "python3Packages.fastapi: 0.162.0 -> 0.168.4\n\nFixes CVE-2026-155328."

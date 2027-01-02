@@ -1,6 +1,15 @@
 {
   "vcs_url": "https://github.com/imagemagick/imagemagick",
   "vulnerabilities": {
+    "GHSA-4J98-QJFG-RJ45": {
+      "07c67d75b8e9b18fc3e4085d6500327aef3f6d03": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-4j98-qjfg-rj45"
+    },
+    "GHSA-6XXV-6H48-76J4": {
+      "bac5e2db6bfdebb1bde901e900260605787c6d09": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-6xxv-6h48-76j4"
+    },
+    "GHSA-FV9Q-HMPH-73CX": {
+      "5d26925444d0eba397b816a6b3606b2490882ee1": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-fv9q-hmph-73cx"
+    },
     "GHSA-C8VX-6WW7-HR95": {
       "c602c7c35a22d97ee4ed90d7a1c515d73bd80c2e": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-c8vx-6ww7-hr95"
     },
